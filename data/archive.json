@@ -1,5 +1,37 @@
 [
 {
+"id": "00939d404edad11c",
+"title": "New Balance Japan suffers breach exposing 3.7 million customer records",
+"link": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+"summary": "New Balance Japan has announced it suffered a third-party data breach that exposed 3.74 million customer records from its online store. [...]",
+"date": "2026-11-29T15:16:42+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"fuite"
+],
+"first_seen": "2026-11-29T20:43:15+00:00"
+},
+{
+"id": "efd756497fadcc75",
+"title": "Webz.io launches self-service dark web APIs with free monthly credits",
+"link": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
+"summary": "Webz.io has launched five self-service dark web APIs to help security teams uncover breached accounts, stolen session cookies, exposed API keys, and underground discussions about their organizations. The APIs include $5 in free monthly credits and pay-as-you-go pricing. [...]",
+"date": "2026-11-29T14:20:29+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-11-29T20:43:15+00:00"
+},
+{
 "id": "259243c742ec04c6",
 "title": "College Board confirms data breach after unauthorized password changes",
 "link": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
@@ -62,6 +94,437 @@
 "sev": null,
 "themes": [],
 "first_seen": "2026-11-28T20:22:03+00:00"
+},
+{
+"id": "d75f6c733ffb4140",
+"title": "Dayton Children’s now uses AI; Here’s how it works",
+"link": "https://www.whio.com/news/local/dayton-childrens-now-uses-ai-how-it-works/7PKVQUPPPBFLHDQBHMYRZNPG4U/",
+"summary": "DAYTON — Dayton Children’s Hospital is now using artificial intelligence. As reported on News Center 7 at 5:30, every day, nurses spend lots of time working to understand what a patient is going through. “Then you’re trying to document th ... (https://incidentdatabase.ai/cite/184…",
+"date": "2026-11-28T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia",
+"sante"
+],
+"first_seen": "2026-11-29T20:43:15+00:00"
+},
+{
+"id": "5242ab51962eb641",
+"title": "Dayton Children’s partners with Abridge to enhance care conversations",
+"link": "https://childrensdayton.org/news/dayton-childrens-partners-abridge-enhance-care-conversations/",
+"summary": "Dayton Children’s Hospital is teaming up with Abridge to bring advanced AI technology into the exam room—helping doctors and nurses spend less time on paperwork and more time focused on patients and families. As one of the first pediatric h ... (https://incidentdatabase.ai/cite/1…",
+"date": "2026-11-28T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia",
+"sante"
+],
+"first_seen": "2026-11-29T20:43:15+00:00"
+},
+{
+"id": "3528d4440b3c33ea",
+"title": "Dayton Children’s Hospital Sued Over AI Scribe Recordings of Child Patients",
+"link": "https://openclassactions.com/lawsuits/privacy/dayton-childrens-hospital-ai-recording-privacy-class-action-lawsuit.php",
+"summary": "Child patients of Dayton Children’s Hospital and their parents may be covered by a proposed class action alleging the hospital used an Abridge AI transcription tool to record doctor visits with minors and that the recordings were used to tr ... (https://incidentdatabase.ai/cite/1…",
+"date": "2026-11-28T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia",
+"sante"
+],
+"first_seen": "2026-11-29T20:43:15+00:00"
+},
+{
+"id": "b3514ddcff17ca03",
+"title": "Alleged cookie thief sues Ford, Aramark for defamation",
+"link": "https://phoebewallhoward.substack.com/p/alleged-cookie-thief-sues-ford-aramark",
+"summary": "A UAW member who worked 11 years at the Ford factory that builds the bestselling Super Duty pickup trucks in Louisville, Kentucky — fired from his job by Ford Motor Co. over allegedly not paying for a $1.95 Grandma’s Chocolate Chip Cookie — ... (https://incidentdatabase.ai/cite/1…",
+"date": "2026-11-28T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-11-29T20:43:15+00:00"
+},
+{
+"id": "4539e0070afcfcdd",
+"title": "Ford worker fired over alleged cookie theft",
+"link": "https://phoebewallhoward.substack.com/p/ford-worker-fired-over-alleged-cookie",
+"summary": "A UAW member who worked 11 years at the Ford factory that builds the bestselling Super Duty pickup trucks in Louisville, Kentucky, was fired from his job by Ford Motor Co. over alleged non-payment for a $1.95 Grandma’s Chocolate Chip Cookie ... (https://incidentdatabase.ai/cite/1…",
+"date": "2026-11-28T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-11-29T20:43:15+00:00"
+},
+{
+"id": "f4c7c2f5c007d743",
+"title": "Fired Ford worker hires legal counsel, Aramark kiosks under scrutiny after cookie incident",
+"link": "https://phoebewallhoward.substack.com/p/ford-worker-hires-legal-counsel-aramark",
+"summary": "The worker fired by Ford Motor Co. over alleged theft of a $1.95 Grandma’s Chocolate Chip Cookie — based on surveillance video provided by Aramark later proven to be misleading — has retained legal counsel known for success with defamation ... (https://incidentdatabase.ai/cite/18…",
+"date": "2026-11-28T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-11-29T20:43:15+00:00"
+},
+{
+"id": "0fbbf8b06fcadc11",
+"title": "As Meta bets big on Muse AI agent, early safety mishaps surface",
+"link": "https://www.reuters.com/investigations/meta-bets-big-muse-ai-agent-early-safety-mishaps-surface-2026-11-18/",
+"summary": "Meta’s AI agent Muse, embodied by a smiley, fuzzy mascot named Jolly, has burrowed into encrypted personal messages, supplied made-up information about purchases and sent users chats seemingly meant for other people, a fraught start for a b ... (https://incidentdatabase.ai/cite/1…",
+"date": "2026-11-28T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-11-29T20:43:15+00:00"
+},
+{
+"id": "11f79f6f88ffc8bd",
+"title": "Signal is Serious About Protecting Your Privacy",
+"link": "https://signal.org/blog/protecting-your-privacy/",
+"summary": "Privacy is our mission; it’s why we exist, and we do everything we can to protect it. This means that we are restricting the latest AI agents built into mobile operating systems from potentially capturing and storing your Signal data. We’ ... (https://incidentdatabase.ai/cite/185…",
+"date": "2026-11-28T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-11-29T20:43:15+00:00"
+},
+{
+"id": "be28d25a0e42e5e3",
+"title": "Muse privacy invasions are freaking out Meta staffers, internal chats show",
+"link": "https://arstechnica.com/tech-policy/2026/11/muse-privacy-invasions-are-freaking-out-meta-staffers-internal-chats-show/",
+"summary": "After some early adopters of Meta’s Muse AI agent complained that it was spying on private messages and behaving unpredictably earlier this fall, Reuters exposed internal chats showing that Meta staff had raised the same alarms. When testi ... (https://incidentdatabase.ai/cite/18…",
+"date": "2026-11-28T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-11-29T20:43:15+00:00"
+},
+{
+"id": "be807c04d8980c2c",
+"title": "Signal restricts screenshots to block AI agents from reading messages",
+"link": "https://www.reuters.com/legal/litigation/signal-restricts-screenshots-block-ai-agents-reading-messages-2026-11-20/",
+"summary": "NEW YORK, Nov 20 (Reuters) - Encrypted messaging service Signal said on Friday it would restrict screenshots to stop AI agents ​from reading private chats on phones, warning that the tech industry's push to embed AI in consumer devices was ... (https://incidentdatabase.ai/cite/18…",
+"date": "2026-11-28T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-11-29T20:43:15+00:00"
+},
+{
+"id": "a3dde5e0eb92faef",
+"title": "Amazon delivery drone crashes into Huntington Woods garage after completing a shampoo delivery",
+"link": "https://www.wxyz.com/news/amazon-delivery-drone-crashes-into-huntington-woods-garage-after-completing-a-shampoo-delivery",
+"summary": "An Amazon delivery drone crashed into a garage in Huntington Woods after completing a delivery, damaging the structure and raising new questions about the technology designed to navigate around obstacles. No one was hurt. Jim Brennan watc ... (https://incidentdatabase.ai/cite/185…",
+"date": "2026-11-28T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-11-29T20:43:15+00:00"
+},
+{
+"id": "d98799b45a8f66ae",
+"title": "Watch new video of Amazon delivery drone crash in Huntington Woods",
+"link": "https://www.freep.com/story/news/local/michigan/oakland/2026/11/23/see-video-amazon-delivery-drone-crash-huntington-woods-garage/92925961007/",
+"summary": "A Huntington Woods resident out for an afternoon walk filmed the crash of an Amazon delivery drone into a neighbor’s garage on Nov. 20. The more than 80-pound Prime Air drone had just dropped off a shampoo delivery to a nearby home when it ... (https://incidentdatabase.ai/cite/18…",
+"date": "2026-11-28T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-11-29T20:43:15+00:00"
+},
+{
+"id": "8a322b4aa7683162",
+"title": "Amazon delivery drone crashes into shed near Huntington Woods home",
+"link": "https://www.cbsnews.com/detroit/news/amazon-drone-crashes-into-huntington-woods-home/",
+"summary": "An Amazon delivery drone crashed into the roof of a shed in Huntington Woods after getting tangled in an electric line, DTE says. DTE said that it had to briefly de-energize the home while the drone was removed from the service drop line. ... (https://incidentdatabase.ai/cite/185…",
+"date": "2026-11-28T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-11-29T20:43:15+00:00"
+},
+{
+"id": "5e0cd516bb8fdf06",
+"title": "Amazon drone crashes in Huntington Woods; NTSB weighs probe",
+"link": "https://www.freep.com/story/news/local/michigan/2026/11/22/ntsb-weighs-probe-of-amazon-drone-crash-in-huntington-woods/92915982007/",
+"summary": "The National Transportation Safety Board is gathering more information about a Nov. 20 Amazon delivery drone crash in Huntington Woods to determine whether to launch an investigation, the agency confirmed Sunday. The more than 80-pound Pri ... (https://incidentdatabase.ai/cite/18…",
+"date": "2026-11-28T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-11-29T20:43:15+00:00"
+},
+{
+"id": "329b54ad7ed6f9bd",
+"title": "Security event: Prompt leakage for requests in June and July of 2026",
+"link": "https://www.together.ai/blog/security-event-prompt-leakage-for-requests-in-june-and-july-of-2026",
+"summary": "We are notifying customers about a security incident involving a subset of prompts submitted to Together AI’s serverless inference service in June and July 2026. An unauthorized party downloaded stored prompt samples after a credential for ... (https://incidentdatabase.ai/cite/18…",
+"date": "2026-11-28T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia",
+"identite"
+],
+"first_seen": "2026-11-29T20:43:15+00:00"
+},
+{
+"id": "eef941c39d5af009",
+"title": "Together AI Discloses Prompt Leakage After a Dragos Study",
+"link": "https://tsnmedia.org/inference-prompt-leakage/",
+"summary": "Together AI has disclosed prompt leakage from stored samples of customer requests after a credential for a private repository appeared in a public GitHub project, in a blog post published on 21 November 2026 and signed by chief executive Vi ... (https://incidentdatabase.ai/cite/1…",
+"date": "2026-11-28T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia",
+"identite"
+],
+"first_seen": "2026-11-29T20:43:15+00:00"
+},
+{
+"id": "17e792aba6bb75ee",
+"title": "AI Inference Providers Failed to Detect Hacking and Prompt Theft, Says Dragos",
+"link": "https://www.securityweek.com/ai-inference-providers-failed-to-detect-hacking-and-prompt-theft-says-dragos/",
+"summary": "Threat actors breached at least three AI inference providers and stole customer prompts, but none detected the intrusions until they were notified, according to cybersecurity firm Dragos. AI inference providers host AI models and sell acce ... (https://incidentdatabase.ai/cite/18…",
+"date": "2026-11-28T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-11-29T20:43:15+00:00"
+},
+{
+"id": "5cc0b3bf0f56557a",
+"title": "Three breaches, endless leaks: Your AI supply chain needs canaries",
+"link": "https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens",
+"summary": "We sent nearly two million AI prompts containing unique, trackable secrets to AI providers, then watched where those secrets surfaced. What we found revealed security breaches, prompt theft, and widespread failures to protect customer data. ... (https://incidentdatabase.ai/cite/1…",
+"date": "2026-11-28T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia",
+"supply"
+],
+"first_seen": "2026-11-29T20:43:15+00:00"
+},
+{
+"id": "ab57168bb0001a7d",
+"title": "Waymo drives on San Diego trolley tracks, reverses through crossing guard rail",
+"link": "https://fox5sandiego.com/news/local-news/san-diego/waymo-san-diego-trolley-incident/",
+"summary": "SAN DIEGO (FOX 5/KUSI) -- This is the chaotic scene in Downtown San Diego as a driverless Waymo taxi rolled onto the train tracks, blocking a trolley before reversing through the crossing guard rails and forcing human drivers onto the sidew ... (https://incidentdatabase.ai/cite/1…",
+"date": "2026-11-28T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-11-29T20:43:15+00:00"
+},
+{
+"id": "a1dbd27bdd936893",
+"title": "Waymo Smashes Through Barrier to Reverse Off Streetcar Tracks",
+"link": "https://video.storyful.com/record/41791",
+"summary": "A self-driving Waymo taxi was filmed smashing through a lowered barrier as it reversed off light rail tracks in San Diego, California, on Monday, November 16. Video from Samia Charani shows the self-driving vehicle on the tracks on West Ce ... (https://incidentdatabase.ai/cite/18…",
+"date": "2026-11-28T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-11-29T20:43:15+00:00"
+},
+{
+"id": "6418b13db6e914f0",
+"title": "Robotaxi Plows Through Crossing Gate After Getting Stuck on Train Tracks",
+"link": "https://video.storyful.com/record/41763",
+"summary": "A Waymo robotaxi plowed through a barrier at a rail crossing in San Diego after it got stuck on the tracks as a train was approaching, footage shows. Holly Hudson got out of her car to film the moment. She said no one was in the Waymo duri ... (https://incidentdatabase.ai/cite/18…",
+"date": "2026-11-28T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-11-29T20:43:15+00:00"
+},
+{
+"id": "b4574ca210780f3d",
+"title": "Push for local control of driverless vehicles continues",
+"link": "https://www.kpbs.org/news/public-safety/2026/11/18/push-for-local-control-of-driverless-vehicles-continues",
+"summary": "Concerns are being raised over whether autonomous vehicles can drive safely on California's freeways, after the California Department of Motor Vehicles banned Waymo vehicles from all freeways last week. In San Diego, Waymo’s robotaxis aren ... (https://incidentdatabase.ai/cite/18…",
+"date": "2026-11-28T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-11-29T20:43:15+00:00"
+},
+{
+"id": "7695fcdf7dcb19f6",
+"title": "Waymo driverless vehicle gets stuck on San Diego trolley tracks",
+"link": "https://www.cbs8.com/article/news/local/waymo-driverless-vehicle-gets-stuck-san-diego-trolley-tracks/509-b5564091-5174-4152-a27a-888d135f4bfc",
+"summary": "SAN DIEGO — A Waymo driverless vehicle got stuck on trolley tracks and crashed through crossing gates Monday night at the County Center/Little Italy trolley station in San Diego. The incident prompted an investigation by the Metropolitan T ... (https://incidentdatabase.ai/cite/18…",
+"date": "2026-11-28T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-11-29T20:43:15+00:00"
+},
+{
+"id": "def0a85bde2ca1fe",
+"title": "Waymo drives on San Diego trolley tracks, reverses through crossing guard rail",
+"link": "https://www.aol.com/articles/waymo-drives-san-diego-trolley-061602000.html",
+"summary": "SAN DIEGO (FOX 5/KUSI) -- This is the chaotic scene in Downtown San Diego as a driverless Waymo taxi rolled onto the train tracks, blocking a trolley before reversing through the crossing guard rails and forcing human drivers onto the sidew ... (https://incidentdatabase.ai/cite/1…",
+"date": "2026-11-28T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-11-29T20:43:15+00:00"
+},
+{
+"id": "93359a232ba345e0",
+"title": "Romanian Lawyer Barred for Two Years from Representing Applicants before the European Court of Human Rights over Unverified AI-Generated Citations",
+"link": "https://hudoc.echr.coe.int/app/conversion/pdf/?id=003-8699897-12417749&library=ECHR",
+"summary": "On 13 November 2026, following a reasoned proposal by a Chamber, the President of the Court decided, under Rule 44D §§ 1 and 2 of the Rules of Court, to exclude a Romanian lawyer from representing or otherwise assisting litigants before the ... (https://incidentdatabase.ai/cite/1…",
+"date": "2026-11-28T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-11-29T20:43:15+00:00"
 },
 {
 "id": "c33ac200edb1beb1",
