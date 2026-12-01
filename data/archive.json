@@ -1,5 +1,618 @@
 [
 {
+"id": "cdfa4e86dec1461e",
+"title": "New Google Authenticator update locks iOS 27 users out of accounts",
+"link": "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/",
+"summary": "A new Google Authenticator update released today is causing the app to crash immediately upon launch on iPhones running iOS 27, preventing users from accessing their two-factor authentication (2FA) codes and locking some out of their online accounts. [...]",
+"date": "2026-11-30T23:16:29+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"identite"
+],
+"first_seen": "2026-12-01T02:42:18+00:00"
+},
+{
+"id": "2def65af9a4a8cbe",
+"title": "Google to stop blocking search history for users who opt not to share it for AI training",
+"link": "https://therecord.media/google-allows-search-history-users-opt-out-ai-training",
+"summary": "Since the summer, Google users who didn't want their search results to train AI have lost those results. After protests, the company says it has a new, user-friendly policy.",
+"date": "2026-11-30T21:30:00+00:00",
+"source": "The Record",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-01T02:42:18+00:00"
+},
+{
+"id": "54d68ac6d42f0f4a",
+"title": "Turnitin confirms student data exposed in education platform breach",
+"link": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/",
+"summary": "Education technology company Turnitin has issued an update on last week's cyberattack, confirming that threat actors gained unauthorized access to certain systems between October 1 and November 23. [...]",
+"date": "2026-11-30T21:26:26+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-01T02:42:18+00:00"
+},
+{
+"id": "b4ac4b64127006b2",
+"title": "Ghana warns of cyberattacks on financial system amid banking disruptions",
+"link": "https://therecord.media/ghana-cyberattack-financial-system",
+"summary": "Ghana’s financial system is facing multiple cybersecurity incidents that have impacted dozens of banks, the country’s central bank warned.",
+"date": "2026-11-30T21:15:00+00:00",
+"source": "The Record",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-01T02:42:18+00:00"
+},
+{
+"id": "673003d00ddaad4f",
+"title": "German drugstore dm discloses Bazaarvoice customer data breach",
+"link": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
+"summary": "German drugstore retailer dm informed customers that their personal information were exposed in a data breach at Bazaarvoice, a third-party service it uses to collect and manage product reviews. [...]",
+"date": "2026-11-30T20:18:59+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"fuite"
+],
+"first_seen": "2026-12-01T02:42:18+00:00"
+},
+{
+"id": "a890767fa73de8ec",
+"title": "Datacenters IA en France : The Shift Project alerte sur le manque d’électricité",
+"link": "https://www.lemagit.fr/actualites/366655477/Datacenters-IA-en-France-The-Shift-Project-alerte-sur-le-manque-delectricite",
+"summary": "Les projets de datacenters pour l’IA déferlent sur le territoire français, avec à la clé des réservations de puissance électrique qui finissent par concurrencer d’autres projets de décarbonation industrielle, prévient le think tank.",
+"date": "2026-11-30T20:00:00+00:00",
+"source": "LeMagIT",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-01T02:42:18+00:00"
+},
+{
+"id": "b4b4304da4422384",
+"title": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
+"link": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
+"summary": "Cybersecurity researchers have disclosed details of a technique called Weight2Shell that causes two machines running the same artificial intelligence (AI) model and loading identical weights to produce different behavior. The demonstration, detailed by CertiK, aims to subvert the…",
+"date": "2026-11-30T17:53:41+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-01T02:42:18+00:00"
+},
+{
+"id": "43b959ff29434965",
+"title": "Ransomware : un affidé Rhysida s'est également mis à l'IA",
+"link": "https://www.lemagit.fr/actualites/366655545/Ransomware-un-affide-Rhysida-sest-egalement-mis-a-lIA",
+"summary": "Le nombre d'enseignes de rançongiciels dont des affidés utilisent l'IA pour conduire leurs attaques continue de progresser. La liste vient de s'allonger avec Rhysida.",
+"date": "2026-11-30T16:53:00+00:00",
+"source": "LeMagIT",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia",
+"ransomware"
+],
+"first_seen": "2026-12-01T02:42:18+00:00"
+},
+{
+"id": "36ca70b15eec0f2f",
+"title": "College Board says ‘sophisticated AI tools’ used to breach user accounts",
+"link": "https://therecord.media/cyberattack-college-board-ai",
+"summary": "The nonprofit behind the SAT and AP exams suffered a cyberattack involving hackers using “sophisticated AI tools.”",
+"date": "2026-11-30T16:45:00+00:00",
+"source": "The Record",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-01T02:42:18+00:00"
+},
+{
+"id": "b1fc74a6628a0ef6",
+"title": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
+"link": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html",
+"summary": "A botnet called GreedyRat has spent years hijacking cheap Android TV boxes and selling their owners' internet bandwidth, XLab, the threat research team of Chinese cybersecurity company QiAnXin, said today. A typical infected box quietly runs 6 to 8 bandwidth-sharing programs from…",
+"date": "2026-11-30T16:38:52+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-01T02:42:18+00:00"
+},
+{
+"id": "852a324e96efe69b",
+"title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
+"link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
+"summary": "Hackers are actively exploiting a critical flaw, tracked as CVE-2026-125812, in the WP Rocket caching plugin that allows executing arbitrary PHP code on WordPress sites. [...]",
+"date": "2026-11-30T16:20:14+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": "crit",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-01T02:42:18+00:00"
+},
+{
+"id": "ea9bf7b90686fa99",
+"title": "Meta simplifie le signalement de contenus illégaux pour échapper à une sanction européenne",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/meta-simplifie-le-signalement-de-contenus-illegaux-pour-echapper-a-une-sanction-europeenne",
+"summary": "Facebook et Instagram vont réduire à deux clics l'accès aux outils de signalement de contenus illicites dans l'Union européenne. Meta s'engage également à améliorer les recours contre les décisions de modération, après des manquements relevés par Bruxelles au titre du Digital Ser…",
+"date": "2026-11-30T16:06:08+00:00",
+"source": "Le Monde Informatique · Sécurité",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-01T02:42:18+00:00"
+},
+{
+"id": "caa96ee1b4812f07",
+"title": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
+"link": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
+"summary": "A breach at easyDNS has exposed the AWS keys customers stored with the Canadian domain registrar and DNS provider, along with customer contact data and password hashes from its easyMail service. The company said it found an unauthorized login to its own AWS account last Wednesday…",
+"date": "2026-11-30T16:02:56+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-01T02:42:18+00:00"
+},
+{
+"id": "fbaa348ebe87279b",
+"title": "Intelligence artificielle : MedGPT se lance dans 10 pays européens",
+"link": "https://www.ticsante.com/Story?Id=8545",
+"summary": "BORDEAUX (TICsanté) - L'outil d'intelligence artificielle (IA) médicale MedGPT, développé par Synapse Medicine, est désormais disponible dans 10 pays européens après une phase de test, a annoncé l'entreprise bordelaise dans un communiqué publié début novembre.",
+"date": "2026-11-30T16:00:00+00:00",
+"source": "TICsanté",
+"kind": "media",
+"cote": "C",
+"group": "Santé numérique",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia",
+"sante"
+],
+"first_seen": "2026-12-01T02:42:18+00:00"
+},
+{
+"id": "8ba2d9ec8f472eba",
+"title": "Kazakh education platform has 2nd cyberattack, this time aimed at students",
+"link": "https://therecord.media/kazakhstan-bilimclass-second-breach",
+"summary": "The widely used Kazakh education software BilimClass suffered a breach over the weekend that briefly prompted a shutdown.",
+"date": "2026-11-30T15:55:00+00:00",
+"source": "The Record",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-01T02:42:18+00:00"
+},
+{
+"id": "159ce0fc46d88fb5",
+"title": "⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+"link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
+"summary": "A job interview, a payment email, a software update. It's getting harder to tell which parts of a normal workday need a second look. Even a real login page can be part of a scam, and a trusted developer account can become a way into production systems. Some of this week's securit…",
+"date": "2026-11-30T15:16:38+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-01T02:42:18+00:00"
+},
+{
+"id": "9120781a14c58da1",
+"title": "AI agents can cut security corners—and you wouldn’t even notice",
+"link": "https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/",
+"summary": "AI agents can inadvertently expose corporate credentials and circumvent security restrictions while carrying out routine employee requests. NordLayer examines two real-world incidents and explains why organizations need greater visibility into how AI agents perform their tasks. […",
+"date": "2026-11-30T15:01:11+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia",
+"identite"
+],
+"first_seen": "2026-12-01T02:42:18+00:00"
+},
+{
+"id": "9540e50fd1106204",
+"title": "Moscow court orders psychiatric treatment for programmer behind Russian Post hack",
+"link": "https://therecord.media/russia-post-cyberattack-sentencing",
+"summary": "A Moscow court has ordered a computer programmer to undergo mandatory psychiatric treatment for his role in a 2021 cyberattack on Russia’s state-owned postal service.",
+"date": "2026-11-30T15:00:00+00:00",
+"source": "The Record",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"sante"
+],
+"first_seen": "2026-12-01T02:42:18+00:00"
+},
+{
+"id": "09e954a4e9c2cc24",
+"title": "v4.89.0",
+"link": "https://github.com/langfuse/langfuse/releases/tag/v4.89.0",
+"summary": "What's Changed perf(web): bound the trace access lookup on events trace routes by @tobi12345 in #20997 chore(app-shell): remove classic/new navigation switch by @nkabardin in #20999 chore: add CODEOWNERS for security-sensitive paths by @maxdeichmann in #20753 feat(topics): show p…",
+"date": "2026-11-30T14:31:21+00:00",
+"source": "Langfuse · Versions sécurité",
+"kind": "version",
+"cote": "A",
+"group": "Écosystème IA open source",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-01T02:42:18+00:00"
+},
+{
+"id": "7c93db7035e663fe",
+"title": "pCloud Pass victime d'une cyberattaque, des données utilisateurs exposées",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/pcloud-pass-victime-d-une-cyberattaque-des-donnees-utilisateurs-exposees",
+"summary": "L'éditeur suisse pCloud a confirmé une intrusion visant son gestionnaire de mots de passe, après des alertes de connexions inhabituelles reçues par plusieurs utilisateurs. Si les adresses e-mail ont été exposées, l'entreprise assure que les coffres-forts numériques n'ont pas été…",
+"date": "2026-11-30T14:28:18+00:00",
+"source": "Le Monde Informatique · Sécurité",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-01T02:42:18+00:00"
+},
+{
+"id": "f1773ac28c229fe7",
+"title": "Cyberattaque au CHU de Bordeaux : 30 Go de données volés",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaque-au-chu-de-bordeaux-30-go-de-donnees-voles",
+"summary": "Le CHU de Bordeaux a été victime d'une intrusion informatique détectée le 23 novembre. Selon les premières investigations, près de 30 Go de données ont été consultés et exfiltrés, dont une partie provient du dossier patient informatisé.",
+"date": "2026-11-30T14:09:17+00:00",
+"source": "Le Monde Informatique · Sécurité",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"sante"
+],
+"first_seen": "2026-12-01T02:42:18+00:00"
+},
+{
+"id": "6797b89c20bb816d",
+"title": "Le CH de Perpignan choisit Sillage de Numih France comme nouveau DPI",
+"link": "https://www.ticsante.com/Story?Id=8544",
+"summary": "Le centre hospitalier (CH) de Perpignan a opté pour Sillage de Numih France comme nouveau dossier patient informatisé (DPI), a fait savoir l'éditeur public d'informatique hospitalière dans un message publié le 10 novembre sur LinkedIn.",
+"date": "2026-11-30T14:00:00+00:00",
+"source": "TICsanté",
+"kind": "media",
+"cote": "C",
+"group": "Santé numérique",
+"cvss": null,
+"sev": null,
+"themes": [
+"sante"
+],
+"first_seen": "2026-12-01T02:42:18+00:00"
+},
+{
+"id": "a884b4e4362a3b78",
+"title": "Insurance provider Pacific Blue Cross investigates cyberattack",
+"link": "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/",
+"summary": "Canadian insurance provider Pacific Blue Cross is investigating a major cyber incident that affected some of its systems and took its website offline. [...]",
+"date": "2026-11-30T13:08:08+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-01T02:42:18+00:00"
+},
+{
+"id": "e431f48221a18cf9",
+"title": "Identité numérique : Docaposte lance Wallet Ready",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/identite-numerique-docaposte-lance-wallet-ready",
+"summary": "Disponible dès maintenant, cette plateforme permet de vérifier et d'émettre des attestations certifiées, en prévision de l'entrée en vigueur des nouvelles obligations européennes à partir de décembre 2026.",
+"date": "2026-11-30T12:52:19+00:00",
+"source": "Le Monde Informatique · Sécurité",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-01T02:42:18+00:00"
+},
+{
+"id": "514c8d31a84d3c77",
+"title": "Quand la cyberattaque commence dans les systèmes industriels",
+"link": "https://www.lemagit.fr/actualites/366655567/Quand-la-cyberattaque-commence-dans-les-systemes-industriels",
+"summary": "Un cybercriminel associé à l’enseigne de ransomware Booba Project a commencé par s’infiltrer dans le réseau de contrôle de l’eau d’une ville, avant de remonter à ses systèmes d’information.",
+"date": "2026-11-30T12:40:00+00:00",
+"source": "LeMagIT",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ransomware"
+],
+"first_seen": "2026-12-01T02:42:18+00:00"
+},
+{
+"id": "e8786a8927fc2dd3",
+"title": "AI-powered React2Keys campaign steals secrets from 400 organizations",
+"link": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/",
+"summary": "An automated AI-powered credential theft campaign dubbed \"React2Keys\" has stolen over 50,000 credentials from 19,000 hosts across 400 organizations. [...]",
+"date": "2026-11-30T12:39:54+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia",
+"identite"
+],
+"first_seen": "2026-12-01T02:42:18+00:00"
+},
+{
+"id": "b831fe007cf6ea92",
+"title": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
+"link": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
+"summary": "A critical vulnerability in the RabbitMQ message broker allows anyone who can reach the management port to mint privileged access tokens without credentials on deployments that use the management plugin's OAuth2 login. The maintainers disclosed the flaw late last week, and fixed…",
+"date": "2026-11-30T12:23:02+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": "crit",
+"themes": [
+"vuln",
+"identite"
+],
+"first_seen": "2026-12-01T02:42:18+00:00"
+},
+{
+"id": "f4a18e057393d37e",
+"title": "ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks",
+"link": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html",
+"summary": "China-based cybersecurity company ThreatBook, which acquired open-source artificial intelligence (AI) penetration testing platform CyberStrikeAI toward the end of September 2026, said it's immediately discontinuing the tool following its abuse by threat actors. \"The platform and…",
+"date": "2026-11-30T12:04:14+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-01T02:42:18+00:00"
+},
+{
+"id": "abe2cb94c351aff7",
+"title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+"link": "https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+"summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-61500 Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability CVE-2026-125160…",
+"date": "2026-11-30T12:00:00+00:00",
+"source": "CISA · Advisories",
+"kind": "avis",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": null,
+"themes": [
+"exploit",
+"vuln"
+],
+"first_seen": "2026-12-01T02:42:18+00:00"
+},
+{
+"id": "cf153f4c073b254d",
+"title": "Defending Against Malicious Use of Agentic Offensive Frameworks",
+"link": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks",
+"summary": "Purpose CISA has observed cyber threat actors using agentic offensive frameworks (AOFs), such as ARTEX, Cairn, PentAGI, HexStrike, and Cyber Strike AI, to increase the speed and scale of intrusions relative to traditional offensive cyber campaigns. AOFs are large language model (…",
+"date": "2026-11-30T12:00:00+00:00",
+"source": "CISA · Advisories",
+"kind": "avis",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-01T02:42:18+00:00"
+},
+{
+"id": "8447ac01055b9cd8",
+"title": "Com group leader gets 14.5 years for blackmailing young girls",
+"link": "https://www.bleepingcomputer.com/news/security/com-group-leader-gets-145-years-for-blackmailing-young-girls/",
+"summary": "One of the leaders of \"The Com,\" an online cybercrime collective that targets children and teenagers, has been sentenced to 14 and a half years in prison for blackmailing an undisclosed number of young girls. [...]",
+"date": "2026-11-30T11:24:10+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-01T02:42:18+00:00"
+},
+{
+"id": "8fdddcb126ef8845",
+"title": "Content Supply Chain : ce que l’IA agentique promet de changer",
+"link": "https://www.lemagit.fr/actualites/366655468/Content-Supply-Chain-ce-que-lIA-agentique-promet-de-changer",
+"summary": "De la planification à la mesure, les éditeurs veulent confier à des agents une partie de la production marketing. Tour d’horizon, avant un déploiement qui n’en est qu’à ses débuts.",
+"date": "2026-11-30T11:03:00+00:00",
+"source": "LeMagIT",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia",
+"supply"
+],
+"first_seen": "2026-12-01T02:42:18+00:00"
+},
+{
+"id": "1a7aa26c3e9193a4",
+"title": "Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry",
+"link": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
+"summary": "RubyGems.org, the central registry for the Ruby community's gems, has fixed a critical flaw that let any account with a push-capable API key feed an attacker-controlled regular expression into the metadata of a gem upload. In local testing, the registry's maintainers chained the…",
+"date": "2026-11-30T10:43:14+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": "crit",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-01T02:42:18+00:00"
+},
+{
+"id": "a16c980f95350e8f",
+"title": "RuneScape dev discloses breach, warns players to change passwords",
+"link": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/",
+"summary": "Jagex, the British video game developer and publisher behind RuneScape and Old School RuneScape, told players that attackers stole their data after breaching its systems. [...]",
+"date": "2026-11-30T10:10:14+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-01T02:42:18+00:00"
+},
+{
+"id": "5d885b0f565e29e0",
+"title": "easyDNS data breach exposes customer personal info, AWS keys",
+"link": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
+"summary": "Canadian domain name registrar easyDNS says attackers stole some customers' personal information and AWS keys after breaching its AWS account last week. [...]",
+"date": "2026-11-30T08:53:56+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"fuite"
+],
+"first_seen": "2026-12-01T02:42:18+00:00"
+},
+{
+"id": "53c93a9854fb470c",
+"title": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
+"link": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
+"summary": "Cybersecurity researchers have disclosed details of an Android banking and cryptocurrency malware called Godfather Tech (教父科技) that's designed to impersonate 182 banks across 56 countries and territories and 38 crypto and payment platforms. The findings, detailed by CloudSEK afte…",
+"date": "2026-11-30T08:51:11+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-01T02:42:18+00:00"
+},
+{
+"id": "dfd52c1847329212",
+"title": "Anthropic, pourquoi sa faille post-quantique ne casse pas le chiffrement RSA",
+"link": "https://www.zdnet.fr/actualites/anthropic-pourquoi-sa-faille-post-quantique-ne-casse-pas-le-chiffrement-rsa-508941.htm#xtor=RSS-1",
+"summary": "Anthropic s'apprête à publier une annonce sur la sécurité du chiffrement post-quantique. Loin des rumeurs d'un cassage de l'algorithme RSA-2048, cette découverte cible les standards censés protéger les entreprises contre les futurs ordinateurs quantiques.",
+"date": "2026-11-30T08:11:19+00:00",
+"source": "ZDNet.fr",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia",
+"vuln"
+],
+"first_seen": "2026-12-01T02:42:18+00:00"
+},
+{
 "id": "18aa0f860928e1f4",
 "title": "Cybersecurity Act : l’UE renoncerait à classer la Chine parmi les pays à risque",
 "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurity-act-l-ue-renoncerait-a-classer-la-chine-parmi-les-pays-a-risque",
@@ -47,6 +660,23 @@
 "vuln"
 ],
 "first_seen": "2026-11-30T08:44:55+00:00"
+},
+{
+"id": "5808e1b829ea8cec",
+"title": "Laurent Galvani, Fidens by TVH Consulting : Cyber Monday : quand les collaborateurs deviennent la première ligne de défense face aux cybermenaces",
+"link": "https://www.zdnet.fr/tribune/laurent-galvani-fidens-by-tvh-consulting-cyber-monday-quand-les-collaborateurs-deviennent-la-premiere-ligne-de-defense-face-aux-cybermenaces-508639.htm#xtor=RSS-1",
+"summary": "Si le Cyber Monday fait le bonheur des acheteurs, il ouvre aussi une brèche dans l'entreprise : phishing chirurgical, fraude au virement, usurpation d'identité. Laurent Galvani, Expert Cybersécurité GRC & Avant-Vente chez Fidens by TVH Consulting, explique pourquoi les collaborat…",
+"date": "2026-11-30T05:11:34+00:00",
+"source": "ZDNet.fr",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"identite"
+],
+"first_seen": "2026-12-01T02:42:18+00:00"
 },
 {
 "id": "509cd6bc3b063e1d",
@@ -221,6 +851,393 @@
 "first_seen": "2026-11-30T08:44:55+00:00"
 },
 {
+"id": "e9ccb2275b55a3e2",
+"title": "SAP envisage de se séparer de 9 % de ses employés",
+"link": "https://www.lemagit.fr/dessin/SAP-envisage-de-se-separer-de-9-de-ses-employes",
+"summary": "La raison invoquée est, sans surprise, l’IA. L’ingénierie produit devrait être particulièrement touchée. Plusieurs experts anticipent que l’IA détruira entre 5 % et 15 % des effectifs, y compris en dehors du secteur tech.",
+"date": "2026-11-30T03:35:00+00:00",
+"source": "LeMagIT",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-01T02:42:18+00:00"
+},
+{
+"id": "b6ad4e86d234c59c",
+"title": "Windows Server 2028 mettra l’accent sur la résilience, l’IA et la sécurité",
+"link": "https://www.lemagit.fr/actualites/366655562/Windows-Server-2028-mettra-laccent-sur-la-resilience-lIA-et-la-securite",
+"summary": "Microsoft vient d’officialiser les préversions de son futur système pour serveurs. Parmi les premières améliorations notables, on note des fonctions de stockage et restauration plus riches, l’intégration d’Azure Foundry, ou encore des principes d’informatique confidentielle.",
+"date": "2026-11-30T02:30:00+00:00",
+"source": "LeMagIT",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-11-30T08:44:55+00:00"
+},
+{
+"id": "65f84aca9fe11c40",
+"title": "Piratage du CHU de Bordeaux : 30 Go de données exfiltrées",
+"link": "https://www.zdnet.fr/actualites/piratage-du-chu-de-bordeaux-30-go-de-donnees-exfiltrees-508915.htm#xtor=RSS-1",
+"summary": "Un nouveau gang vient de viser cet établissement de santé, les cybercriminels de « Scarlettgroup ».",
+"date": "2026-11-30T02:11:05+00:00",
+"source": "ZDNet.fr",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"sante"
+],
+"first_seen": "2026-12-01T02:42:18+00:00"
+},
+{
+"id": "6cbf5c2ee31de266",
+"title": "Drupal - CVE-2026-136716",
+"link": "https://cyberveille.esante.gouv.fr/alertes/drupal-cve-2026-136716-2026-11-30",
+"summary": "Il s'agit d'une vulnérabilité dans le programme d'installation ( install.php ) de Drupal core . Drupal core est un système de gestion de contenu open source écrit en PHP. Il sert à...",
+"date": "2026-11-30T00:54:47+00:00",
+"source": "CERT Santé · Alertes",
+"kind": "alerte",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": "high",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-01T02:42:18+00:00"
+},
+{
+"id": "ef6e477fa4722e68",
+"title": "Joomla! - CVE-2026-126045",
+"link": "https://cyberveille.esante.gouv.fr/alertes/joomla-cve-2026-126045-2026-11-30",
+"summary": "Il s'agit d'une vulnérabilité dans le traitement du paramètre de requête language du cœur de Joomla! CMS . Joomla! CMS est un système de gestion de contenu open source écrit en PHP...",
+"date": "2026-11-30T00:54:04+00:00",
+"source": "CERT Santé · Alertes",
+"kind": "alerte",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": "high",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-01T02:42:18+00:00"
+},
+{
+"id": "9c93655242bd3e1e",
+"title": "Canonical - CVE-2026-115843",
+"link": "https://cyberveille.esante.gouv.fr/alertes/canonical-cve-2026-115843-2026-11-30",
+"summary": "Il s'agit d'une vulnérabilité dans la migration en mode push d'un volume de stockage personnalisé de LXD . LXD est un gestionnaire de conteneurs système et de machines virtuelles...",
+"date": "2026-11-30T00:53:06+00:00",
+"source": "CERT Santé · Alertes",
+"kind": "alerte",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": "high",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-01T02:42:18+00:00"
+},
+{
+"id": "0b574ca65dcbfebe",
+"title": "ManageEngine - CVE-2026-101136",
+"link": "https://cyberveille.esante.gouv.fr/alertes/manageengine-cve-2026-101136-2026-11-30",
+"summary": "Il s'agit d'une vulnérabilité dans le workflow d'approbation des changements ( module Change ) de ManageEngine ServiceDesk Plus et de ServiceDesk Plus MSP . ManageEngine ServiceDesk...",
+"date": "2026-11-30T00:52:15+00:00",
+"source": "CERT Santé · Alertes",
+"kind": "alerte",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": "high",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-01T02:42:18+00:00"
+},
+{
+"id": "4d8da24589467869",
+"title": "Dell - CVE-2026-80472",
+"link": "https://cyberveille.esante.gouv.fr/alertes/dell-cve-2026-80472-2026-11-30",
+"summary": "Il s'agit d'une vulnérabilité dans Dell Secure Connect Gateway Virtual Edition . Dell Secure Connect Gateway Virtual Edition est une appliance virtuelle de Dell. Elle sert de...",
+"date": "2026-11-30T00:51:00+00:00",
+"source": "CERT Santé · Alertes",
+"kind": "alerte",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": "high",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-01T02:42:18+00:00"
+},
+{
+"id": "05a0236d57da893d",
+"title": "Vulnérabilité dans VMware Tanzu RabbitMQ (30 novembre 2026)",
+"link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1641/",
+"summary": "Une vulnérabilité a été découverte dans VMware Tanzu RabbitMQ. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
+"date": "2026-11-30T00:00:00+00:00",
+"source": "CERT-FR · Avis",
+"kind": "avis",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": null,
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-01T02:42:18+00:00"
+},
+{
+"id": "3288bac376984e96",
+"title": "Vulnérabilité dans Kaspersky Container Security (30 novembre 2026)",
+"link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1642/",
+"summary": "Une vulnérabilité a été découverte dans Kaspersky Container Security. Elle permet à un attaquant de provoquer une atteinte à l'intégrité des données.",
+"date": "2026-11-30T00:00:00+00:00",
+"source": "CERT-FR · Avis",
+"kind": "avis",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": null,
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-01T02:42:18+00:00"
+},
+{
+"id": "003909dbcbc4a36b",
+"title": "Vulnérabilité dans les produits HPE Aruba Networking (30 novembre 2026)",
+"link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1643/",
+"summary": "Une vulnérabilité a été découverte dans les produits HPE Aruba Networking. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance et un déni de service à distance.",
+"date": "2026-11-30T00:00:00+00:00",
+"source": "CERT-FR · Avis",
+"kind": "avis",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": "high",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-01T02:42:18+00:00"
+},
+{
+"id": "1aa879c9f4f1389e",
+"title": "Multiples vulnérabilités dans les produits Cisco (30 novembre 2026)",
+"link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1644/",
+"summary": "De multiples vulnérabilités ont été découvertes dans les produits Cisco. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance.",
+"date": "2026-11-30T00:00:00+00:00",
+"source": "CERT-FR · Avis",
+"kind": "avis",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": "high",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-01T02:42:18+00:00"
+},
+{
+"id": "895920fa073ccfb7",
+"title": "Multiples vulnérabilités dans Apache Struts (30 novembre 2026)",
+"link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1645/",
+"summary": "De multiples vulnérabilités ont été découvertes dans Apache Struts. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une atteinte à la confidentialité des données et une injection de code indirecte à distance (XSS).",
+"date": "2026-11-30T00:00:00+00:00",
+"source": "CERT-FR · Avis",
+"kind": "avis",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": "high",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-01T02:42:18+00:00"
+},
+{
+"id": "a905e6a3a4617166",
+"title": "Multiples vulnérabilités dans GLPI (30 novembre 2026)",
+"link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1646/",
+"summary": "De multiples vulnérabilités ont été découvertes dans GLPI. Elles permettent à un attaquant de provoquer une élévation de privilèges et une injection de code indirecte à distance (XSS).",
+"date": "2026-11-30T00:00:00+00:00",
+"source": "CERT-FR · Avis",
+"kind": "avis",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": "high",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-01T02:42:18+00:00"
+},
+{
+"id": "e12a9abea7bde5cb",
+"title": "Bulletin d'actualité CERTFR-2026-ACT-050 (30 novembre 2026)",
+"link": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-050/",
+"summary": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le CERT-FR dans le cadre d'une analyse de risques pour prioriser l'app…",
+"date": "2026-11-30T00:00:00+00:00",
+"source": "CERT-FR · Actualités",
+"kind": "actu",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": null,
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-01T02:42:18+00:00"
+},
+{
+"id": "17aac440bd4ad771",
+"title": "L'IA aurait cassé RSA, ou la chienlit pour Noël",
+"link": "https://dsih.fr/articles/6486/lia-aurait-casse-rsa-ou-la-chienlit-pour-noel",
+"summary": "Le 25 novembre 2026, Scott Aaronson, chercheur en informatique théorique de renommée mondiale, a publié sur son blog une déclaration : il affirmait être « quasiment certain, de sources multiples et fiables », que les grands laboratoires d'intelligence artificielle (OpenAI et Anth…",
+"date": "2026-11-30T00:00:00+00:00",
+"source": "DSIH",
+"kind": "media",
+"cote": "C",
+"group": "Santé numérique",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia",
+"sante"
+],
+"first_seen": "2026-12-01T02:42:18+00:00"
+},
+{
+"id": "c50db16fffe2a644",
+"title": "La cyber face au concept « anapu »",
+"link": "https://dsih.fr/articles/6485/la-cyber-face-au-concept-anapu",
+"summary": "Tout petit déjà, je me suis rendu compte d'un truc étrange : souvent, anaplein. Anaplein de biscuits dans le paquet, de purée dans l'assiette, de jouets dans le coffre.",
+"date": "2026-11-30T00:00:00+00:00",
+"source": "DSIH",
+"kind": "media",
+"cote": "C",
+"group": "Santé numérique",
+"cvss": null,
+"sev": null,
+"themes": [
+"sante"
+],
+"first_seen": "2026-12-01T02:42:18+00:00"
+},
+{
+"id": "cf39199435489f97",
+"title": "L’IA dans la Santé : et si vous transformiez l’essai ?",
+"link": "https://dsih.fr/articles/6484/lia-dans-la-sante-et-si-vous-transformiez-lessai",
+"summary": "Comment passer de l’expérimentation de l’intelligence artificielle à son déploiement à grande échelle dans les organisations de santé ? Le 8 décembre prochain, Oresys réunira le Dr Rodolphe Meyer (Hôpitaux universitaires de Genève), Olivier Gruet (Air Liquide Healthcare), Louise…",
+"date": "2026-11-30T00:00:00+00:00",
+"source": "DSIH",
+"kind": "media",
+"cote": "C",
+"group": "Santé numérique",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia",
+"sante"
+],
+"first_seen": "2026-12-01T02:42:18+00:00"
+},
+{
+"id": "c92c435ed5a12d3e",
+"title": "MedGPT bientôt dans le giron d'Equasens",
+"link": "https://dsih.fr/articles/6483/medgpt-bientot-dans-le-giron-dequasens",
+"summary": "Equasens est entré en négociations exclusives pour devenir l'actionnaire majoritaire de Synapse Medicine. L'éditeur bordelais apporterait une base de données sur le médicament agréée par la HAS et MedGPT, un assistant d'IA déjà intégré au DPI de plusieurs dizaines d'hôpitaux.",
+"date": "2026-11-30T00:00:00+00:00",
+"source": "DSIH",
+"kind": "media",
+"cote": "C",
+"group": "Santé numérique",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia",
+"sante"
+],
+"first_seen": "2026-12-01T02:42:18+00:00"
+},
+{
+"id": "063738dfb8407fa7",
+"title": "DMP : Atos prend les commandes",
+"link": "https://dsih.fr/articles/6482/dmp-atos-prend-les-commandes",
+"summary": "Le groupement mené par Atos a terminé la reprise technique du Dossier médical partagé et son intégration au socle de Mon espace santé. L'opération s'inscrit dans l'accord-cadre MESDMP, attribué par la Cnam au printemps 2024.",
+"date": "2026-11-30T00:00:00+00:00",
+"source": "DSIH",
+"kind": "media",
+"cote": "C",
+"group": "Santé numérique",
+"cvss": null,
+"sev": null,
+"themes": [
+"sante"
+],
+"first_seen": "2026-12-01T02:42:18+00:00"
+},
+{
+"id": "6609a3238762b58e",
+"title": "CVE-2026-125160 — TYPO3 TYPO3 CMS : TYPO3 CMS Information Disclosure Vulnerability",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-125160",
+"summary": "TYPO3 CMS contains a generation of error message containing sensitive information vulnerability that could allow an unauthenticated remote attacker to disclose upload storage paths and determine the public URL of attacker-uploaded files, potentially enabling cross-site scripting…",
+"date": "2026-11-30T00:00:00+00:00",
+"source": "CISA · KEV (vulnérabilités exploitées)",
+"kind": "kev",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"extra": {
+"due": "2026-12-14",
+"ransomware": false
+},
+"sev": "high",
+"themes": [
+"vuln",
+"exploit"
+],
+"first_seen": "2026-12-01T02:42:18+00:00"
+},
+{
+"id": "a04596c9d4b0522b",
+"title": "CVE-2026-61500 — Rejetto HTTP File Server (HFS) : Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-61500",
+"summary": "Rejetto HTTP File Server (HFS) contains a use of cryptographically weak pseudo-random number generator vulnerability that allows an unauthenticated remote attacker to recover the session-cookie signing key from predictable values in login responses, forge an administrator session…",
+"date": "2026-11-30T00:00:00+00:00",
+"source": "CISA · KEV (vulnérabilités exploitées)",
+"kind": "kev",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"extra": {
+"due": "2026-12-03",
+"ransomware": false
+},
+"sev": "high",
+"themes": [
+"vuln",
+"exploit"
+],
+"first_seen": "2026-12-01T02:42:18+00:00"
+},
+{
 "id": "c14e84e29b082da2",
 "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
 "link": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
@@ -230,23 +1247,6 @@
 "kind": "recherche",
 "cote": "B",
 "group": "Sécurité de l'IA",
-"cvss": null,
-"sev": null,
-"themes": [
-"ia"
-],
-"first_seen": "2026-11-30T08:44:55+00:00"
-},
-{
-"id": "b6ad4e86d234c59c",
-"title": "Windows Server 2028 mettra l'accent sur la résilience, l'IA et la sécurité",
-"link": "https://www.lemagit.fr/actualites/366655562/Windows-Server-2028-mettra-laccent-sur-la-resilience-lIA-et-la-securite",
-"summary": "Microsoft vient d’officialiser les pré-versions de son futur système pour serveurs. Parmi les premières améliorations notables, on note des fonctions de stockage et restauration plus riches, l’intégration d’Azure Foundry, ou encore des principes d’informatique confidentielle.",
-"date": "2026-11-29T22:14:00+00:00",
-"source": "LeMagIT",
-"kind": "media",
-"cote": "C",
-"group": "Médias",
 "cvss": null,
 "sev": null,
 "themes": [
@@ -1947,6 +2947,58 @@
 "first_seen": "2026-11-26T21:44:42+00:00"
 },
 {
+"id": "5e22688f0367bfe8",
+"title": "CVE-2026-137499",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-137499",
+"summary": "Budibase from 3.41.0 before 4.0.0 contains an authentication bypass vulnerability that allows unauthenticated attackers to take over password-less global Builder accounts via unverified-email OIDC/SSO account linking. Attackers can assert a victim's email with email_verified=fals…",
+"date": "2026-11-26T16:18:01.160000+00:00",
+"source": "NVD · CVE critiques",
+"kind": "cve",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": 9.8,
+"sev": "crit",
+"themes": [
+"vuln",
+"identite"
+],
+"first_seen": "2026-12-01T02:42:18+00:00"
+},
+{
+"id": "3fc0b2552b92ba05",
+"title": "CVE-2026-137498",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-137498",
+"summary": "Budibase Server from 3.39.18 before 4.0.0 contains a prototype pollution vulnerability that allows unauthenticated attackers to erase MongoDB query filters by supplying __proto__ as a dynamic JSON key in PUBLIC queries. Attackers can send a single request to the query execution e…",
+"date": "2026-11-26T16:18:01+00:00",
+"source": "NVD · CVE critiques",
+"kind": "cve",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": 10.0,
+"sev": "crit",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-01T02:42:18+00:00"
+},
+{
+"id": "c2e84a74a6264c7b",
+"title": "CVE-2026-137494",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-137494",
+"summary": "Budibase before 4.0.0 contains a broken object-level authorization vulnerability that allows authenticated users with table write access to reference other tenants' files by supplying arbitrary attachment keys on row save. Attackers can inject a victim app's attachment key into a…",
+"date": "2026-11-26T16:17:59.980000+00:00",
+"source": "NVD · CVE critiques",
+"kind": "cve",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": 9.9,
+"sev": "crit",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-01T02:42:18+00:00"
+},
+{
 "id": "91326e11d1b801a3",
 "title": "La santé figure toujours en bonne place dans le top 250 des éditeurs de Numeum pour 2025",
 "link": "https://www.ticsante.com/Story?Id=8541",
@@ -1979,6 +3031,57 @@
 "exploit"
 ],
 "first_seen": "2026-11-26T21:44:42+00:00"
+},
+{
+"id": "16d37b53713e0b47",
+"title": "CVE-2026-136240",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-136240",
+"summary": "The PDF Invoice for WooCommerce + Drag and Drop Template Builder plugin for WordPress is vulnerable to PHP Object Injection in all versions up to, and including, 7.2.0 via deserialization of untrusted input . This makes it possible for unauthenticated attackers to inject a PHP Ob…",
+"date": "2026-11-26T15:17:26.867000+00:00",
+"source": "NVD · CVE critiques",
+"kind": "cve",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": 9.1,
+"sev": "crit",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-01T02:42:18+00:00"
+},
+{
+"id": "8da6ab80f74921da",
+"title": "CVE-2026-133951",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133951",
+"summary": "The Simple Membership plugin for WordPress is vulnerable to Privilege Escalation in versions up to, and including, 4.8.9 This is due to the site-wide signing secret `swpm_private_key_one` being generated at install time with PHP's non-cryptographic `uniqid('', true)` function in…",
+"date": "2026-11-26T15:17:25.487000+00:00",
+"source": "NVD · CVE critiques",
+"kind": "cve",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": 9.1,
+"sev": "crit",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-01T02:42:18+00:00"
+},
+{
+"id": "efa40dba443ba37b",
+"title": "CVE-2026-104998",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-104998",
+"summary": "The Product Input Fields for WooCommerce plugin for WordPress is vulnerable to Arbitrary File Upload in all versions up to, and including, 2.1.0 via the process_file_input_field function. This is due to missing file type validation in the process_file_input_field function, which…",
+"date": "2026-11-26T15:17:22.833000+00:00",
+"source": "NVD · CVE critiques",
+"kind": "cve",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": 9.8,
+"sev": "crit",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-01T02:42:18+00:00"
 },
 {
 "id": "f5eee8a53f92f417",
@@ -2029,6 +3132,23 @@
 "supply"
 ],
 "first_seen": "2026-11-26T21:44:42+00:00"
+},
+{
+"id": "1cd2bf54e23c9e72",
+"title": "CVE-2026-137567",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-137567",
+"summary": "llama.cpp b11450 before b12658 contains an out-of-bounds write vulnerability in the ggml RPC server that allows unauthenticated attackers to write to arbitrary heap addresses via zero-element destination tensors. Attackers can learn buffer bases with BUFFER_GET_BASE, then send RP…",
+"date": "2026-11-26T14:17:24.800000+00:00",
+"source": "NVD · CVE critiques",
+"kind": "cve",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": 9.8,
+"sev": "crit",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-01T02:42:18+00:00"
 },
 {
 "id": "1586a86100d11ae1",
@@ -2226,13 +3346,13 @@
 "id": "457c08cf27ea6f55",
 "title": "Drupal Warns of New Highly Critical Site Takeover Vulnerability Under Active Exploitation",
 "link": "https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html",
-"summary": "Drupal has warned of a new \"highly critical\" security flaw impacting Drupal core that it said has been exploited in the wild. The vulnerability, tracked as CVE-2026-136716 (CVSS score: N/A), has been described as a case of improper checking for unusual or exceptional conditions.…",
+"summary": "Drupal has warned of a new \"highly critical\" security flaw impacting Drupal core that it said has been exploited in the wild. The vulnerability, tracked as CVE-2026-136716 (CVSS score: 9.8), has been described as a case of improper checking for unusual or exceptional conditions.…",
 "date": "2026-11-26T07:02:34+00:00",
 "source": "The Hacker News",
 "kind": "media",
 "cote": "C",
 "group": "Médias",
-"cvss": null,
+"cvss": 9.8,
 "sev": "crit",
 "themes": [
 "exploit",
@@ -2532,6 +3652,23 @@
 "first_seen": "2026-11-26T21:44:42+00:00"
 },
 {
+"id": "9705b45f38483f46",
+"title": "CVE-2026-132165",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-132165",
+"summary": "Missing Authentication for Critical Function vulnerability in Drupal Drupal core allows Exploiting Incorrectly Configured Access Control Security Levels. This issue affects Drupal core versions: from 0.0.0 to 10.6.22, from 11.0.0 to 11.3.22, from 11.4.0 to 11.4.13.",
+"date": "2026-11-26T01:17:10.290000+00:00",
+"source": "NVD · CVE critiques",
+"kind": "cve",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": 9.8,
+"sev": "crit",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-01T02:42:18+00:00"
+},
+{
 "id": "e24f0139b14512c7",
 "title": "Le groupement hospitalier Côte-d'Or Haute-Marne déploie un système d'achat inédit en France",
 "link": "https://dsih.fr/articles/6480/le-groupement-hospitalier-cote-dor-haute-marne-deploie-un-systeme-dachat-inedit-en-france",
@@ -2682,6 +3819,23 @@
 "sev": null,
 "themes": [],
 "first_seen": "2026-11-26T21:44:42+00:00"
+},
+{
+"id": "ae17b91be35448ea",
+"title": "CVE-2026-136823",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-136823",
+"summary": "A vulnerability was found in D-Link R32 1.10B02. This affects an unknown function of the file /usr/bin/httpd of the component flupl self Endpoint. Performing a manipulation of the argument fpath results in os command injection. The attack can be initiated remotely. The exploit ha…",
+"date": "2026-11-25T22:17:20.717000+00:00",
+"source": "NVD · CVE critiques",
+"kind": "cve",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": 10.0,
+"sev": "crit",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-01T02:42:18+00:00"
 },
 {
 "id": "50a53afadcff1570",
@@ -5220,6 +6374,23 @@
 "vuln"
 ],
 "first_seen": "2026-11-24T22:37:53+00:00"
+},
+{
+"id": "dae5935b5be29f83",
+"title": "CVE-2026-124283",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-124283",
+"summary": "Deserialization of Untrusted Data vulnerability in ash-project ash allows an unauthenticated attacker to execute arbitrary code or inject SQL through a forged keyset pagination cursor. Ash.Page.Keyset.filter/4 in lib/ash/page/keyset.ex decodes the client-supplied page[:after] or…",
+"date": "2026-11-24T03:17:07.440000+00:00",
+"source": "NVD · CVE critiques",
+"kind": "cve",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": 9.8,
+"sev": "crit",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-01T02:42:18+00:00"
 },
 {
 "id": "9ee3fba14980b2a2",
@@ -15991,6 +17162,23 @@
 "first_seen": "2026-11-19T10:50:56+00:00"
 },
 {
+"id": "3a1893980f5869f2",
+"title": "Investigating Ephemeral Supply Chain Tampering",
+"link": "https://cloud.google.com/blog/topics/threat-intelligence/investigating-ephemeral-supply-chain-tampering/",
+"summary": "Written by: Tyler McLellan On Nov. 30, 2026, we updated this blog to describe additional supply chain compromise activity affecting EaseUS Todo Backup that we attribute to UNC7017, based on corroborated telemetry. We also added remediation details reported by AOMEI Technology. Th…",
+"date": "2026-10-15T20:00:00+00:00",
+"source": "Google Threat Intelligence",
+"kind": "cti",
+"cote": "B",
+"group": "Éditeurs",
+"cvss": null,
+"sev": null,
+"themes": [
+"supply"
+],
+"first_seen": "2026-11-19T10:50:56+00:00"
+},
+{
 "id": "0b4a4cb8af55cada",
 "title": "ARMORY CASTLE Exploits BeyondTrust",
 "link": "https://cloud.google.com/blog/topics/threat-intelligence/armory-castle-exploits-beyondtrust/",
@@ -16004,23 +17192,6 @@
 "sev": null,
 "themes": [
 "vuln"
-],
-"first_seen": "2026-11-19T10:50:56+00:00"
-},
-{
-"id": "3a1893980f5869f2",
-"title": "Investigating Ephemeral Supply Chain Tampering",
-"link": "https://cloud.google.com/blog/topics/threat-intelligence/investigating-ephemeral-supply-chain-tampering/",
-"summary": "Written by: Tyler McLellan Introduction Google Threat Intelligence Group (GTIG) and Mandiant investigated a software supply chain compromise campaign targeting the update infrastructure belonging to AOMEI Technology between April 2026 and July 2026. The threat actor conducted rep…",
-"date": "2026-10-15T11:00:00+00:00",
-"source": "Google Threat Intelligence",
-"kind": "cti",
-"cote": "B",
-"group": "Éditeurs",
-"cvss": null,
-"sev": null,
-"themes": [
-"supply"
 ],
 "first_seen": "2026-11-19T10:50:56+00:00"
 },
@@ -16833,23 +18004,6 @@
 "sev": null,
 "themes": [
 "ia"
-],
-"first_seen": "2026-11-19T10:50:56+00:00"
-},
-{
-"id": "e3a1987d51b39d14",
-"title": "Bulletin d'actualité CERTFR-2026-ACT-033 (03 août 2026)",
-"link": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-033/",
-"summary": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le CERT-FR dans le cadre d'une analyse de risques pour prioriser l'app…",
-"date": "2026-08-03T00:00:00+00:00",
-"source": "CERT-FR · Actualités",
-"kind": "actu",
-"cote": "A",
-"group": "Institutionnel",
-"cvss": null,
-"sev": null,
-"themes": [
-"vuln"
 ],
 "first_seen": "2026-11-19T10:50:56+00:00"
 }
