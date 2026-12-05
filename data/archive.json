@@ -1,5 +1,154 @@
 [
 {
+"id": "8483b137831ad3cf",
+"title": "Mixpanel discloses new security breach impacting customers",
+"link": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+"summary": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]",
+"date": "2026-12-05T20:33:30+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-05T20:43:09+00:00"
+},
+{
+"id": "9b8de0da4a23b9c1",
+"title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+"link": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+"summary": "Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet. [...]",
+"date": "2026-12-05T19:29:11+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia",
+"vuln"
+],
+"first_seen": "2026-12-05T20:43:09+00:00"
+},
+{
+"id": "50afcaf81d82fd0a",
+"title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+"link": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+"summary": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during tests of unreleased AI models, sit in some of the cryptography the internet reli…",
+"date": "2026-12-05T18:12:30+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia",
+"vuln"
+],
+"first_seen": "2026-12-05T20:43:09+00:00"
+},
+{
+"id": "adfec11ac3ac94f2",
+"title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+"link": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+"summary": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today. The campaigns have been running since at least Octo…",
+"date": "2026-12-05T17:28:53+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-05T20:43:09+00:00"
+},
+{
+"id": "3a40f2d15c4d6348",
+"title": "GL.iNet admits using reverse shells on routers during breach response",
+"link": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+"summary": "GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious. [...]",
+"date": "2026-12-05T15:05:15+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-05T20:43:09+00:00"
+},
+{
+"id": "09ee055036343232",
+"title": "CTM360: Fake Google Play and App Store pages push casino scams",
+"link": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
+"summary": "[...]",
+"date": "2026-12-05T14:10:19+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-05T20:43:09+00:00"
+},
+{
+"id": "2ce1bfce29ede572",
+"title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+"link": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+"summary": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027. From that date, under the plan Google announced yesterday, visitors to an a…",
+"date": "2026-12-05T11:17:01+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-04T21:00:33+00:00"
+},
+{
+"id": "615036abdf2c70e1",
+"title": "The State of Cybersecurity in the Age of AI",
+"link": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
+"summary": "Insights and innovations from the companies shaping what comes next Featuring: Cybersecurity is entering a period of rapid change. Cloud environments, interconnected applications, digital assets, and AI systems are expanding the attack surface, while attackers are using more soph…",
+"date": "2026-12-05T11:16:48+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-05T20:43:09+00:00"
+},
+{
+"id": "d4d78b40951e2af8",
+"title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+"link": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+"summary": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild. The vulnerabilities, which were patched by Veeam in August 2026 in version 9.3.0.35057, are listed below -…",
+"date": "2026-12-05T11:04:59+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-05T20:43:09+00:00"
+},
+{
 "id": "bf5b1116b5d1b399",
 "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
 "link": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
@@ -31,6 +180,108 @@
 "vuln"
 ],
 "first_seen": "2026-12-05T08:05:45+00:00"
+},
+{
+"id": "e2517d9cbd7c28ae",
+"title": "Utilizan imagen de Persio Maldonado en video creado con IA para promocionar plataforma piramidal",
+"link": "https://elnuevodiario.com.do/utilizan-imagen-de-persio-maldonado-en-video-creado-con-ia-para-promocionar-plataforma-piramidal/",
+"summary": "EL NUEVO DIARIO, SANTO DOMINGO. – La imagen del director del periódico El Nuevo Diario, Persio Maldonado Sánchez, está siendo utilizada sin su autorización en un video creado mediante Inteligencia Artificial (IA), que circula en redes socia ... (https://incidentdatabase.ai/cite/1…",
+"date": "2026-12-05T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-05T20:43:09+00:00"
+},
+{
+"id": "49d55e2ffb162dfb",
+"title": "Usan imagen de Persio Maldonado con IA para promover falsa plataforma de dinero",
+"link": "https://elseis.do/noticias/usan-imagen-de-persio-maldonado-con-ia-para-promover-falsa-plataforma-de-dinero",
+"summary": "El rostro de Persio Maldonado Sánchez, director del diario El Nuevo Diario, fue empleado sin su consentimiento en un audiovisual fabricado con inteligencia artificial (IA) que se difunde en redes sociales para promocionar un supuesto sistem ... (https://incidentdatabase.ai/cite/1…",
+"date": "2026-12-05T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-05T20:43:09+00:00"
+},
+{
+"id": "d17428950f6ba60c",
+"title": "Utilizan imagen de Persio Maldonado en video creado con IA para promocionar plataforma piramidal",
+"link": "https://encontextosocial.com/noticia/tecnologia/utilizan-imagen-de-persio-maldonado-en-video-creado-con-ia-para-promocionar-plataforma-piramidal",
+"summary": "EL NUEVO DIARIO, SANTO DOMINGO. – La imagen del director del periódico El Nuevo Diario, Persio Maldonado Sánchez, está siendo utilizada sin su autorización en un video creado mediante Inteligencia Artificial (IA), que circula en redes socia ... (https://incidentdatabase.ai/cite/1…",
+"date": "2026-12-05T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-05T20:43:09+00:00"
+},
+{
+"id": "4c9096eb7680817b",
+"title": "Utilizan imagen de Persio Maldonado en video creado con IA para promocionar plataforma piramidal",
+"link": "https://acronoticias.com/index.php/2026/12/02/utilizan-imagen-de-persio-maldonado-en-video-creado-con-ia-para-promocionar-plataforma-piramidal/",
+"summary": "EL NUEVO DIARIO, SANTO DOMINGO. – La imagen del director del periódico El Nuevo Diario, Persio Maldonado Sánchez, está siendo utilizada sin su autorización en un video creado mediante Inteligencia Artificial (IA), que circula en redes socia ... (https://incidentdatabase.ai/cite/1…",
+"date": "2026-12-05T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-05T20:43:09+00:00"
+},
+{
+"id": "72c8e51f153894f1",
+"title": "Usan imagen de periodista Persio Maldonado para estafar incautos",
+"link": "https://elgranerodelsur.com/2026/12/02/usan-imagen-de-periodista-persio-maldonado-estafar-incautos/",
+"summary": "SANTO DOMINGO. – Maldonado Sánchez aclaró este miércoles que nunca ha promocionado ni respaldado ese tipo de plataformas, por lo que calificó categóricamente como falso el audiovisual en el que aparece su imagen vinculada a una supuesta her ... (https://incidentdatabase.ai/cite/1…",
+"date": "2026-12-05T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-05T20:43:09+00:00"
+},
+{
+"id": "883cac2f4e222cce",
+"title": "Persio Maldonado denuncia uso no autorizado de su imagen en video de IA",
+"link": "https://infodiario.do/persio-maldonado-denuncia-uso-no-autorizado-de-su-imagen-en-video-de-ia/",
+"summary": "El director del periódico El Nuevo Diario, Persio Maldonado Sánchez, denunció que su imagen está siendo utilizada sin autorización en un video generado por Inteligencia Artificial (IA) que circula en redes sociales, promocionando una plataf ... (https://incidentdatabase.ai/cite/1…",
+"date": "2026-12-05T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-05T20:43:09+00:00"
 },
 {
 "id": "524e2ebfc0379675",
@@ -603,21 +854,6 @@
 "exploit",
 "vuln"
 ],
-"first_seen": "2026-12-04T21:00:33+00:00"
-},
-{
-"id": "2ce1bfce29ede572",
-"title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
-"link": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
-"summary": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027. From that date, under the plan Google announced yesterday, visitors to an a…",
-"date": "2026-12-04T09:56:39+00:00",
-"source": "The Hacker News",
-"kind": "media",
-"cote": "C",
-"group": "Médias",
-"cvss": null,
-"sev": null,
-"themes": [],
 "first_seen": "2026-12-04T21:00:33+00:00"
 },
 {
