@@ -1,5 +1,72 @@
 [
 {
+"id": "79b7166fde9a4797",
+"title": "Principal Financial Group hit by cyberattack, takes systems offline",
+"link": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
+"summary": "Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for customers over the past several days. [...]",
+"date": "2026-12-06T18:36:49+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-06T20:44:40+00:00"
+},
+{
+"id": "af6bbfa027ecd5ce",
+"title": "FBI urges automated defenses against AI-powered cyberattacks",
+"link": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
+"summary": "The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate incident response to counter the speed of these attacks. [...]",
+"date": "2026-12-06T17:23:14+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-06T20:44:40+00:00"
+},
+{
+"id": "3873e33ee28e048a",
+"title": "Monash IVF data breach exposes fertility, patient data",
+"link": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
+"summary": "Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of its patients. [...]",
+"date": "2026-12-06T15:13:25+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"sante",
+"fuite"
+],
+"first_seen": "2026-12-06T20:44:40+00:00"
+},
+{
+"id": "96ef8071a8961730",
+"title": "Serveurs : HPE mise sur AMD pour contrer Dell associé à Nvidia",
+"link": "https://www.lemagit.fr/actualites/366655623/Serveurs-HPE-mise-sur-AMD-pour-contrer-Dell-associe-a-Nvidia",
+"summary": "HPE assemble et commercialise les clusters de calcul Helios et Helion qu’AMD a imaginés pour exécuter les tâches d’inférence et d’IA agentique. Ces solutions se posent en alternatives aux baies que Dell implémente à partir des solutions Nvidia.",
+"date": "2026-12-06T07:26:00+00:00",
+"source": "LeMagIT",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-06T20:44:40+00:00"
+},
+{
 "id": "8483b137831ad3cf",
 "title": "Mixpanel discloses new security breach impacting customers",
 "link": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
@@ -297,6 +364,23 @@
 "sev": null,
 "themes": [],
 "first_seen": "2026-12-05T08:05:45+00:00"
+},
+{
+"id": "48cc61d0353ff170",
+"title": "CVE-2026-144884",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-144884",
+"summary": "A vulnerability was determined in D-Link DIR-505 1.10B02. The affected element is the function get_input_entries of the file webfile_cgi.cgi of the component Web UI. Executing a manipulation can lead to stack-based buffer overflow. The attack can be executed remotely. The exploit…",
+"date": "2026-12-04T21:17:56.150000+00:00",
+"source": "NVD · CVE critiques",
+"kind": "cve",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": 10.0,
+"sev": "crit",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-06T20:44:40+00:00"
 },
 {
 "id": "bad1ff8f8e4f5561",
