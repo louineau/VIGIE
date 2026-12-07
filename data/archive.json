@@ -1,5 +1,431 @@
 [
 {
+"id": "317c5bc42a3224ef",
+"title": "Finance : peut-on vraiment confier son compte bancaire à une IA ?",
+"link": "https://www.zdnet.fr/actualites/finance-peut-on-vraiment-confier-son-compte-bancaire-a-une-ia-509363.htm#xtor=RSS-1",
+"summary": "Les transactions bancaires seront bientôt réalisées par des agents IA. Mais entre risques de fuite de données, hallucinations et détournement des autorisations, cette nouvelle forme d’automatisation soulève d’importants enjeux de cybersécurité.",
+"date": "2026-12-07T10:12:55+00:00",
+"source": "ZDNet.fr",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia",
+"fuite"
+],
+"first_seen": "2026-12-07T08:38:02+00:00"
+},
+{
+"id": "db9c48056cd7ae76",
+"title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
+"link": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
+"summary": "On Sunday, Microsoft shared mitigations for a critical-severity Exchange Server zero-day flaw exploited in cross-site scripting (XSS) attacks targeting Outlook Web Access (OWA) users. [...]",
+"date": "2026-12-07T08:30:41+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": "crit",
+"themes": [
+"exploit",
+"vuln"
+],
+"first_seen": "2026-12-07T08:38:02+00:00"
+},
+{
+"id": "a4330164b88186ce",
+"title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
+"link": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
+"summary": "Cybersecurity researchers have disclosed multiple cyber espionage campaigns orchestrated by an India-nexus threat actor dubbed Patchwork (aka Chinastrats, Dropping Elephant, Louse, Operation Hangover, Quilted Tiger, and Zinc Emerson) targeting various organizations in Pakistan, C…",
+"date": "2026-12-07T08:28:10+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"vuln",
+"etat"
+],
+"first_seen": "2026-12-07T08:38:02+00:00"
+},
+{
+"id": "4a2a9a66590b206e",
+"title": "Google et Mozilla accélèrent l'abandon de P-256 après l'alerte de la NSA",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/google-et-mozilla-accelerent-l-abandon-de-p-256-apres-l-alerte-de-la-nsa",
+"summary": "Google et Mozilla accélèrent leur transition cryptographique après les avertissements de la NSA sur de récentes avancées en cryptanalyse. À partir du 15 mars 2027, Chrome prévoit de ne plus reconnaître les chaînes de certificats reposant sur des autorités de certification utilisa…",
+"date": "2026-12-07T08:15:00+00:00",
+"source": "Le Monde Informatique · Sécurité",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-07T08:38:02+00:00"
+},
+{
+"id": "ad298c34a650bc96",
+"title": "Anthropic et OpenAI accélèrent leur migration post-quantique après des découvertes cryptographiques",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/anthropic-et-openai-accelerent-leur-migration-post-quantique-apres-des-decouvertes-cryptographiques",
+"summary": "Grâce à des modèles d'IA encore inédits, Anthropic et OpenAI affirment avoir découvert, indépendamment, des faiblesses dans les fondements mathématiques de certains mécanismes cryptographiques. Sans dévoiler les algorithmes concernés, les deux entreprises renforcent leurs protect…",
+"date": "2026-12-07T08:00:00+00:00",
+"source": "Le Monde Informatique · Sécurité",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-07T08:38:02+00:00"
+},
+{
+"id": "dd9531ad2d5cfbe3",
+"title": "Standard Chartered suspend ses services bancaires en ligne pour renforcer sa cybersécurité",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/standard-chartered-suspend-ses-services-bancaires-en-ligne-pour-renforcer-sa-cybersecurite",
+"summary": "La banque britannique Standard Chartered a temporairement interrompu ses services bancaires numériques dans plusieurs pays d'Asie, d'Afrique et du Moyen-Orient afin de déployer des mesures de sécurité supplémentaires. Si le rétablissement des plateformes est engagé, l'établisseme…",
+"date": "2026-12-07T07:45:00+00:00",
+"source": "Le Monde Informatique · Sécurité",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-07T08:38:02+00:00"
+},
+{
+"id": "4db34a6fbcfcfd1f",
+"title": "Microsoft 365 : une campagne de phishing compromet 305 organisations",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-365-une-campagne-de-phishing-compromet-305-organisations",
+"summary": "Une campagne de phishing ciblant Microsoft 365 a conduit à 468 enregistrements frauduleux d'appareils dans Microsoft Entra ID en novembre 2026. Selon les chercheurs de Huntress, 326 identités ont été compromises au sein de 305 organisations. Particularité de cette attaque : les p…",
+"date": "2026-12-07T07:30:00+00:00",
+"source": "Le Monde Informatique · Sécurité",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"identite"
+],
+"first_seen": "2026-12-07T08:38:02+00:00"
+},
+{
+"id": "76a07d1dce92d0fe",
+"title": "Artex aurait été utilisé pour pirater des systèmes de la CIA et du FBI",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/artex-aurait-ete-utilise-pour-pirater-des-systemes-de-la-cia-et-du-fbi",
+"summary": "Des cyberattaquants liés à la Chine auraient exploité le framework d'IA agentique Artex pour compromettre plusieurs systèmes informatiques gouvernementaux américains, notamment ceux utilisés par la CIA, le FBI et le département de l'Agriculture. Initialement conçu pour les tests…",
+"date": "2026-12-07T07:20:00+00:00",
+"source": "Le Monde Informatique · Sécurité",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-07T08:38:02+00:00"
+},
+{
+"id": "6a77d523659b3097",
+"title": "Binance engage 10 M$ pour préparer les cryptomonnaies au risque quantique",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/binance-engage-10-m-pour-preparer-les-cryptomonnaies-au-risque-quantique",
+"summary": "Binance lance un programme d'au moins 10 M$ pour financer la recherche et les outils nécessaires à la migration des blockchains vers la cryptographie post-quantique. La plateforme prévoit également de renforcer la sécurité de ses portefeuilles hors ligne, sur fond d'inquiétudes l…",
+"date": "2026-12-07T07:00:01+00:00",
+"source": "Le Monde Informatique · Sécurité",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-07T08:38:02+00:00"
+},
+{
+"id": "21cec637880ad0d7",
+"title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+"link": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+"summary": "Attackers are exploiting a previously unknown vulnerability in Outlook Web Access, the webmail interface of on-premises Microsoft Exchange Server, Microsoft said on Sunday. A specially crafted email can run malicious JavaScript in the reader's webmail session when it is opened an…",
+"date": "2026-12-07T06:16:21+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": "crit",
+"themes": [
+"exploit",
+"vuln"
+],
+"first_seen": "2026-12-07T08:38:02+00:00"
+},
+{
+"id": "a8d91b3007eaadab",
+"title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
+"link": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
+"summary": "Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions. The vulnerability, tracked as CVE-2026-129817, carries a CVSS score of 9.8. It has been described as a cas…",
+"date": "2026-12-07T05:42:14+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": 9.8,
+"sev": "crit",
+"themes": [
+"ia",
+"vuln"
+],
+"first_seen": "2026-12-07T08:38:02+00:00"
+},
+{
+"id": "54c08ccc0b869464",
+"title": "Succinct Post-Quantum Zero-Knowledge Proofs of Floating-Point Language-Model Inference",
+"link": "https://arxiv.org/abs/2612.06368",
+"summary": "arXiv:2612.06368v1 Announce Type: new Abstract: Large language models are usually served through interfaces that keep their weights secret, and a user cannot check that an answer was really computed by the advertised model and not by a cheaper substitute. The provider can settle…",
+"date": "2026-12-07T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-07T08:38:02+00:00"
+},
+{
+"id": "918bbf6781391855",
+"title": "WiREBench: Evaluating AI Agents' Capabilities in Reverse-Engineering Black-Box Applications in the Real World",
+"link": "https://arxiv.org/abs/2612.06370",
+"summary": "arXiv:2612.06370v1 Announce Type: new Abstract: As frontier AI technologies dramatically improve their abilities to perform cyber-security and reverse-engineering tasks, it is critical to rigorously and realistically track their capabilities in these domains. Increased agent capa…",
+"date": "2026-12-07T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-07T08:38:02+00:00"
+},
+{
+"id": "7dabd66c11aa3e0d",
+"title": "Cryptography for Secure Cooperation among AI Agents",
+"link": "https://arxiv.org/abs/2612.06371",
+"summary": "arXiv:2612.06371v1 Announce Type: new Abstract: Cooperation between agents in AI systems can improve safety and efficiency, but communication between agents raises collusion and privacy concerns. Agents may hide information in ordinary-looking messages, and such steganography can…",
+"date": "2026-12-07T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-07T08:38:02+00:00"
+},
+{
+"id": "67eaeab37347f181",
+"title": "Rewriting Can Delete but Not Restore: A Sabotage-Evasion Tradeoff in Defending Fact-Checkers against Persuasion Attacks",
+"link": "https://arxiv.org/abs/2612.06430",
+"summary": "arXiv:2612.06430v1 Announce Type: new Abstract: Persuasion attacks rewrite a claim with rhetorical techniques, such as appeals to authority or deliberate vagueness, while keeping it just as true or false. They make fact-checkers fail in two opposite ways: true claims get rejected…",
+"date": "2026-12-07T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-07T08:38:02+00:00"
+},
+{
+"id": "ccfce8e8c5101ce5",
+"title": "Too Many Paths to Forget: Adaptive Layer Skipping Defeats Unlearning in Vision-Language Models",
+"link": "https://arxiv.org/abs/2612.06638",
+"summary": "arXiv:2612.06638v1 Announce Type: new Abstract: Machine unlearning aims to remove harmful capabilities or sensitive information from trained models, with robustness typically evaluated by testing whether adversarial prompts can recover the erased content. We show that this evalua…",
+"date": "2026-12-07T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-07T08:38:02+00:00"
+},
+{
+"id": "29e4bea07a74df17",
+"title": "Correct but Unsafe: Memory- and Thread-Safety Violations in LLM-Generated CUDA Kernels",
+"link": "https://arxiv.org/abs/2612.06798",
+"summary": "arXiv:2612.06798v1 Announce Type: new Abstract: LLM-based coding agents now write GPU kernels in minutes. Agentic optimization loops and kernel benchmark leaderboards accept these kernels once they pass a handful of tests. Yet passing those tests says nothing about their memory o…",
+"date": "2026-12-07T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-07T08:38:02+00:00"
+},
+{
+"id": "e53493d9fb1dce17",
+"title": "Should LLM Agents Override a Strong Intrusion Detector? Measuring Corrections and Harms",
+"link": "https://arxiv.org/abs/2612.06885",
+"summary": "arXiv:2612.06885v1 Announce Type: new Abstract: Large language model (LLM) agents are increasingly used in cybersecurity, but their ability to improve intrusion detection remains unclear. This study evaluates five machine learning models using the CICIDS2017 dataset containing 2,…",
+"date": "2026-12-07T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-07T08:38:02+00:00"
+},
+{
+"id": "8446521fe21b7aa3",
+"title": "SoK: Security Benchmarking for Autonomous AI Agents",
+"link": "https://arxiv.org/abs/2612.06948",
+"summary": "arXiv:2612.06948v1 Announce Type: new Abstract: Large Language Model (LLM)-based agents are rapidly evolving from stateless text generators into tool-integrated, stateful, and multi-agent systems operating over live digital infrastructure. While prior work catalogs agentic threat…",
+"date": "2026-12-07T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-07T08:38:02+00:00"
+},
+{
+"id": "1e780083d9bd07fc",
+"title": "From Exploits to Guidelines: What LLMs Can and Cannot Automate in IoT Threat Intelligence",
+"link": "https://arxiv.org/abs/2612.07019",
+"summary": "arXiv:2612.07019v1 Announce Type: new Abstract: IoT security guidelines aim to prevent exploitable vulnerabilities, and the EU Cyber Resilience Act will require products to reach the market without known exploitable vulnerabilities. To our knowledge, no study has compared such gu…",
+"date": "2026-12-07T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia",
+"vuln",
+"regl"
+],
+"first_seen": "2026-12-07T08:38:02+00:00"
+},
+{
+"id": "12300cdf5da9cb74",
+"title": "ShiftShield: Detecting Jailbreak Attacks against Large Vision-Language Models via Monitoring Perception-to-Decision Safety Dynamics",
+"link": "https://arxiv.org/abs/2612.07106",
+"summary": "arXiv:2612.07106v1 Announce Type: new Abstract: Large Vision-Language Models (LVLMs) are vulnerable to evolving jailbreak attacks, which bypass their safety alignment and pose significant security threats. Existing defenses primarily modify the target model or perform inference-t…",
+"date": "2026-12-07T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-07T08:38:02+00:00"
+},
+{
+"id": "79bf8e7a3936133b",
+"title": "Puces IA : avec Trainium3SR, AWS se dote d’une mémoire 58 fois plus rapide",
+"link": "https://www.lemagit.fr/actualites/366655663/Puces-IA-avec-Trainium3SR-AWS-se-dote-dune-memoire-58-fois-plus-rapide",
+"summary": "Trainium3SR n’est pas une nouvelle version du Trainium3 de l’année dernière, mais un ensemble qui associe à l’accélérateur existant des puces fortement pourvues en mémoire SRAM pour générer cinq fois plus rapidement des tokens.",
+"date": "2026-12-07T02:39:00+00:00",
+"source": "LeMagIT",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-07T08:38:02+00:00"
+},
+{
+"id": "def52dc26a1174f6",
+"title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
+"link": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
+"summary": "An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to \"hack back\" and compromise the attacker's environment. [...]",
+"date": "2026-12-06T21:27:55+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia",
+"vuln"
+],
+"first_seen": "2026-12-07T08:38:02+00:00"
+},
+{
+"id": "aed2d28d20a6af93",
+"title": "Liberty Mutual investigates data breach after hackers email customers",
+"link": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
+"summary": "Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information. [...]",
+"date": "2026-12-06T21:01:30+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ransomware",
+"fuite"
+],
+"first_seen": "2026-12-07T08:38:02+00:00"
+},
+{
+"id": "d4f767585b7d663b",
+"title": "Réseaux Critiques",
+"link": "https://www.nolimitsecu.fr/reseaux-critiques/",
+"summary": "Episode #561 consacré aux réseaux critiques avec Arnaud COMBIER et Vincent CARDON The post Réseaux Critiques appeared first on NoLimitSecu .",
+"date": "2026-12-06T20:44:00+00:00",
+"source": "NoLimitSecu",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-07T08:38:02+00:00"
+},
+{
 "id": "79b7166fde9a4797",
 "title": "Principal Financial Group hit by cyberattack, takes systems offline",
 "link": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
@@ -65,6 +491,433 @@
 "ia"
 ],
 "first_seen": "2026-12-06T20:44:40+00:00"
+},
+{
+"id": "4d61b98311b7d79b",
+"title": "আজহারী, তাসনিম জারার নামে ডিপফেক ভিডিও বানিয়ে ভুয়া ওষুধ বিক্রি, গ্রেপ্তার ১০",
+"link": "https://www.prothomalo.com/bangladesh/crime/r3i80y9irl",
+"summary": "কৃত্রিম বুদ্ধিমত্তা (এআই) প্রযুক্তি ব্যবহার করে ইসলামি বক্তা মিজানুর রহমান আজহারী, ডা. তাসনিম জারা ও ডা. জাহাঙ্গীর কবীরের ডিপফেক ভিডিও বানিয়ে ভুয়া বিজ্ঞাপন তৈরি করে যৌন উত্তেজক ওষুধ বিক্রির সঙ্গে জড়িত ১০ প্রতারককে গ্রেপ্তার করেছে পুলিশ। আজ ... (https://incidentdatabase.ai/cite/18…",
+"date": "2026-12-06T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-07T08:38:02+00:00"
+},
+{
+"id": "5d63e79b65e419ff",
+"title": "10 arrested for using AI deepfake ads of public figures to sell illegal drugs",
+"link": "https://www.dhakatribune.com/bangladesh/crime/408651/10-arrested-for-using-ai-deepfake-ads-of-public",
+"summary": "Police have arrested 10 individuals accused of producing fake advertisements using the names and identities of prominent public figures, including Islamic speaker Mizanur Rahman Azhari, to promote and sell illegal aphrodisiac drugs. The ar ... (https://incidentdatabase.ai/cite/18…",
+"date": "2026-12-06T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-07T08:38:02+00:00"
+},
+{
+"id": "6543c8da46b21626",
+"title": "How AI deepfakes of trusted figures are being used to promote unapproved medicines in Bangladesh",
+"link": "https://globalvoices.org/2026/12/04/how-ai-deepfakes-of-trusted-figures-are-being-used-to-promote-unapproved-medicines-in-bangladesh/",
+"summary": "Dr. Jahangir Kabir, who drew nearly three million YouTube subscribers with his videos on health, diabetes, and lifestyle changes, felt compelled in April 2025 to set the record straight. “Dr. Jahangir Kabir does not sell any medicines,” he ... (https://incidentdatabase.ai/cite/18…",
+"date": "2026-12-06T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia",
+"sante"
+],
+"first_seen": "2026-12-07T08:38:02+00:00"
+},
+{
+"id": "8f94eaef6e2dcd43",
+"title": "Settlement Agreement",
+"link": "https://www.justice.gov/crt/media/1432361/dl",
+"summary": "THIS SETTLEMENT AGREEMENT (the “Agreement”), the terms of which are set forth in Parts II and III below, is made and entered into by and between Elegant Enterprise-Wide Solutions, Inc. (“Respondent”) and the United States Department of Just ... (https://incidentdatabase.ai/cite/1…",
+"date": "2026-12-06T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-07T08:38:02+00:00"
+},
+{
+"id": "8f0b2d0b18f813bb",
+"title": "AI-Generated Job Ads Discriminated Against US Workers, Says Civil Rights Unit",
+"link": "https://www.insurancejournal.com/news/east/2026/02/27/859822.htm",
+"summary": "The Department of Justice (DOJ) reported it has secured a settlement agreement with a Virginia information technology services firm that is says discriminated against U.S. workers by advertising jobs with unauthorized citizenship status res ... (https://incidentdatabase.ai/cite/1…",
+"date": "2026-12-06T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-07T08:38:02+00:00"
+},
+{
+"id": "a4562cd754cf13e0",
+"title": "Justice Department settles with Va. company accused of excluding U.S. workers from jobs",
+"link": "https://valawyersweekly.com/2026/02/27/justice-rules-dept-settlement-virginia-job-ad-restrictions/",
+"summary": "The U.S. Department of Justice’s Civil Rights Division has reached a settlement with a Virginia IT company accused of posting job advertisements in violation of the Immigration and Nationality Act. According to a Feb. 25 news release from ... (https://incidentdatabase.ai/cite/187…",
+"date": "2026-12-06T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-07T08:38:02+00:00"
+},
+{
+"id": "a12ff464a1b64192",
+"title": "Department of Justice Obtains Settlement Based on AI-Generated Job Advertisements",
+"link": "https://www.berkshireassociates.com/blog/department-of-justice-obtains-settlement-based-on-ai-generated-job-advertisements",
+"summary": "On Wednesday February 25th, the Department of Justice’s (DOJ) Civil Rights Division announced a settlement with Elegant Enterprise-Wide Solutions, an IT professional services company, alleging that their job advertisements generated by arti ... (https://incidentdatabase.ai/cite/1…",
+"date": "2026-12-06T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-07T08:38:02+00:00"
+},
+{
+"id": "66de384898a736c1",
+"title": "Video shows Waymo car cross police tape in Phoenix days after freeway pause",
+"link": "https://www.fox10phoenix.com/news/video-shows-waymo-car-cross-police-tape-phoenix-days-after-freeway-pause",
+"summary": "PHOENIX - New video shows a driverless Waymo car cross through police tape at an active crash scene in Phoenix, just days after the company pulled its robotaxis off Phoenix freeways. Residents are still going to be able to take Waymos arou ... (https://incidentdatabase.ai/cite/18…",
+"date": "2026-12-06T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-07T08:38:02+00:00"
+},
+{
+"id": "3df45d4675b244b7",
+"title": "A Driverless Waymo Crossed Phoenix Police Tape at a Crash With 2 Seriously Hurt, and an Officer Had to Phone Waymo to Get It Out",
+"link": "https://theautowire.com/2026/12/02/driverless-waymo-phoenix-police-tape-crash-scene/",
+"summary": "A driverless Waymo with nobody inside crossed yellow police tape and rolled into a Phoenix, Arizona, intersection on Friday night, Nov. 20, where officers were working a crash that had left two people seriously injured. That was the same da ... (https://incidentdatabase.ai/cite/1…",
+"date": "2026-12-06T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-07T08:38:02+00:00"
+},
+{
+"id": "fe871aa2d83e18d9",
+"title": "Use of AI Leads Two DOJ Lawyers to Face Potential Bar Discipline",
+"link": "https://news.bloomberglaw.com/us-law-week/use-of-ai-leads-two-doj-lawyers-to-face-potential-bar-discipline",
+"summary": "The Justice Department’s internal ethics watchdog has referred two of its attorneys for possible bar discipline over their use of artificial intelligence in conducting government work. One of the lawyers filed an AI-generated brief with fa ... (https://incidentdatabase.ai/cite/18…",
+"date": "2026-12-06T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-07T08:38:02+00:00"
+},
+{
+"id": "bfa9df8ff157de18",
+"title": "2 DOJ lawyers face potential discipline over AI use",
+"link": "https://www.abajournal.com/news/article/two-doj-lawyers-face-potential-discipline-over-ai-use",
+"summary": "The U.S. Department of Justice’s Office of Professional Responsibility—its internal ethics watchdog—on Tuesday revealed that it has referred two of its attorneys for potential bar discipline over their use of artificial intelligence in doin ... (https://incidentdatabase.ai/cite/1…",
+"date": "2026-12-06T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-07T08:38:02+00:00"
+},
+{
+"id": "66d2cb4382cafb7f",
+"title": "The Confidentiality Breach Happened Before the AI Answered.",
+"link": "https://aiesquire.io/blog/lawyer-public-ai-protective-order-confidentiality",
+"summary": "The document carried a header saying it was covered by a tribunal's protective order. A Justice Department lawyer uploaded it to a public artificial intelligence platform anyway. A later review found another protected document and Departmen ... (https://incidentdatabase.ai/cite/1…",
+"date": "2026-12-06T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-07T08:38:02+00:00"
+},
+{
+"id": "c8e400349324feac",
+"title": "DOJ Refers Two of Its Own Lawyers Over AI Use",
+"link": "https://legaltechcircle.com/insights/doj-opr-ai-misconduct-referrals/",
+"summary": "Most AI misconduct stories so far have involved private lawyers and fake citations. This week the Justice Department published findings against two of its own attorneys, and only one of them is about citations. The other is about where conf ... (https://incidentdatabase.ai/cite/1…",
+"date": "2026-12-06T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-07T08:38:02+00:00"
+},
+{
+"id": "dc8abb443b37377d",
+"title": "Two US Justice Department lawyers face misconduct inquiries over AI use",
+"link": "https://www.reuters.com/legal/government/two-us-justice-department-lawyers-face-misconduct-inquiries-over-ai-use-2026-11-18/",
+"summary": "WASHINGTON, Nov 18 (Reuters) - Two US government lawyers violated professional conduct rules in their ​use of artificial intelligence, including the disclosure of confidential documents to a public AI platform and ‌misleading statements mad ... (https://incidentdatabase.ai/cite/1…",
+"date": "2026-12-06T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-07T08:38:02+00:00"
+},
+{
+"id": "cef2f62737eb27ad",
+"title": "Moçambique. Governador de Gaza recebeu 3 mil motorizadas para auto-emprego jovem em Xai-Xai?",
+"link": "https://poligrafoafrica.com/fact-check/mocambique-governador-de-gaza-recebeu-3-mil-motorizadas-para-auto-emprego-jovem-em-xai-xai/",
+"summary": "“Aos 08 de Novembro de 2026, sua excelência, governador Alfeu Constantino Cuna, recebeu 3 mil motorizadas de auto-emprego, uma acção enquadrada num programa Meu Kit Meu Emprego (INEP, IP), cujo objectivo é disponibilizar oportunidades de em ... (https://incidentdatabase.ai/cite/1…",
+"date": "2026-12-06T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-07T08:38:02+00:00"
+},
+{
+"id": "87f406e245f64b0c",
+"title": "Moçambique: Gaza aposta no autoemprego juvenil com entrega de três mil motorizadas para táxi-mota em Xai-Xai",
+"link": "https://e-global.pt/noticias/lusofonia/mocambique/mocambique-gaza-aposta-no-autoemprego-juvenil-com-entrega-de-tres-mil-motorizadas-para-taxi-mota-em-xai-xai/",
+"summary": "Três mil jovens da cidade de Xai-Xai poderão beneficiar de novas oportunidades de geração de rendimento através da iniciativa “Meu Kit, Meu Emprego”, promovida pelo Instituto Nacional de Emprego (INEP, IP), em parceria com o projecto AFEC/C ... (https://incidentdatabase.ai/cite/1…",
+"date": "2026-12-06T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-07T08:38:02+00:00"
+},
+{
+"id": "c23761f09a836e4c",
+"title": "Guard Identifies AI-Generated Fake Videos",
+"link": "https://www.nationalguard.mil/News/Press-Releases/Article/4213989/guard-identifies-ai-generated-fake-videos/",
+"summary": "ARLINGTON, Va. -- Several videos from “Bob” have been making the rounds online. They are fake. Red flags indicating a fake: The uniform name tape reads “Bob,” his rank reads “E-6,” and there is gibberish where “U.S. Army” should appear. In ... (https://incidentdatabase.ai/cite/18…",
+"date": "2026-12-06T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-07T08:38:02+00:00"
+},
+{
+"id": "b0f02c823d313dc9",
+"title": "Social media algorithms boost L.A. protest misinformation in ‘combustible’ environment",
+"link": "https://www.cnn.com/2025/06/10/media/los-angeles-protests-misinformation-x-tiktok",
+"summary": "Offline, in real-world Los Angeles, most Angelenos are having a perfectly normal day. But online, the fires and riots are still raging. The powerful algorithms that fuel social media platforms are feeding users days-old and sometimes compl ... (https://incidentdatabase.ai/cite/18…",
+"date": "2026-12-06T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-07T08:38:02+00:00"
+},
+{
+"id": "ffe708b00731e3bb",
+"title": "Fake videos and AI chatbots drive disinformation about LA protests",
+"link": "https://www.independent.co.uk/news/world/americas/us-politics/los-angeles-protests-fake-ai-videos-b2768507.html",
+"summary": "A rioter admitting he was \"paid to be here\". A National Guard soldier filming himself being bombarded by \"balloons full of oil\". A young man declaring his intention to \"peacefully protest\", before throwing a Molotov cocktail. These are som ... (https://incidentdatabase.ai/cite/18…",
+"date": "2026-12-06T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-07T08:38:02+00:00"
+},
+{
+"id": "2fbb1c8f9e1829e4",
+"title": "The US Navy is building a drone fleet to take on China. It's not going well.",
+"link": "https://www.reuters.com/business/aerospace-defense/us-navy-is-building-drone-fleet-take-china-its-not-going-well-2025-08-20/",
+"summary": "NEW YORK, Aug 20 (Reuters) - During a U.S. naval test off the California coast last month, which was designed to showcase the Pentagon’s top autonomous drone boats, one vessel stalled unexpectedly. As officials scrambled to fix a software ... (https://incidentdatabase.ai/cite/187…",
+"date": "2026-12-06T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-07T08:38:02+00:00"
+},
+{
+"id": "a1e1e860945b7640",
+"title": "U.S. Navy autonomous drone boat tests face collisions, software glitches",
+"link": "https://anewz.tv/world/world-news/12223/us-navy-develops-drone-fleet-to-counter-china/news",
+"summary": "During recent U.S. Navy tests off California, autonomous drone boats faced collisions and software glitches, highlighting challenges in developing unmanned maritime fleets. One vessel stalled while another crashed into it, and in a separate ... (https://incidentdatabase.ai/cite/1…",
+"date": "2026-12-06T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-07T08:38:02+00:00"
+},
+{
+"id": "a569d126a8c15905",
+"title": "New Video Shows Rare Drone-on-Drone Boat Collision off California",
+"link": "https://maritime-executive.com/article/new-video-shows-rare-drone-on-drone-boat-collision-off-california",
+"summary": "Reuters has released video footage of a collision between two cutting-edge drone boats off the coast of California last month. The incident appears to be the first high profile case of an accidental drone-on-drone vessel casualty. The brie ... (https://incidentdatabase.ai/cite/18…",
+"date": "2026-12-06T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-07T08:38:02+00:00"
+},
+{
+"id": "2d88888c0366f5d0",
+"title": "U.S. Customs and Border Protection says photos of travelers were taken in a data breach",
+"link": "https://www.washingtonpost.com/technology/2019/06/10/us-customs-border-protection-says-photos-travelers-into-out-country-were-recently-taken-data-breach/",
+"summary": "U.S. Customs and Border Protection officials said Monday that photos of travelers had been compromised as part of a “malicious cyberattack,” raising concerns over how federal officials’ expanding surveillance efforts could imperil Americans ... (https://incidentdatabase.ai/cite/1…",
+"date": "2026-12-06T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia",
+"fuite"
+],
+"first_seen": "2026-12-07T08:38:02+00:00"
+},
+{
+"id": "81c1d16b75ac7574",
+"title": "Review of CBP’s Major Cybersecurity Incident during a 2019 Biometric Pilot",
+"link": "https://www.oig.dhs.gov/sites/default/files/assets/2020-09/OIG-20-71-Sep20.pdf",
+"summary": "Background The Department of Homeland Security has primary responsibility for securing U.S. borders from illegal activity and promoting lawful travel and trade. Within DHS, U.S. Customs and Border Protection (CBP) is charged with keeping t ... (https://incidentdatabase.ai/cite/18…",
+"date": "2026-12-06T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-07T08:38:02+00:00"
+},
+{
+"id": "a037b885afb805aa",
+"title": "La Policía Nacional esclarece una compleja trama de usurpación de identidad e identifica a una ciberdelincuente internacional",
+"link": "https://elfarodemelilla.es/la-policia-nacional-esclarece-una-compleja-trama-de-usurpacion-de-identidad-e-identifica-a-una-ciberdelincuente-internacional/",
+"summary": "Agentes de la Unidad de Delincuencia Especializada y Violenta (UDEV) de la Brigada Provincial de Policía Judicial de la Jefatura Superior de Policía de Melilla, se hicieron cargo de la investigación de una denuncia presentada por una ciudad ... (https://incidentdatabase.ai/cite/1…",
+"date": "2026-12-06T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-07T08:38:02+00:00"
 },
 {
 "id": "8483b137831ad3cf",
@@ -24207,23 +25060,6 @@
 "sev": null,
 "themes": [
 "vuln"
-],
-"first_seen": "2026-11-19T10:50:56+00:00"
-},
-{
-"id": "211020fc643e7d1b",
-"title": "Auto mode is now the default in Claude Code for Pro, Max, and Team plans",
-"link": "https://simonwillison.net/2026/Aug/8/auto-mode/",
-"summary": "Auto mode is now the default in Claude Code for Pro, Max, and Team plans Anthropic are really confident in Claude Code's auto mode , to the point that they are making it the default setting for new sessions in most Claude Code plans starting on August 14th. This was one of the to…",
-"date": "2026-08-08T22:36:03+00:00",
-"source": "Simon Willison · Prompt injection",
-"kind": "recherche",
-"cote": "B",
-"group": "Sécurité de l'IA",
-"cvss": null,
-"sev": null,
-"themes": [
-"ia"
 ],
 "first_seen": "2026-11-19T10:50:56+00:00"
 }
