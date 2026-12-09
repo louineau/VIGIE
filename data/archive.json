@@ -1,5 +1,902 @@
 [
 {
+"id": "33903d72056cff36",
+"title": "« 10% du budget informatique à la cyber » : cet objectif que les pouvoirs publics peinent à concrétiser",
+"link": "https://www.zdnet.fr/actualites/10-du-budget-informatique-a-la-cyber-cet-objectif-que-les-pouvoirs-publics-peinent-a-concretiser-509531.htm#xtor=RSS-1",
+"summary": "Après Sébastien Lecornu, qui en a fait un objectif budgétaire à atteindre, le forum Incyber et l’association Hexatrust poussent également à une hausse des budgets.",
+"date": "2026-12-09T11:12:10+00:00",
+"source": "ZDNet.fr",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-09T11:43:38+00:00"
+},
+{
+"id": "53ea0e988448c319",
+"title": "Emperador ransomware uses new SystemKiller tool to disable security",
+"link": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
+"summary": "A relatively new ransomware group called Emperador is using a Microsoft-signed, custom tool called SystemKiller that can disable security products from 30 vendors before encrypting files. [...]",
+"date": "2026-12-09T11:00:00+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ransomware"
+],
+"first_seen": "2026-12-09T11:43:38+00:00"
+},
+{
+"id": "b71f0a258b7b8cca",
+"title": "Ivanti warns of max-severity ITSM remote code execution flaw",
+"link": "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/",
+"summary": "​Ivanti has patched a maximum-severity flaw in its IT Service Management (ITSM) platforms that can be exploited to gain remote code execution on unpatched systems. [...]",
+"date": "2026-12-09T10:50:25+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": "high",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-09T11:43:38+00:00"
+},
+{
+"id": "80f8fe46f5250759",
+"title": "Microsoft fixes boot issues caused by recent Windows updates",
+"link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/",
+"summary": "Microsoft has resolved a known issue that caused boot problems on systems with outdated PxHlpa64.sys drivers after installing Windows 11 updates released since October 2026. [...]",
+"date": "2026-12-09T09:44:22+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-09T11:43:38+00:00"
+},
+{
+"id": "743e286dec6a293e",
+"title": "L'IA et le Bitcoin : Anthropic interdit l'usage de Claude pour casser la cryptographie",
+"link": "https://www.zdnet.fr/actualites/lia-et-le-bitcoin-anthropic-interdit-lusage-de-claude-pour-casser-la-cryptographie-509545.htm#xtor=RSS-1",
+"summary": "Après les craintes autour de l’IA et du chiffrement, qui ont pesé sur le bitcoin, Anthropic interdit d'utiliser ses modèles pour casser la cryptographie répandue, y compris aux chercheurs en sécurité vérifiés.",
+"date": "2026-12-09T09:12:00+00:00",
+"source": "ZDNet.fr",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-09T11:43:38+00:00"
+},
+{
+"id": "27bfce7b1d8fded5",
+"title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
+"link": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
+"summary": "A critical vulnerability dubbed NemesIIS (CVE-2026-142748) in Microsoft's Internet Information Services (IIS) web server and ASP.NET can be exploited with a single unauthenticated HTTP request to breach corporate applications built on them, from Exchange email to RD Web Access an…",
+"date": "2026-12-09T09:00:37+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": "crit",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-09T11:43:38+00:00"
+},
+{
+"id": "904d25cbadadeb69",
+"title": "SAP patches max severity flaws in Commerce Cloud, API Gateway",
+"link": "https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/",
+"summary": "SAP released its December security updates with patches for 24 vulnerabilities, including two maximum-severity issues affecting its Commerce Cloud software and Kyma API Gateway. [...]",
+"date": "2026-12-09T08:25:38+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-09T11:43:38+00:00"
+},
+{
+"id": "97be1da1f0085179",
+"title": "Bruxelles donne six mois à AWS et Azure pour se conformer au DMA",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/bruxelles-donne-six-mois-a-aws-et-azure-pour-se-conformer-au-dma",
+"summary": "La Commission européenne impose à Amazon et Microsoft de se conformer au Digital Markets Act sous six mois. L’objectif est de faciliter la migration des entreprises vers d'autres fournisseurs cloud.",
+"date": "2026-12-09T07:44:36+00:00",
+"source": "Le Monde Informatique · Sécurité",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-09T11:43:38+00:00"
+},
+{
+"id": "6348a63569da729d",
+"title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
+"link": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
+"summary": "A flaw in HTTP.sys, the Windows driver that answers web requests for IIS, can leak a server's memory to anyone who can reach it over the network. Researchers at the security companies HWG Sababa and Equixly demonstrated in a lab that the leak can expose an ASP.NET application's c…",
+"date": "2026-12-09T07:04:21+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": "high",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-09T11:43:38+00:00"
+},
+{
+"id": "134cf6f58fbcfa18",
+"title": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
+"link": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
+"summary": "A critical vulnerability in classic ASP.NET, the web framework that runs on the .NET Framework, allows attackers to run code without logging in on unpatched Internet Information Services (IIS) servers that have ASP.NET enabled. Microsoft fixed the flaw, tracked as CVE-2026-142748…",
+"date": "2026-12-09T06:42:54+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": "crit",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-09T11:43:38+00:00"
+},
+{
+"id": "694b664bacc6069a",
+"title": "Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them",
+"link": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html",
+"summary": "Microsoft closed out 2026 with fixes for a record 1,329 security flaws in its products, including two vulnerabilities that have been flagged as publicly known at the time of the release. Of these vulnerabilities, 811 security flaws have been addressed in Windows, 220 in Office, 1…",
+"date": "2026-12-09T06:22:36+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-09T11:43:38+00:00"
+},
+{
+"id": "31259a415776392d",
+"title": "Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login",
+"link": "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html",
+"summary": "Ivanti, SAP, and WatchGuard released patches yesterday for critical flaws in their enterprise software and firewalls, including three rated a maximum 10.0 on the CVSS scale that need no login to exploit. The most severe allows a remote attacker to run code on Ivanti IT Service Ma…",
+"date": "2026-12-09T06:22:09+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": 10.0,
+"sev": "crit",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-09T11:43:38+00:00"
+},
+{
+"id": "27af4e6dfc9bd1f9",
+"title": "Selection Biases in LLM Attack Agents: Vulnerabilities as Deception Surfaces",
+"link": "https://arxiv.org/abs/2612.12039",
+"summary": "arXiv:2612.12039v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly used in offensive security workflows, where they may need to decide which vulnerability to investigate or exploit first. Prior work has largely studied whether LLM-based systems can expl…",
+"date": "2026-12-09T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia",
+"vuln"
+],
+"first_seen": "2026-12-09T11:43:38+00:00"
+},
+{
+"id": "9ef29149ae337638",
+"title": "PIDSBench: Towards Solid Ground for Evaluating Provenance-based Intrusion Detection",
+"link": "https://arxiv.org/abs/2612.12181",
+"summary": "arXiv:2612.12181v1 Announce Type: new Abstract: Provenance-based intrusion detection has become an active research area in response to Advanced Persistent Threats (APTs). However, current evaluation practices and datasets can lead to misleading assessments of detection performanc…",
+"date": "2026-12-09T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-09T11:43:38+00:00"
+},
+{
+"id": "e5cf7fae31f11a46",
+"title": "Layered Role Authorization for LLM-Enabled Smart-Home Assistants: Execution-Time Enforcement Against Prompt Injection",
+"link": "https://arxiv.org/abs/2612.12274",
+"summary": "arXiv:2612.12274v1 Announce Type: new Abstract: Large language model (LLM)-enabled smart-home assistants translate natural-language requests and contextual information into operations that change the state of Internet of Things (IoT) devices. Prompt injection can manipulate these…",
+"date": "2026-12-09T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-09T11:43:38+00:00"
+},
+{
+"id": "046de948b4247efc",
+"title": "SRGuard: Step-by-Step Reasoning Guard Against Indirect Prompt Injection in LLM Agents",
+"link": "https://arxiv.org/abs/2612.12436",
+"summary": "arXiv:2612.12436v1 Announce Type: new Abstract: Indirect prompt injection (IPI) embeds malicious instructions in tool responses and induces large language model (LLM) agents to issue unauthorized tool calls. Existing defenses either leave a high attack success rate (ASR) or block…",
+"date": "2026-12-09T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-09T11:43:38+00:00"
+},
+{
+"id": "d44bf429a11892e9",
+"title": "STAV: Validating Access-Control Vulnerabilities via Latent Policy Recovery and Witness-Guided State Exploration",
+"link": "https://arxiv.org/abs/2612.12784",
+"summary": "arXiv:2612.12784v1 Announce Type: new Abstract: Smart contracts execute financial and administrative operations on blockchains, making authorization errors disastrous because they directly expose both digital assets and protocol control to attackers. Existing methods for detectin…",
+"date": "2026-12-09T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia",
+"vuln"
+],
+"first_seen": "2026-12-09T11:43:38+00:00"
+},
+{
+"id": "f64ed4577c205e71",
+"title": "Agentic AI Red Teaming Framework in the Military Domain",
+"link": "https://arxiv.org/abs/2612.13035",
+"summary": "arXiv:2612.13035v1 Announce Type: new Abstract: As Artificial Intelligence (AI) becomes increasingly embedded in military decision-making and operational systems, developments that take a rigorous and mission-oriented approach to adversarial assessment are necessary. To this end,…",
+"date": "2026-12-09T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-09T11:43:38+00:00"
+},
+{
+"id": "8298ce9072e5876d",
+"title": "A dataset of phishing and legitimate emails with human classification judgments and psychometric profiles",
+"link": "https://arxiv.org/abs/2612.13187",
+"summary": "arXiv:2612.13187v1 Announce Type: new Abstract: This Data Descriptor documents a dataset that links simulated email messages, individual psychometric characteristics relevant to phishing susceptibility (i.e., personality traits, emotional intelligence traits, susceptibility to pe…",
+"date": "2026-12-09T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia",
+"identite"
+],
+"first_seen": "2026-12-09T11:43:38+00:00"
+},
+{
+"id": "9e9d859fce74fc46",
+"title": "One Bad Apple Spoils the Bunch: Tracing and Repairing Stealthily Poisoned Memory in LLM Agents",
+"link": "https://arxiv.org/abs/2612.13381",
+"summary": "arXiv:2612.13381v1 Announce Type: new Abstract: Long-term memory has become a core component of large language model (LLM) agents, allowing them to carry knowledge across sessions and act on it in later tasks. However, attackers can poison this memory through ordinary inputs such…",
+"date": "2026-12-09T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-09T11:43:38+00:00"
+},
+{
+"id": "1d5f95ece02dabdf",
+"title": "Shadows Bypassing the Perimeter: An Empirical Study of an Unauthorized LLM Agent Deployment and Privilege Abuse in AI4Science HPC",
+"link": "https://arxiv.org/abs/2612.13458",
+"summary": "arXiv:2612.13458v1 Announce Type: new Abstract: While global industry and academia are racing to harness artificial intelligence to accelerate scientific discovery and productivity, AI Agents are quietly acquiring unprecedented operational privileges. When such immense power is g…",
+"date": "2026-12-09T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-09T11:43:38+00:00"
+},
+{
+"id": "84b7c19cb7c4b039",
+"title": "Rethinking LLM-based Web Vulnerability Scanning with Bounded Agency",
+"link": "https://arxiv.org/abs/2612.13578",
+"summary": "arXiv:2612.13578v1 Announce Type: new Abstract: A web vulnerability scanner cannot find flaws in functionality it never visits. In today's web applications, much of the security-critical behavior sits behind multi-step, state-dependent interactions that automated tools fail to na…",
+"date": "2026-12-09T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia",
+"vuln"
+],
+"first_seen": "2026-12-09T11:43:38+00:00"
+},
+{
+"id": "2e324e0132d8fdfa",
+"title": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography",
+"link": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html",
+"summary": "Anthropic on Tuesday announced new safeguards and updated its usage policy to bar its Claude artificial intelligence (AI) models from being used to develop new methods that could be used to break cryptography. \"Starting today, our Usage Policy will prohibit using Claude to develo…",
+"date": "2026-12-09T04:52:38+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-09T11:43:38+00:00"
+},
+{
+"id": "2c6752501f04b0c0",
+"title": "IA chez Air France : dix euros par euro investi",
+"link": "https://www.lemagit.fr/dessin/IA-chez-Air-France-dix-euros-par-euro-investi",
+"summary": "Parmi la centaine de cas d’usage de l’IA chez Air France, cinquante rapporteraient dix euros par euro investi. Mais pour obtenir un tel ROI, il faut suivre les coûts d’exécution et construire les projets avec les équipes, afin de susciter l’adoption, avertit la DG de la compagnie…",
+"date": "2026-12-09T04:51:00+00:00",
+"source": "LeMagIT",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-09T11:43:38+00:00"
+},
+{
+"id": "760864be3d5bf865",
+"title": "Vulnérabilité dans Microsoft .NET (09 décembre 2026)",
+"link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-020/",
+"summary": "Le 8 décembre 2026, Microsoft a publié un avis de sécurité concernant la vulnérabilité CVE-2026-142748, surnommée NemesIIS. Celle-ci permet à un attaquant non authentifié d'exécuter du code arbitraire à distance sur un serveur Windows exécutant ASP.NET. Selon le chercheur Kevin B…",
+"date": "2026-12-09T00:00:00+00:00",
+"source": "CERT-FR · Alertes",
+"kind": "alerte",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": "high",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-09T11:43:38+00:00"
+},
+{
+"id": "4ef3c38154f70040",
+"title": "Multiples vulnérabilités dans Google Pixel (09 décembre 2026)",
+"link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1692/",
+"summary": "De multiples vulnérabilités ont été découvertes dans Google Pixel. Elles permettent à un attaquant de provoquer une élévation de privilèges.",
+"date": "2026-12-09T00:00:00+00:00",
+"source": "CERT-FR · Avis",
+"kind": "avis",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": "high",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-09T11:43:38+00:00"
+},
+{
+"id": "790fa995aa3152cc",
+"title": "Multiples vulnérabilités dans les produits Mozilla (09 décembre 2026)",
+"link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1693/",
+"summary": "De multiples vulnérabilités ont été découvertes dans les produits Mozilla. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
+"date": "2026-12-09T00:00:00+00:00",
+"source": "CERT-FR · Avis",
+"kind": "avis",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": "high",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-09T11:43:38+00:00"
+},
+{
+"id": "4d4e329992b01372",
+"title": "Multiples vulnérabilités dans les produits Mattermost (09 décembre 2026)",
+"link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1694/",
+"summary": "De multiples vulnérabilités ont été découvertes dans les produits Mattermost. Elles permettent à un attaquant de provoquer une atteinte à la confidentialité des données et un problème de sécurité non spécifié par l'éditeur.",
+"date": "2026-12-09T00:00:00+00:00",
+"source": "CERT-FR · Avis",
+"kind": "avis",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": null,
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-09T11:43:38+00:00"
+},
+{
+"id": "fba7a17fe6482101",
+"title": "Multiples vulnérabilités dans GitLab (09 décembre 2026)",
+"link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1695/",
+"summary": "De multiples vulnérabilités ont été découvertes dans GitLab. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et une injection de code indirecte à distance (XSS).",
+"date": "2026-12-09T00:00:00+00:00",
+"source": "CERT-FR · Avis",
+"kind": "avis",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": null,
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-09T11:43:38+00:00"
+},
+{
+"id": "2368c62fa935f12d",
+"title": "Multiples vulnérabilités dans Google Chrome (09 décembre 2026)",
+"link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1696/",
+"summary": "De multiples vulnérabilités ont été découvertes dans Google Chrome. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.",
+"date": "2026-12-09T00:00:00+00:00",
+"source": "CERT-FR · Avis",
+"kind": "avis",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": null,
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-09T11:43:38+00:00"
+},
+{
+"id": "c2ad67f08cdbde8d",
+"title": "Multiples vulnérabilités dans Microsoft Edge (09 décembre 2026)",
+"link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1697/",
+"summary": "De multiples vulnérabilités ont été découvertes dans Microsoft Edge. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.",
+"date": "2026-12-09T00:00:00+00:00",
+"source": "CERT-FR · Avis",
+"kind": "avis",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": null,
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-09T11:43:38+00:00"
+},
+{
+"id": "3aea8d4c1311af48",
+"title": "Multiples vulnérabilités dans Microsoft Office (09 décembre 2026)",
+"link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1698/",
+"summary": "De multiples vulnérabilités ont été découvertes dans Microsoft Office. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et une atteinte à la confidentialité des données.",
+"date": "2026-12-09T00:00:00+00:00",
+"source": "CERT-FR · Avis",
+"kind": "avis",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": "high",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-09T11:43:38+00:00"
+},
+{
+"id": "f35628a92c6933a6",
+"title": "Multiples vulnérabilités dans Microsoft .Net (09 décembre 2026)",
+"link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1699/",
+"summary": "De multiples vulnérabilités ont été découvertes dans Microsoft .Net. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
+"date": "2026-12-09T00:00:00+00:00",
+"source": "CERT-FR · Avis",
+"kind": "avis",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": "high",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-09T11:43:38+00:00"
+},
+{
+"id": "59530739af254c17",
+"title": "Multiples vulnérabilités dans Microsoft Windows (09 décembre 2026)",
+"link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1700/",
+"summary": "De multiples vulnérabilités ont été découvertes dans Microsoft Windows. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
+"date": "2026-12-09T00:00:00+00:00",
+"source": "CERT-FR · Avis",
+"kind": "avis",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": "high",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-09T11:43:38+00:00"
+},
+{
+"id": "dd297983bfb66929",
+"title": "Multiples vulnérabilités dans Microsoft Azure (09 décembre 2026)",
+"link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1701/",
+"summary": "De multiples vulnérabilités ont été découvertes dans Microsoft Azure. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
+"date": "2026-12-09T00:00:00+00:00",
+"source": "CERT-FR · Avis",
+"kind": "avis",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": "high",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-09T11:43:38+00:00"
+},
+{
+"id": "5adf2a4e90519b67",
+"title": "Multiples vulnérabilités dans les produits Microsoft (09 décembre 2026)",
+"link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1702/",
+"summary": "De multiples vulnérabilités ont été découvertes dans les produits Microsoft. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
+"date": "2026-12-09T00:00:00+00:00",
+"source": "CERT-FR · Avis",
+"kind": "avis",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": "high",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-09T11:43:38+00:00"
+},
+{
+"id": "c3e266271b5deab5",
+"title": "Multiples vulnérabilités dans les produits Adobe (09 décembre 2026)",
+"link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1703/",
+"summary": "De multiples vulnérabilités ont été découvertes dans les produits Adobe. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
+"date": "2026-12-09T00:00:00+00:00",
+"source": "CERT-FR · Avis",
+"kind": "avis",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": "high",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-09T11:43:38+00:00"
+},
+{
+"id": "eb7901c67089aad2",
+"title": "Multiples vulnérabilités dans les produits Ivanti (09 décembre 2026)",
+"link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1704/",
+"summary": "De multiples vulnérabilités ont été découvertes dans les produits Ivanti. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une atteinte à la confidentialité des données et une injection SQL (SQLi).",
+"date": "2026-12-09T00:00:00+00:00",
+"source": "CERT-FR · Avis",
+"kind": "avis",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": "high",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-09T11:43:38+00:00"
+},
+{
+"id": "daf1d7ce4eb859c6",
+"title": "UK launches long-delayed National Cyber Action Plan",
+"link": "https://therecord.media/uk-national-cyber-action-plan",
+"summary": "The British government is launching its long-delayed National Cyber Action Plan on Wednesday, arguing that the most important step the country can take to defend itself against criminal and state-sponsored hackers is to ensure every organization adopts basic security measures.",
+"date": "2026-12-09T00:00:00+00:00",
+"source": "The Record",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"etat"
+],
+"first_seen": "2026-12-09T11:43:38+00:00"
+},
+{
+"id": "66ec4667d2d2a81a",
+"title": "Dispositifs médicaux : le Conseil de l’UE revoit les règles applicables aux logiciels et à l’IA",
+"link": "https://dsih.fr/articles/6502/dispositifs-medicaux-le-conseil-de-lue-revoit-les-regles-applicables-aux-logiciels-et-a-lia",
+"summary": "Les ministres européens de la Santé ont adopté à l’unanimité, le 8 décembre 2026, leur position sur la révision des règlements relatifs aux dispositifs médicaux et aux dispositifs médicaux de diagnostic in vitro. Le mandat de négociation prévoit une évolution des règles de certif…",
+"date": "2026-12-09T00:00:00+00:00",
+"source": "DSIH",
+"kind": "media",
+"cote": "C",
+"group": "Santé numérique",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia",
+"sante"
+],
+"first_seen": "2026-12-09T11:43:38+00:00"
+},
+{
+"id": "61ac8acccf5b639a",
+"title": "PANAME : un outil open source pour auditer la confidentialité des modèles d’IA",
+"link": "https://dsih.fr/articles/6500/paname-un-outil-open-source-pour-auditer-la-confidentialite-des-modeles-dia",
+"summary": "La CNIL, Inria, le Pôle d’expertise de la régulation numérique (PEReN) et l’Agence nationale de la sécurité des systèmes d’information (ANSSI) ont annoncé, le 8 décembre 2026, la publication de PANAME, une bibliothèque logicielle open source destinée à évaluer les risques de divu…",
+"date": "2026-12-09T00:00:00+00:00",
+"source": "DSIH",
+"kind": "media",
+"cote": "C",
+"group": "Santé numérique",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia",
+"sante",
+"regl"
+],
+"first_seen": "2026-12-09T11:43:38+00:00"
+},
+{
+"id": "6f9282390be647fd",
+"title": "Docaposte Santé intègre l’expert médical IA de PulseLife à son dossier patient informatisé Maincare IC",
+"link": "https://dsih.fr/articles/6499/docaposte-sante-integre-lexpert-medical-ia-de-pulselife-a-son-dossier-patient-informatise-maincare-ic",
+"summary": "Docaposte Santé annonce l’intégration de l’expert médical IA de PulseLife au sein de Maincare IC, son dossier patient informatisé (DPI). Certifié dispositif médical de classe IIb (marquage CE), l’expert médical IA de PulseLife accompagne les médecins dans leur prise de décision c…",
+"date": "2026-12-09T00:00:00+00:00",
+"source": "DSIH",
+"kind": "media",
+"cote": "C",
+"group": "Santé numérique",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia",
+"sante"
+],
+"first_seen": "2026-12-09T11:43:38+00:00"
+},
+{
+"id": "d889040e26031521",
+"title": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness",
+"link": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/",
+"summary": "Anthropic has introduced new safeguards and updated its usage policy to prevent its Claude AI models from developing new methods to break widely used cryptography, amid growing concerns over a reported weakness in elliptic curve cryptography (ECC). [...]",
+"date": "2026-12-08T22:56:57+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-09T11:43:38+00:00"
+},
+{
+"id": "dfc49212c98e4535",
+"title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
+"link": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
+"summary": "A threat actor using an LLM-assisted attack framework compromised three organizations running Apereo Central Authentication Service (CAS), an open-source single sign-on (SSO) solution. [...]",
+"date": "2026-12-08T22:26:09+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia",
+"identite"
+],
+"first_seen": "2026-12-09T11:43:38+00:00"
+},
+{
+"id": "22e2fb28a2b55c54",
+"title": "AGCO cyberattack disrupts manufacturing, delays customer orders",
+"link": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/",
+"summary": "AGCO Corporation disclosed a cybersecurity incident affecting PTx, its precision agriculture technology business, disrupting manufacturing operations and delaying customer orders. [...]",
+"date": "2026-12-08T21:55:55+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-09T11:43:38+00:00"
+},
+{
+"id": "4fa53557e6425b65",
+"title": "UK unveils rules to ban children under 16 from social media starting in May",
+"link": "https://therecord.media/uk-unveils-rules-to-ban-children-under-16-from-social-media",
+"summary": "The newly submitted regulations are the result of months of work by the UK executive branch, which announced it was drawing up a proposal in June.",
+"date": "2026-12-08T21:30:00+00:00",
+"source": "The Record",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"regl"
+],
+"first_seen": "2026-12-09T11:43:38+00:00"
+},
+{
+"id": "2bc4ae3d49c21a0f",
+"title": "ExtendThemes supply chain attack creates rogue WordPress admins",
+"link": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/",
+"summary": "A supply-chain attack poisoned the notification feeds of eight WordPress plugins from ExtendThemes to execute malicious JavaScript and create rogue administrator accounts. [...]",
+"date": "2026-12-08T20:55:48+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"supply"
+],
+"first_seen": "2026-12-09T11:43:38+00:00"
+},
+{
+"id": "4cbac8b793340025",
+"title": "Microsoft releases Windows 10 KB5134642 extended security update",
+"link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update/",
+"summary": "Microsoft released the Windows 10 KB5134642 extended security update, which includes this month's December 2026 Patch Tuesday fixes and a few bug fixes and security changes. [...]",
+"date": "2026-12-08T19:55:16+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-09T11:43:38+00:00"
+},
+{
+"id": "8eda00cb7d4dd311",
+"title": "Texas Workforce Commission down for days amid account hijack reports",
+"link": "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/",
+"summary": "The Texas Workforce Commission (TWC) has kept its unemployment benefits portal and other online systems offline for days, citing \"emergency maintenance.\" The outage followed reports from Texas residents that attackers hijacked their accounts overnight, changing email addresses, b…",
+"date": "2026-12-08T19:34:56+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-09T11:43:38+00:00"
+},
+{
+"id": "dedb8d5ba319d93c",
+"title": "ClickFix campaign targets crypto users with AI coding agent",
+"link": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/",
+"summary": "Microsoft Threat Intelligence identified a ClickFix campaign targeting cryptocurrency users that deploys a malicious browser extension and abuses a legitimate AI coding agent to steal data. The post ClickFix campaign targets crypto users with AI coding agent appeared first on Mic…",
+"date": "2026-12-08T19:31:32+00:00",
+"source": "Microsoft Security Blog",
+"kind": "cti",
+"cote": "B",
+"group": "Éditeurs",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-09T11:43:38+00:00"
+},
+{
+"id": "bf2f6d03dd8d3059",
+"title": "Major cyber info-sharing law would get a brief reprieve under House spending bill",
+"link": "https://therecord.media/cisa-2015-info-sharing-renewal-house-cr",
+"summary": "CISA 2015, which provides legal safeguards for industry to share threat data with other organizations and the federal government, is part of the House's stopgap spending bill.",
+"date": "2026-12-08T19:23:00+00:00",
+"source": "The Record",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-09T11:43:38+00:00"
+},
+{
+"id": "2ce83e887d1b3d25",
+"title": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
+"link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/",
+"summary": "Today is Microsoft's December 2026 Patch Tuesday, with security updates addressing a record-breaking 1,541 vulnerabilities, including two publicly disclosed flaws and two zero-days exploited in attacks. [...]",
+"date": "2026-12-08T19:03:53+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": "crit",
+"themes": [
+"exploit",
+"vuln"
+],
+"first_seen": "2026-12-09T11:43:38+00:00"
+},
+{
+"id": "7487c4e4811f333a",
+"title": "New macOS malware hides remote access behind virtual display",
+"link": "https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/",
+"summary": "A new Rust-based macOS info-stealing malware called LawfulRAT mimics system components to let its operators control infected computers and remotely manipulate installed browsers. [...]",
+"date": "2026-12-08T18:55:03+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-09T11:43:38+00:00"
+},
+{
 "id": "032368f92379bee8",
 "title": "Windows 11 KB5135566 & KB5131087 cumulative updates released",
 "link": "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5135566-and-kb5131087-cumulative-updates-released/",
@@ -200,6 +1097,41 @@
 "first_seen": "2026-12-08T18:49:56+00:00"
 },
 {
+"id": "3c8cd9ef3657cae7",
+"title": "Crashstral : Mistral AI tient son premier modèle IA de simulation physique",
+"link": "https://www.lemagit.fr/actualites/366655759/Crashstral-Mistral-AI-tient-son-premier-modele-IA-de-simulation-physique",
+"summary": "Aussi appelé Mistral Crash Dynamics, il permet à la startup de faire ses premiers pas dans le petit milieu de la simulation de crash test, cher aux fabricants automobiles. Stellantis et TCS la suivent dans ses expérimentations.",
+"date": "2026-12-08T13:55:00+00:00",
+"source": "LeMagIT",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-09T11:43:38+00:00"
+},
+{
+"id": "52ab667dbd22717d",
+"title": "IA et sécurité : des risques qui transcendent les frontières",
+"link": "https://www.lemagit.fr/actualites/366655778/IA-et-securite-des-risques-qui-transcendent-les-frontieres",
+"summary": "L'Inesia structure l'analyse des risques de l'IA avancée pour la sécurité nationale. Les modèles de frontière accélèrent les attaques automatisées et révèlent des failles internes.",
+"date": "2026-12-08T13:46:00+00:00",
+"source": "LeMagIT",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia",
+"vuln"
+],
+"first_seen": "2026-12-09T11:43:38+00:00"
+},
+{
 "id": "7553aa309634ed79",
 "title": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
 "link": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
@@ -218,9 +1150,9 @@
 },
 {
 "id": "1356152ef74180b6",
-"title": "Cyberattaques : comment l'agentique affecte la réponse à incident",
+"title": "Cyberattaques : comment l’agentique affecte la réponse à incident",
 "link": "https://www.lemagit.fr/actualites/366655648/Cyberattaques-comment-lagentique-affecte-la-reponse-a-incident",
-"summary": "Les frameworks offensifs agentiques sont là, durablement. Ils affectent le rythme des cyberattaques, mais pas uniquement : la réponse aux incidents n'est pas épargnée.",
+"summary": "Les frameworks offensifs agentiques sont là, durablement. Ils affectent le rythme des cyberattaques, mais pas uniquement : la réponse aux incidents n’est pas épargnée.",
 "date": "2026-12-08T13:13:00+00:00",
 "source": "LeMagIT",
 "kind": "media",
@@ -1047,6 +1979,24 @@
 "vuln"
 ],
 "first_seen": "2026-12-08T18:49:56+00:00"
+},
+{
+"id": "1b37b7148bee228a",
+"title": "Chez Itinova, l’optimisation du transport médical à l’épreuve du SI",
+"link": "https://dsih.fr/articles/6501/chez-itinova-loptimisation-du-transport-medical-a-lepreuve-du-si",
+"summary": "Pour organiser le transport d’enfants accompagnés en établissement médico-social, Itinova utilise Optiago, un logiciel d’optimisation des tournées. Présenté le 1er décembre lors d’une webconférence de l’Anap sur l’IA, ce retour d’expérience montre ce qu’un algorithme peut apporte…",
+"date": "2026-12-08T00:00:00+00:00",
+"source": "DSIH",
+"kind": "media",
+"cote": "C",
+"group": "Santé numérique",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia",
+"sante"
+],
+"first_seen": "2026-12-09T11:43:38+00:00"
 },
 {
 "id": "6f738bba5922a48e",
@@ -2089,6 +3039,40 @@
 "first_seen": "2026-12-07T08:38:02+00:00"
 },
 {
+"id": "fb582828e439350d",
+"title": "CVE-2026-145771",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145771",
+"summary": "A security flaw has been discovered in Edimax BR-6288ACL up to 1.12. This impacts the function wlgetHiddenSSIDinfo5g of the file /goform/formWlbasic5G. The manipulation of the argument repeaterSSID results in os command injection. The attack can be launched remotely. The exploit…",
+"date": "2026-12-07T01:17:31.980000+00:00",
+"source": "NVD · CVE critiques",
+"kind": "cve",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": 10.0,
+"sev": "crit",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-09T11:43:38+00:00"
+},
+{
+"id": "59de29c79b0ff1f4",
+"title": "CVE-2026-145769",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145769",
+"summary": "A vulnerability was determined in Edimax BR-6288ACL up to 1.12. The impacted element is an unknown function of the file /goform/formWlanMP. Executing a manipulation of the argument e2pTxFreqOffset can lead to os command injection. It is possible to launch the attack remotely. The…",
+"date": "2026-12-07T01:17:31.363000+00:00",
+"source": "NVD · CVE critiques",
+"kind": "cve",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": 10.0,
+"sev": "crit",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-09T11:43:38+00:00"
+},
+{
 "id": "96ef8071a8961730",
 "title": "Serveurs : HPE mise sur AMD pour contrer Dell associé à Nvidia",
 "link": "https://www.lemagit.fr/actualites/366655623/Serveurs-HPE-mise-sur-AMD-pour-contrer-Dell-associe-a-Nvidia",
@@ -2104,6 +3088,23 @@
 "ia"
 ],
 "first_seen": "2026-12-06T20:44:40+00:00"
+},
+{
+"id": "52500adeb3bc9374",
+"title": "CVE-2026-145767",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145767",
+"summary": "A vulnerability has been found in Edimax BR-6288ACL 1.12. Impacted is the function formAccept of the file /goform/formAccept. Such manipulation of the argument submit-url leads to command injection. The attack may be performed from remote. The exploit has been disclosed to the pu…",
+"date": "2026-12-07T00:18:34.550000+00:00",
+"source": "NVD · CVE critiques",
+"kind": "cve",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": 10.0,
+"sev": "crit",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-09T11:43:38+00:00"
 },
 {
 "id": "47a640ae6b8ddb7c",
@@ -9618,7 +10619,7 @@
 "id": "cf153f4c073b254d",
 "title": "Defending Against Malicious Use of Agentic Offensive Frameworks",
 "link": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks",
-"summary": "Purpose CISA has observed cyber threat actors using agentic offensive frameworks (AOFs), such as ARTEX, Cairn, PentAGI, HexStrike, and Cyber Strike AI, to increase the speed and scale of intrusions relative to traditional offensive cyber campaigns. AOFs are large language model (…",
+"summary": "Update December 8, 2026 : CISA has updated this Alert to add additional resources on this activity. Purpose CISA has observed cyber threat actors using agentic offensive frameworks (AOFs), such as ARTEX, Cairn, PentAGI, HexStrike, and Cyber Strike AI, to increase the speed and sc…",
 "date": "2026-11-30T12:00:00+00:00",
 "source": "CISA · Advisories",
 "kind": "avis",
