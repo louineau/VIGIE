@@ -1,5 +1,997 @@
 [
 {
+"id": "f603c02950817d10",
+"title": "Key cyber nominees clear Senate panel but face hurdles to confirmation",
+"link": "https://therecord.media/key-cyber-nominees-clear-senate-panel",
+"summary": "The panel voted along party lines to send both Michael LoSapio, the pick to lead Cybersecurity and Infrastructure Security Agency (CISA), and Kirsten Davies, who was tapped to be the next National Cyber Director, to the full Senate.",
+"date": "2026-12-11T15:19:00+00:00",
+"source": "The Record",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-11T15:26:40+00:00"
+},
+{
+"id": "23ad25e8c43287ce",
+"title": "Telecom is a Production System: Closing the Enterprise Security Blind Spot",
+"link": "https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/",
+"summary": "Enterprises invest heavily in securing endpoints, cloud infrastructure, and identity systems, yet mobile networks remain a significant security blind spot. Learn why businesses need to treat mobile connectivity as critical infrastructure and how to defend against threats at the c…",
+"date": "2026-12-11T15:01:11+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-11T15:26:40+00:00"
+},
+{
+"id": "17a6132f412235ff",
+"title": "NIS 2 et DORA : un accord parlementaire débloque la transposition française",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/nis-2-et-dora-un-accord-parlementaire-debloque-la-transposition-francaise",
+"summary": "Après plusieurs mois d'impasse, députés et sénateurs sont parvenus à un compromis sur le projet de loi relatif à la résilience des infrastructures critiques et à la cybersécurité. Plus de 15 000 organisations sont concernées par le dispositif NIS 2.",
+"date": "2026-12-11T14:58:19+00:00",
+"source": "Le Monde Informatique · Sécurité",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"regl"
+],
+"first_seen": "2026-12-11T15:26:40+00:00"
+},
+{
+"id": "e2ed7054b505b42b",
+"title": "Consumer gift card balances are vanishing amid a wave of cyberattacks",
+"link": "https://therecord.media/runa-britain-gift-card-cyberattacks",
+"summary": "Runa, a British gift card provider, and several of its business customers have filed breach reports. Meanwhile consumers are left struggling to figure out who should reimburse them.",
+"date": "2026-12-11T14:11:00+00:00",
+"source": "The Record",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-11T15:26:40+00:00"
+},
+{
+"id": "b2c13dc68946f09a",
+"title": "Equasens va acquérir Synapse Medicine",
+"link": "https://www.ticsante.com/Story?Id=8565",
+"summary": "VILLERS-LÈS-NANCY (Meurthe-et-Moselle) (TICsanté) - Equasens (groupe Welcoop) est entré en négociations exclusives en vue de l'acquisition de la majorité du capital de l'éditeur d'outils d'intelligence artificielle (IA) pour professionnels de santé Synapse Medicine, a fait savoir…",
+"date": "2026-12-11T14:00:00+00:00",
+"source": "TICsanté",
+"kind": "media",
+"cote": "C",
+"group": "Santé numérique",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia",
+"sante"
+],
+"first_seen": "2026-12-11T15:26:40+00:00"
+},
+{
+"id": "837fdc61dd60f6b2",
+"title": "Microsoft publie un correctif d'urgence pour une faille exploitée dans IIS",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-publie-un-correctif-d-urgence-pour-une-faille-exploitee-dans-iis",
+"summary": "Microsoft a diffusé une mise à jour de sécurité hors cycle pour corriger une vulnérabilité critique dans Internet Information Services (IIS). Déjà exploitée, elle permet de contourner certaines restrictions d'accès aux applications sans authentification préalable.",
+"date": "2026-12-11T13:52:02+00:00",
+"source": "Le Monde Informatique · Sécurité",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": "crit",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-11T15:26:40+00:00"
+},
+{
+"id": "84420e3b9d5b88c6",
+"title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
+"link": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
+"summary": "Threat actors have been observed probing for a newly patched Microsoft HTTP.sys vulnerability called IIS2Bleed, according to Previdian. The threat intelligence firm said it detected activity targeting CVE-2026-145705 (CVSS score: 7.5) against its decoy honeypots. The vulnerabilit…",
+"date": "2026-12-11T13:37:18+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": 7.5,
+"sev": "high",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-11T15:26:40+00:00"
+},
+{
+"id": "890cda0046bce597",
+"title": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
+"link": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html",
+"summary": "Everything looked right. A television was listed at $599.99, the shopping cart showed the correct price, and checkout worked the way it should. But an AI agent testing the retail site challenged whether checkout would accept a different price supplied by the customer. It placed a…",
+"date": "2026-12-11T12:40:00+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-11T15:26:40+00:00"
+},
+{
+"id": "3ce1f012efc767f9",
+"title": "Députés et sénateurs scellent l'accord sur NIS 2 et DORA",
+"link": "https://www.zdnet.fr/actualites/deputes-et-senateurs-scellent-laccord-sur-nis-2-et-dora-509987.htm#xtor=RSS-1",
+"summary": "Bloqué depuis le printemps 2025, le projet de loi cybersécurité a franchi une étape décisive le 10 décembre 2026 avec un accord en commission mixte paritaire. Le compromis encadre les obligations de plus de 15 000 entités sous NIS 2 et acte le statu quo sur le chiffrement.",
+"date": "2026-12-11T12:12:25+00:00",
+"source": "ZDNet.fr",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"regl"
+],
+"first_seen": "2026-12-11T15:26:40+00:00"
+},
+{
+"id": "b3ddc07874c36089",
+"title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
+"link": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
+"summary": "The May supply chain attack on GitHub exposed information that some of its enterprise customers had supplied to the company. The theft is now put at about 4,300 internal repositories, around 500 more than first reported. Affected customers were notified yesterday, when the Micros…",
+"date": "2026-12-11T12:00:03+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"supply"
+],
+"first_seen": "2026-12-11T15:26:40+00:00"
+},
+{
+"id": "34cadb710b97b71f",
+"title": "Des propositions pour développer les innovations numériques en psychiatrie",
+"link": "https://www.ticsante.com/Story?Id=8564",
+"summary": "LILLE (TICsanté) - Un collectif d'institutions publiques et privées a émis 14 propositions pour \"développer et déployer durablement les innovations numériques en psychiatrie en France\", a fait savoir le Pr Ludovic Samalin, psychiatre au CHU de Clermont-Ferrand et copilote du gran…",
+"date": "2026-12-11T12:00:00+00:00",
+"source": "TICsanté",
+"kind": "media",
+"cote": "C",
+"group": "Santé numérique",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia",
+"sante"
+],
+"first_seen": "2026-12-11T15:26:40+00:00"
+},
+{
+"id": "f77d132eb64100a3",
+"title": "Cyberattack on Czech Interior Ministry disrupts public services nationwide",
+"link": "https://therecord.media/cyberattack-hits-czech-interior-ministry",
+"summary": "The Czech Republic suspended a range of government services on Friday, including the issuance of passports, identity cards and driver’s licenses, following a cyberattack on the country’s Interior Ministry.",
+"date": "2026-12-11T11:30:00+00:00",
+"source": "The Record",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-11T15:26:40+00:00"
+},
+{
+"id": "66a252309adcfac1",
+"title": "GitHub says hackers breached 4,300 internal repos in May incident",
+"link": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
+"summary": "In an update published Thursday, GitHub said that attackers breached approximately 4,300 internal repositories in a May 2026 incident. [...]",
+"date": "2026-12-11T10:58:58+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-11T15:26:40+00:00"
+},
+{
+"id": "0e446c8fe1f5207e",
+"title": "Télémétrie industrielle : Flare révèle des milliers d'équipements exposés sur Internet",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/telemetrie-industrielle-flare-revele-des-milliers-d-equipements-exposes-sur-internet",
+"summary": "Une étude de Flare met en évidence les risques liés à l'exposition sur Internet de milliers de dispositifs de télémétrie utilisés dans la surveillance des crues, la gestion de l'eau et le positionnement de précision. Parmi les 2 677 enregistreurs environnementaux identifiés, 63 %…",
+"date": "2026-12-11T10:14:15+00:00",
+"source": "Le Monde Informatique · Sécurité",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-11T15:26:40+00:00"
+},
+{
+"id": "2d5918e10a3e6f3a",
+"title": "Les données de santé dans un projet de loi d'adaptation au droit européen présenté en conseil des ministres",
+"link": "https://www.ticsante.com/Story?Id=8563",
+"summary": "PARIS (TICsanté) - Un projet de loi portant diverses dispositions d'adaptation au droit de l'Union européenne (UE), notamment pour les données de santé, a été présenté le 25 novembre en conseil des ministres par le ministre de l'économie, des finances et de la souveraineté indust…",
+"date": "2026-12-11T09:46:12+00:00",
+"source": "TICsanté",
+"kind": "media",
+"cote": "C",
+"group": "Santé numérique",
+"cvss": null,
+"sev": null,
+"themes": [
+"sante"
+],
+"first_seen": "2026-12-11T15:26:40+00:00"
+},
+{
+"id": "5d221824c4b53e9f",
+"title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
+"link": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
+"summary": "F5 Networks warned customers to patch vulnerabilities in BIG-IP APM, AI Guardrails, and AI Red Team that have been exploited in zero-day attacks. [...]",
+"date": "2026-12-11T09:34:17+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": "crit",
+"themes": [
+"ia",
+"exploit",
+"vuln"
+],
+"first_seen": "2026-12-11T15:26:40+00:00"
+},
+{
+"id": "1108d4cb65c7c097",
+"title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
+"link": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
+"summary": "A security flaw impacting Microsoft SharePoint Server was exploited as a zero-day by a suspected China-nexus cyber espionage cluster dubbed Plume Castle (formerly UNC6851) two months before it was patched by Microsoft. That's according to new findings from Google Threat Intellige…",
+"date": "2026-12-11T09:19:37+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": "crit",
+"themes": [
+"exploit",
+"vuln",
+"etat"
+],
+"first_seen": "2026-12-11T15:26:40+00:00"
+},
+{
+"id": "432a74b117e669b4",
+"title": "Microsoft confirms Windows Hello issues after December updates",
+"link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/",
+"summary": "Microsoft is working to resolve a known issue that prevents some customers from signing in to their accounts using Windows Hello after installing the December KB5135566 security update. [...]",
+"date": "2026-12-11T08:23:15+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-11T15:26:40+00:00"
+},
+{
+"id": "a10399d12c891ef2",
+"title": "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls",
+"link": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
+"summary": "GitLab has been hiding instructions for AI coding agents inside issue and task pages, known in the product as work items, since its 19.2 release cycle in July. The hidden block ships in the product itself, and one of its instructions sends agents to a file on gitlab.com that the…",
+"date": "2026-12-11T08:13:21+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-11T15:26:40+00:00"
+},
+{
+"id": "099a13afde84ad54",
+"title": "Tesla : sa conduite assistée divise les Européens avant un vote décisif",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/tesla-sa-conduite-assistee-divise-les-europeens-avant-un-vote-decisif",
+"summary": "Alors que l'Union européenne pourrait autoriser le déploiement du logiciel Tesla Assisted Driving le 15 décembre, seuls 52 % des Européens interrogés dans six pays soutiennent son arrivée. Une enquête du cabinet Caliber révèle des réserves persistantes sur la sécurité, y compris…",
+"date": "2026-12-11T08:12:30+00:00",
+"source": "Le Monde Informatique · Sécurité",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-11T15:26:40+00:00"
+},
+{
+"id": "b80ff0abe6a4a4a3",
+"title": "Infrastructures IA : augmentez vos travaux d’inférence sans payer plus",
+"link": "https://www.lemagit.fr/conseil/Infrastructures-IA-augmentez-vos-travaux-dinference-sans-payer-plus",
+"summary": "Cet article montre comment il est possible d’améliorer les traitements d'inférence pour optimiser leurs performances et réduire leurs coûts, grâce à l'IA hybride, à des outils de gestion et des bonnes pratiques.",
+"date": "2026-12-11T08:00:00+00:00",
+"source": "LeMagIT",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-11T15:26:40+00:00"
+},
+{
+"id": "b8d2019336fb97bc",
+"title": "Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates",
+"link": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html",
+"summary": "The iPhone of Thai opposition leader Natthaphong Ruengpanyawut was hacked at least 5 times between February and June with spyware made by Paragon, the University of Toronto's Citizen Lab said in a report published yesterday. Some functions of the spyware, including message theft,…",
+"date": "2026-12-11T07:19:57+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-11T15:26:40+00:00"
+},
+{
+"id": "a51ebae2e51f3e13",
+"title": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
+"link": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
+"summary": "Citrix has published security updates to address multiple security flaws in customer-managed NetScaler ADC, NetScaler Gateway, and NetScaler Console products. \"As part of our commitment to continuously improving product security, Cloud Software Group has expanded its secure devel…",
+"date": "2026-12-11T07:06:30+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-11T15:26:40+00:00"
+},
+{
+"id": "f905860283a33988",
+"title": "Hackers reportedly breach US Cyber Command, target Pentagon",
+"link": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
+"summary": "Unknown attackers recently breached the US Cyber Command (USCYBERCOM), which coordinates US military cyberspace operations and defends Department of Defense networks. [...]",
+"date": "2026-12-11T07:04:46+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-11T15:26:40+00:00"
+},
+{
+"id": "7a2c7fe020c7b7e6",
+"title": "Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud",
+"link": "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html",
+"summary": "Attackers are using a malicious Chrome extension to take over online banking sessions and quietly reroute victims' money, the Milan-based fraud-prevention company Cleafy said this week. The kit, which the company calls WalletLink, runs inside the browser on a victim's Windows com…",
+"date": "2026-12-11T06:35:13+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-11T15:26:40+00:00"
+},
+{
+"id": "9675ffafb6dabb79",
+"title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
+"link": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
+"summary": "Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild. The vulnerability, CVE-2026-105519 (CVSS score: 8.1), is a case of remote code execution arising from improper res…",
+"date": "2026-12-11T05:03:54+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": 8.1,
+"sev": "high",
+"themes": [
+"exploit",
+"vuln"
+],
+"first_seen": "2026-12-11T15:26:40+00:00"
+},
+{
+"id": "b90266babb3cf06b",
+"title": "Sink-Scoped Control and Recovery for LLM Agents under Indirect Prompt Injection",
+"link": "https://arxiv.org/abs/2612.15592",
+"summary": "arXiv:2612.15592v1 Announce Type: new Abstract: Indirect prompt injection can redirect tool-using LLM agents toward unintended execution targets. Blocking unsafe actions may prevent misuse but also disrupt legitimate tasks, while trusted targets need not be task-correct. We prese…",
+"date": "2026-12-11T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-11T15:26:40+00:00"
+},
+{
+"id": "67cb06e41de82e77",
+"title": "When Correct Access Control Over-Delivers: A Case Study on Measuring Information-Type Exposure in LLM-Based Document Retrieval",
+"link": "https://arxiv.org/abs/2612.15633",
+"summary": "arXiv:2612.15633v1 Announce Type: new Abstract: Document-level access control may authorize retrieval while exposing information beyond a recipient's permissions, as access decisions apply to entire documents rather than individual information types. We study this over-delivery i…",
+"date": "2026-12-11T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-11T15:26:40+00:00"
+},
+{
+"id": "c9025ba226cc02ee",
+"title": "What the DOM Forgets: Provenance, Relevance, and Browser-Agent Security",
+"link": "https://arxiv.org/abs/2612.15715",
+"summary": "arXiv:2612.15715v1 Announce Type: new Abstract: Browser agents operate on browsers optimized around human limitations, despite facing very different constraints. Humans need browsers to be fast and highly interactive, and often struggle to make accurate security decisions from th…",
+"date": "2026-12-11T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-11T15:26:40+00:00"
+},
+{
+"id": "623c8687e8fa4d47",
+"title": "Forget Me, Forget Them: Hijacking Unlearning in Multimodal LLMs with Adversarial Images",
+"link": "https://arxiv.org/abs/2612.15812",
+"summary": "arXiv:2612.15812v1 Announce Type: new Abstract: Multimodal large language models (MLLMs) often memorize private or copyrighted content from their training data, which may need to be removed for privacy or legal compliance. Machine unlearning has been proposed to erase such conten…",
+"date": "2026-12-11T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia",
+"regl"
+],
+"first_seen": "2026-12-11T15:26:40+00:00"
+},
+{
+"id": "5df570cfaf476966",
+"title": "When Logits Lie: Attacking and Defending Federated LLM Distillation",
+"link": "https://arxiv.org/abs/2612.15974",
+"summary": "arXiv:2612.15974v1 Announce Type: new Abstract: Federated distillation (FD) enables language models to collaborate by transferring knowledge without exchanging model parameters or private data. This supports heterogeneous federated learning while reducing communication overhead.…",
+"date": "2026-12-11T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-11T15:26:40+00:00"
+},
+{
+"id": "a1eb2f1fdde872b4",
+"title": "SnapClaw: Enforcing Stepwise Least Privilege via Permission-Flow Control for Tool-Using LLM Agents",
+"link": "https://arxiv.org/abs/2612.16134",
+"summary": "arXiv:2612.16134v1 Announce Type: new Abstract: Tool-using large language model (LLM) agents can manipulate local files, system processes, and external web services to automate complex real-world workflows. However, existing agent platforms adopt persistent full-task permission m…",
+"date": "2026-12-11T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-11T15:26:40+00:00"
+},
+{
+"id": "5be3a1ec8261eeef",
+"title": "BadRoute: Content-Agnostic Backdoor Attacks on Vision-Language Retrieval-Augmented Generation",
+"link": "https://arxiv.org/abs/2612.16247",
+"summary": "arXiv:2612.16247v1 Announce Type: new Abstract: Vision-language retrieval-augmented generation (VL-RAG) pipelines are widely adopted to improve the performance of vision-language models (VLMs) on knowledge-intensive tasks. However, the addition of an external vision-language know…",
+"date": "2026-12-11T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-11T15:26:40+00:00"
+},
+{
+"id": "236989aef32b8359",
+"title": "Efficient Three-Party Function Secret Sharing for Secure Transformer Inference",
+"link": "https://arxiv.org/abs/2612.16294",
+"summary": "arXiv:2612.16294v1 Announce Type: new Abstract: Deploying Large Language Models (LLMs) in regulated domains requires secure inference protocols to prevent the leakage of sensitive prompts and proprietary weights. However, the cryptographic overhead remains prohibitive at the Tran…",
+"date": "2026-12-11T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-11T15:26:40+00:00"
+},
+{
+"id": "2e18deb69628eedb",
+"title": "SoK: Shadow IT, Shadow AI, and the Shift from Artefact-Centred to Execution-Path Assurance",
+"link": "https://arxiv.org/abs/2612.16546",
+"summary": "arXiv:2612.16546v1 Announce Type: new Abstract: Shadow AI is often characterised as an extension of Shadow IT, yet it remains unclear whether the assumptions, risks, and governance controls developed for Shadow IT adequately apply to the unauthorised use of generative and agentic…",
+"date": "2026-12-11T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-11T15:26:40+00:00"
+},
+{
+"id": "bd6e9835a34dfda6",
+"title": "Efficient Phishing Website Detection with Typed Decision Models",
+"link": "https://arxiv.org/abs/2612.16558",
+"summary": "arXiv:2612.16558v1 Announce Type: new Abstract: Large language models can detect phishing websites accurately, but they are too slow and costly for security applications that must check every page. To address this limitation, we propose a two-stage method built on typed decision…",
+"date": "2026-12-11T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia",
+"identite"
+],
+"first_seen": "2026-12-11T15:26:40+00:00"
+},
+{
+"id": "3c6d84d0d5e89127",
+"title": "Microsoft - CVE-2026-105519",
+"link": "https://cyberveille.esante.gouv.fr/alertes/microsoft-cve-2026-105519-2026-12-11",
+"summary": "Il s'agit d'une vulnérabilité de résolution incorrecte d'équivalence de chemins dans Microsoft Internet Information Services (IIS) , corrigée par une mise à jour hors cycle (out-of ...",
+"date": "2026-12-11T01:50:24+00:00",
+"source": "CERT Santé · Alertes",
+"kind": "alerte",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": "high",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-11T15:26:40+00:00"
+},
+{
+"id": "4ad479983282be39",
+"title": "SolarWinds - CVE-2026-127238",
+"link": "https://cyberveille.esante.gouv.fr/alertes/solarwinds-cve-2026-127238-2026-12-11",
+"summary": "Il s'agit d'une vulnérabilité de contrôle d'accès défaillant (broken access control) dans SolarWinds Web Help Desk . SolarWinds Web Help Desk (WHD) est une solution web de gestion...",
+"date": "2026-12-11T01:35:00+00:00",
+"source": "CERT Santé · Alertes",
+"kind": "alerte",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": "high",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-11T15:26:40+00:00"
+},
+{
+"id": "39c8fd3e472c9a0e",
+"title": "PC IA en entreprise : HP isole les agents dans des micro-VM pour rassurer les DSI",
+"link": "https://www.zdnet.fr/actualites/pc-ia-en-entreprise-hp-isole-les-agents-dans-des-micro-vm-pour-rassurer-les-dsi-509994.htm#xtor=RSS-1",
+"summary": "HP profite de sa conférence Amplify pour dévoiler sa gamme de PC professionnels EliteBook X G3, mais surtout deux couches logicielles et matérielles dédiées aux agents IA. Le constructeur mise sur un arbitrage dynamique entre calcul local et cloud, doublé d'un confinement matérie…",
+"date": "2026-12-11T01:12:05+00:00",
+"source": "ZDNet.fr",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-11T15:26:40+00:00"
+},
+{
+"id": "0c6f35536abc4bdb",
+"title": "WordPress - CVE-2026-130636",
+"link": "https://cyberveille.esante.gouv.fr/alertes/wordpress-cve-2026-130636-2026-12-11",
+"summary": "Il s'agit d'une vulnérabilité de téléversement de fichiers arbitraires dans le plugin WordPress Infocob CRM Forms . Infocob CRM Forms (éditeur James Laforge) est un plugin WordPress...",
+"date": "2026-12-11T01:07:00+00:00",
+"source": "CERT Santé · Alertes",
+"kind": "alerte",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": "high",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-11T15:26:40+00:00"
+},
+{
+"id": "60fa6b062a915862",
+"title": "Node.js - CVE-2026-143948",
+"link": "https://cyberveille.esante.gouv.fr/alertes/nodejs-cve-2026-143948-2026-12-11",
+"summary": "Il s'agit d'une vulnérabilité de déni de service dans le module crypto de Node.js . Node.js est un environnement d'exécution JavaScript côté serveur, largement utilisé pour le...",
+"date": "2026-12-11T01:01:00+00:00",
+"source": "CERT Santé · Alertes",
+"kind": "alerte",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": "high",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-11T15:26:40+00:00"
+},
+{
+"id": "968e87cc3239e620",
+"title": "Fortinet - CVE-2026-147577",
+"link": "https://cyberveille.esante.gouv.fr/alertes/fortinet-cve-2026-147577-2026-12-11",
+"summary": "Il s'agit d'une vulnérabilité de contournement d'authentification dans l' interface d'administration web (GUI) de FortiAnalyzer , FortiManager et de leurs déclinaisons Cloud de...",
+"date": "2026-12-11T00:40:00+00:00",
+"source": "CERT Santé · Alertes",
+"kind": "alerte",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": "high",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-11T15:26:40+00:00"
+},
+{
+"id": "fbbdcf5683613627",
+"title": "Vulnérabilité dans Microsoft Windows (11 décembre 2026)",
+"link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1722/",
+"summary": "Une vulnérabilité a été découverte dans Microsoft Windows. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance. Microsoft indique que la vulnérabilité CVE-2026-105519 est activement exploitée.",
+"date": "2026-12-11T00:00:00+00:00",
+"source": "CERT-FR · Avis",
+"kind": "avis",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": "crit",
+"themes": [
+"exploit",
+"vuln"
+],
+"first_seen": "2026-12-11T15:26:40+00:00"
+},
+{
+"id": "f99fb39c3a21c58a",
+"title": "Multiples vulnérabilités dans Siemens Desigo CC (11 décembre 2026)",
+"link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1723/",
+"summary": "De multiples vulnérabilités ont été découvertes dans Siemens Desigo CC. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance et une atteinte à la confidentialité des données.",
+"date": "2026-12-11T00:00:00+00:00",
+"source": "CERT-FR · Avis",
+"kind": "avis",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": "high",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-11T15:26:40+00:00"
+},
+{
+"id": "6ec03b995eda6012",
+"title": "Multiples vulnérabilités dans les produits Citrix (11 décembre 2026)",
+"link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1724/",
+"summary": "De multiples vulnérabilités ont été découvertes dans les produits Citrix. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
+"date": "2026-12-11T00:00:00+00:00",
+"source": "CERT-FR · Avis",
+"kind": "avis",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": "high",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-11T15:26:40+00:00"
+},
+{
+"id": "268ebba5c62e2577",
+"title": "Multiples vulnérabilités dans le noyau Linux de Debian (11 décembre 2026)",
+"link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1725/",
+"summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Debian. Elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la confidentialité des données et un déni de service.",
+"date": "2026-12-11T00:00:00+00:00",
+"source": "CERT-FR · Avis",
+"kind": "avis",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": "high",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-11T15:26:40+00:00"
+},
+{
+"id": "58cc8c6abc28e28a",
+"title": "Multiples vulnérabilités dans le noyau Linux de Debian LTS (11 décembre 2026)",
+"link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1726/",
+"summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Debian LTS. Elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la confidentialité des données et un déni de service.",
+"date": "2026-12-11T00:00:00+00:00",
+"source": "CERT-FR · Avis",
+"kind": "avis",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": "high",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-11T15:26:40+00:00"
+},
+{
+"id": "cf3c198849cea7d2",
+"title": "Multiples vulnérabilités dans Samba (11 décembre 2026)",
+"link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1727/",
+"summary": "De multiples vulnérabilités ont été découvertes dans Samba. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des données.",
+"date": "2026-12-11T00:00:00+00:00",
+"source": "CERT-FR · Avis",
+"kind": "avis",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": "high",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-11T15:26:40+00:00"
+},
+{
+"id": "e42f34ae5b7529d1",
+"title": "Multiples vulnérabilités dans PostgreSQL (11 décembre 2026)",
+"link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1728/",
+"summary": "De multiples vulnérabilités ont été découvertes dans PostgreSQL. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, un contournement de la politique de sécurité et un problème de sécurité non spécifié par l'éditeur.",
+"date": "2026-12-11T00:00:00+00:00",
+"source": "CERT-FR · Avis",
+"kind": "avis",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": "high",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-11T15:26:40+00:00"
+},
+{
+"id": "f11c63cca8327e14",
+"title": "Vulnérabilité dans Stormshield Network Security (11 décembre 2026)",
+"link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1729/",
+"summary": "Une vulnérabilité a été découverte dans Stormshield Network Security. Elle permet à un attaquant de provoquer une injection de code indirecte à distance (XSS).",
+"date": "2026-12-11T00:00:00+00:00",
+"source": "CERT-FR · Avis",
+"kind": "avis",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": null,
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-11T15:26:40+00:00"
+},
+{
+"id": "73b59e77afee787a",
+"title": "Vulnérabilité dans Traefik (11 décembre 2026)",
+"link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1730/",
+"summary": "Une vulnérabilité a été découverte dans Traefik. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
+"date": "2026-12-11T00:00:00+00:00",
+"source": "CERT-FR · Avis",
+"kind": "avis",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": null,
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-11T15:26:40+00:00"
+},
+{
+"id": "abfbd315410f23f9",
+"title": "Multiples vulnérabilités dans Microsoft Windows (11 décembre 2026)",
+"link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1731/",
+"summary": "De multiples vulnérabilités ont été découvertes dans Microsoft Windows. Elles permettent à un attaquant de provoquer une élévation de privilèges.",
+"date": "2026-12-11T00:00:00+00:00",
+"source": "CERT-FR · Avis",
+"kind": "avis",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": "high",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-11T15:26:40+00:00"
+},
+{
+"id": "a8c2a2461c3b1879",
+"title": "Multiples vulnérabilités dans les produits Microsoft (11 décembre 2026)",
+"link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1732/",
+"summary": "De multiples vulnérabilités ont été découvertes dans les produits Microsoft. Elles permettent à un attaquant de provoquer une élévation de privilèges, un contournement de la politique de sécurité et un problème de sécurité non spécifié par l'éditeur.",
+"date": "2026-12-11T00:00:00+00:00",
+"source": "CERT-FR · Avis",
+"kind": "avis",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": "high",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-11T15:26:40+00:00"
+},
+{
+"id": "e22701a3a6e25092",
+"title": "Multiples vulnérabilités dans le noyau Linux d'Ubuntu (11 décembre 2026)",
+"link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1733/",
+"summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux d'Ubuntu. Elles permettent à un attaquant de provoquer une exécution de code arbitraire, un déni de service et un problème de sécurité non spécifié par l'éditeur.",
+"date": "2026-12-11T00:00:00+00:00",
+"source": "CERT-FR · Avis",
+"kind": "avis",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": null,
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-11T15:26:40+00:00"
+},
+{
+"id": "ad0d023fbf2a12d6",
+"title": "Multiples vulnérabilités dans le noyau Linux de SUSE (11 décembre 2026)",
+"link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1734/",
+"summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de SUSE. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données.",
+"date": "2026-12-11T00:00:00+00:00",
+"source": "CERT-FR · Avis",
+"kind": "avis",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": "high",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-11T15:26:40+00:00"
+},
+{
+"id": "b12179fde21e78ea",
+"title": "Multiples vulnérabilités dans le noyau Linux de Red Hat (11 décembre 2026)",
+"link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1735/",
+"summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Red Hat. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
+"date": "2026-12-11T00:00:00+00:00",
+"source": "CERT-FR · Avis",
+"kind": "avis",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": "high",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-11T15:26:40+00:00"
+},
+{
+"id": "ed31813f474a7b97",
+"title": "Multiples vulnérabilités dans les produits IBM (11 décembre 2026)",
+"link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1736/",
+"summary": "De multiples vulnérabilités ont été découvertes dans les produits IBM. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
+"date": "2026-12-11T00:00:00+00:00",
+"source": "CERT-FR · Avis",
+"kind": "avis",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": "high",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-11T15:26:40+00:00"
+},
+{
+"id": "c011acdaaa3f2a5b",
+"title": "DMP : un décret précise les règles de transmission des lettres de liaison et d’accès aux données",
+"link": "https://dsih.fr/articles/6504/dmp-un-decret-precise-les-regles-de-transmission-des-lettres-de-liaison-et-dacces-aux-donnees",
+"summary": "Publié au Journal officiel du 10 décembre 2026, le décret n° 2026-1145 du 8 décembre modifie plusieurs dispositions relatives au dossier médical partagé (DMP). Le texte, entré en vigueur ce 11 décembre, précise les modalités de transmission des lettres de liaison en sortie d’hosp…",
+"date": "2026-12-11T00:00:00+00:00",
+"source": "DSIH",
+"kind": "media",
+"cote": "C",
+"group": "Santé numérique",
+"cvss": null,
+"sev": null,
+"themes": [
+"sante"
+],
+"first_seen": "2026-12-11T15:26:40+00:00"
+},
+{
+"id": "2a67482d8c89ecf2",
+"title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
+"link": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
+"summary": "An exposed ransomware staging server has revealed a threat actor's compromise of 238 Fortinet FortiGate firewalls across 27 countries as part of a campaign to steal credentials and breach corporate networks in ransomware attacks. [...]",
+"date": "2026-12-10T23:15:51+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ransomware",
+"identite"
+],
+"first_seen": "2026-12-11T15:26:40+00:00"
+},
+{
 "id": "1b4ba6ffeb552c2b",
 "title": "New Palo Alto Networks PAN-OS flaw actively targeted in attacks",
 "link": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/",
@@ -95,6 +1087,40 @@
 "ransomware"
 ],
 "first_seen": "2026-12-10T23:11:29+00:00"
+},
+{
+"id": "1d18c4cd620cf677",
+"title": "CVE-2026-28333",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-28333",
+"summary": "SolarWinds Web Help Desk was found to be affected by a remote code execution vulnerability when an injected malicious payload is processed by the application. User authentication is required.",
+"date": "2026-12-10T19:21:49.640000+00:00",
+"source": "NVD · CVE critiques",
+"kind": "cve",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": 9.9,
+"sev": "crit",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-11T15:26:40+00:00"
+},
+{
+"id": "5747013da5c5d75b",
+"title": "CVE-2026-127238",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-127238",
+"summary": "SolarWinds Web Help Desk was found to be affected by a broken access control vulnerability that may allow an authenticated user to escalate privileges to that of an administrator.",
+"date": "2026-12-10T19:20:10.243000+00:00",
+"source": "NVD · CVE critiques",
+"kind": "cve",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": 9.8,
+"sev": "crit",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-11T15:26:40+00:00"
 },
 {
 "id": "fd233be8ebdc6e91",
@@ -249,6 +1275,23 @@
 "first_seen": "2026-12-10T23:11:29+00:00"
 },
 {
+"id": "0f9a8150bf9c598c",
+"title": "CVE-2026-149309",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-149309",
+"summary": "A vulnerability was determined in D-Link DIR-868L 2.03b01. Impacted is the function SetMACFilters2 of the component HNAP. This manipulation of the argument MacAddress causes os command injection. It is possible to initiate the attack remotely. The exploit has been publicly disclo…",
+"date": "2026-12-10T16:17:41.587000+00:00",
+"source": "NVD · CVE critiques",
+"kind": "cve",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": 10.0,
+"sev": "crit",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-11T15:26:40+00:00"
+},
+{
 "id": "263da451e847d8c5",
 "title": "CVE-2026-149437",
 "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-149437",
@@ -315,6 +1358,23 @@
 "sante"
 ],
 "first_seen": "2026-12-10T23:11:29+00:00"
+},
+{
+"id": "4b4ebda5b9ada5cc",
+"title": "La réponse à incident face à l’IA : noyée entre adversaires augmentés et incidents auto-infligés",
+"link": "https://www.lemagit.fr/actualites/366655669/La-reponse-a-incident-face-a-lIA-noyes-entre-adversaires-augmentes-et-incidents-auto-infliges",
+"summary": "Pourquoi les équipes de réponse à incident apparaissent saturées et ce que les RSSI devraient vérifier avant la prochaine crise.",
+"date": "2026-12-10T14:25:00+00:00",
+"source": "LeMagIT",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-11T15:26:40+00:00"
 },
 {
 "id": "e4915617cbe5d4fa",
@@ -396,6 +1456,23 @@
 "sante"
 ],
 "first_seen": "2026-12-10T23:11:29+00:00"
+},
+{
+"id": "89c21872ef390541",
+"title": "CVE-2026-80468",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-80468",
+"summary": "Improper neutralization of special elements used in an SQL command ('SQL injection') vulnerability in Talentsoft Yazılım e-BAP allows SQL Injection. This issue affects e-BAP: before 49555.",
+"date": "2026-12-10T13:17:57.210000+00:00",
+"source": "NVD · CVE critiques",
+"kind": "cve",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": 9.8,
+"sev": "crit",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-11T15:26:40+00:00"
 },
 {
 "id": "6f35db08a1d7117c",
@@ -2467,9 +3544,9 @@
 },
 {
 "id": "760864be3d5bf865",
-"title": "[MàJ] Vulnérabilité dans Microsoft .NET (09 décembre 2026)",
+"title": "[MàJ] Multiples vulnérabilités dans Microsoft .NET et Windows IIS (09 décembre 2026)",
 "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-020/",
-"summary": "[Mise à jour du 10 décembre 2026] La vulnérabilité CVE-2026-142748 est activement exploitée. **[Publication initiale]** Le 8 décembre 2026, Microsoft a publié un avis de sécurité concernant la vulnérabilité CVE-2026-142748, surnommée NemesIIS. Celle-ci permet à un attaquant non a…",
+"summary": "[Mise à jour du 11 décembre 2026] Le 10 décembre 2026, Microsoft a publié un avis de sécurité, hors bande, pour indiquer que la vulnérabilité CVE-2026-105519 est activement exploitée. Celle-ci affecte le serveur IIS sur Windows et permet à un attaquant non authentifié de contourn…",
 "date": "2026-12-09T00:00:00+00:00",
 "source": "CERT-FR · Alertes",
 "kind": "alerte",
