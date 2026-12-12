@@ -1,5 +1,285 @@
 [
 {
+"id": "48aed1f145d62d90",
+"title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
+"link": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/",
+"summary": "Attackers are now abusing AI-powered penetration testing frameworks to accelerate cyberattacks. ARTEX, an open-source framework used by both nation-state actors and cybercriminals, belongs to a growing category called agentic offensive frameworks (AOFs). These frameworks use AI a…",
+"date": "2026-12-12T03:20:24+00:00",
+"source": "Microsoft Security Blog",
+"kind": "cti",
+"cote": "B",
+"group": "Éditeurs",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia",
+"vuln",
+"etat"
+],
+"first_seen": "2026-12-12T09:47:38+00:00"
+},
+{
+"id": "da14fd7895190653",
+"title": "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance",
+"link": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
+"summary": "Microsoft is tracking active exploitation of CVE-2026-142748 (ASP.NET on .NET Framework) and CVE-2026-105519 (IIS). Learn how the attacks work and how to patch, investigate, and detect them with Microsoft Defender. The post Critical ASP.NET and IIS vulnerabilities: Exploitation,…",
+"date": "2026-12-11T21:40:18+00:00",
+"source": "Microsoft Security Blog",
+"kind": "cti",
+"cote": "B",
+"group": "Éditeurs",
+"cvss": null,
+"sev": null,
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-12T09:47:38+00:00"
+},
+{
+"id": "170d055c07313449",
+"title": "CISA failed to test cyber tools deployed to nearly 100 federal agencies, DHS watchdog says",
+"link": "https://therecord.media/cisa-failed-to-test-cyber-tools-deployed-to-100-federal-agencies",
+"summary": "The report focuses on the agency’s Continuous Diagnostics and Mitigation (CDM) program, which provides “continuous monitoring, diagnostic and mitigation tools to strengthen the security posture” of covered federal agencies’ systems and computer networks.",
+"date": "2026-12-11T21:22:00+00:00",
+"source": "The Record",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-12T09:47:38+00:00"
+},
+{
+"id": "8df47c6e1f14b2ae",
+"title": "Cyberattack on investment giant Principal bars millions from accessing retirement accounts",
+"link": "https://therecord.media/principal-investments-cyberattack-disruption-for-customers",
+"summary": "After pulling its customer-facing systems offline on December 3, Principal has spent more than a week trying to restore them.",
+"date": "2026-12-11T21:02:00+00:00",
+"source": "The Record",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-12T09:47:38+00:00"
+},
+{
+"id": "f360929a3093b7b9",
+"title": "CVE-2026-150314",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-150314",
+"summary": "Incus before 7.7.0 contains a privilege escalation vulnerability that allows restricted clients, incus-user local users, or OCI image authors to execute code as host root by injecting environment variables into the privileged container start helper. Attackers can set PATH through…",
+"date": "2026-12-11T20:18:21.603000+00:00",
+"source": "NVD · CVE critiques",
+"kind": "cve",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": 9.9,
+"sev": "crit",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-12T09:47:38+00:00"
+},
+{
+"id": "4de1312a6e4ea174",
+"title": "Ryanair data breach at payment provider impacts 500,000 passengers",
+"link": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
+"summary": "Irish airline Ryanair has disclosed that a data breach at its third-party payment service provider, APEXX, exposed the personal information of approximately 500,000 passengers. [...]",
+"date": "2026-12-11T20:16:48+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"fuite"
+],
+"first_seen": "2026-12-12T09:47:38+00:00"
+},
+{
+"id": "9def35a31bcaf6d1",
+"title": "Think tank rejects idea of Cyber Force, saying it would ‘create new seams’",
+"link": "https://therecord.media/nasem-report-rejects-idea-cyber-force",
+"summary": "The National Academies of Sciences, Engineering, and Medicine (NASEM) said it \"recommends adopting workforce and acquisition reforms but recommends against starting a new cyber service.\"",
+"date": "2026-12-11T19:44:00+00:00",
+"source": "The Record",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-12T09:47:38+00:00"
+},
+{
+"id": "30ed5b6cb3a677d4",
+"title": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
+"link": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
+"summary": "Logitech Harmony users have been experiencing a widespread cloud service outage since December 9, leaving many unable to use their universal remotes to control TVs, home theater systems, and other devices. [...]",
+"date": "2026-12-11T19:28:28+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-12T09:47:38+00:00"
+},
+{
+"id": "2c53f46bb35d5397",
+"title": "US Labor Department coordinating with states after cyberattacks on unemployment systems",
+"link": "https://therecord.media/dept-of-labor-coordinating-with-states-unemployment-incident",
+"summary": "The Department of Labor told Recorded Future News that it is coordinating with multiple state agencies to address the outages, which were first reported on Thursday.",
+"date": "2026-12-11T18:55:00+00:00",
+"source": "The Record",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-12T09:47:38+00:00"
+},
+{
+"id": "3e6a960f865fa76a",
+"title": "Czech government shuts down IT systems to contain cyberattack",
+"link": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
+"summary": "The Ministry of the Interior in Czechia has taken its IT systems offline as a precaution after a cyberattack described as \"very serious and powerful.\" [...]",
+"date": "2026-12-11T18:20:25+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-12T09:47:38+00:00"
+},
+{
+"id": "77674185e21a0d08",
+"title": "Unpatched critical orjson Python library flaws allow code execution",
+"link": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
+"summary": "Multiple critical vulnerabilities in orjson, a popular Python library for processing JSON data, remain unpatched, and attackers could exploit them to escalate privileges, access sensitive information, and execute arbitrary code. [...]",
+"date": "2026-12-11T17:48:35+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-12T09:47:38+00:00"
+},
+{
+"id": "8102d41cb9dfc3df",
+"title": "FL Studio tells users 'please update' to fix code execution flaw",
+"link": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
+"summary": "Image-Line is emailing FL Studio users to install an 'important' security update fixing a code execution flaw in every version from FruityLoops 2.7 through 2026.1. Opening a crafted .flp project file can run code on a user's computer. The company says it had never seen a maliciou…",
+"date": "2026-12-11T17:30:58+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-12T09:47:38+00:00"
+},
+{
+"id": "3dc86ab79ec490e7",
+"title": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
+"link": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
+"summary": "In a joint press release on December 8, the Oldenburg Public Prosecutor's Office and the Lower Saxony State Criminal Police Office (LKA) said investigators had continued monitoring the ransomware gang after the July 2025 BlackSuit takedown. [...]",
+"date": "2026-12-11T17:09:20+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ransomware"
+],
+"first_seen": "2026-12-12T09:47:38+00:00"
+},
+{
+"id": "374d4439d3e6d69c",
+"title": "ShadowWraith & FrostyMorph: Reverse engineering Secret Blizzard’s .NET arsenal",
+"link": "https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/",
+"summary": "To support their objective of gaining long-term access to target systems for intelligence collection, Russian state actor Secret Blizzard extensively uses sophisticated custom .NET-based espionage frameworks that incorporate modular architectures, layered communications, and cust…",
+"date": "2026-12-11T17:00:00+00:00",
+"source": "Microsoft Security Blog",
+"kind": "cti",
+"cote": "B",
+"group": "Éditeurs",
+"cvss": null,
+"sev": null,
+"themes": [
+"etat"
+],
+"first_seen": "2026-12-12T09:47:38+00:00"
+},
+{
+"id": "ebb69547bdd2af6d",
+"title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
+"link": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+"summary": "Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to deploy the Havoc command-and-control (C2) framework on compromised hosts. The vulnerability in question…",
+"date": "2026-12-11T16:41:37+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-12T09:47:38+00:00"
+},
+{
+"id": "d2ceeede0576e6be",
+"title": "Vulnerabilities in six countries’ immigration systems allow broad access to passports",
+"link": "https://therecord.media/passport-systems-breached-hacked-researcher-eaton-zveare",
+"summary": "Researcher Eaton Zveare breached the passport systems of six countries and posted information about the vulnerabilities he exploited, as well as redacted images from celebrities' and politicians' passports.",
+"date": "2026-12-11T16:28:00+00:00",
+"source": "The Record",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-12T09:47:38+00:00"
+},
+{
+"id": "6e39de4bf7bcb9e9",
+"title": "\"Le premier responsable de la cybersécurité est le directeur de l'hôpital\" (Anne Le Hénanff)",
+"link": "https://www.ticsante.com/Story?Id=8566",
+"summary": "PARIS (TICsanté) - \"Le premier responsable de la cybersécurité [d'un établissement de santé] est le directeur de l'hôpital\", a estimé la ministre déléguée chargée de l'intelligence artificielle (IA) et du numérique, Anne Le Hénanff, lors de la Journée européenne des acteurs du nu…",
+"date": "2026-12-11T16:00:00+00:00",
+"source": "TICsanté",
+"kind": "media",
+"cote": "C",
+"group": "Santé numérique",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia",
+"sante"
+],
+"first_seen": "2026-12-12T09:47:38+00:00"
+},
+{
 "id": "f603c02950817d10",
 "title": "Key cyber nominees clear Senate panel but face hurdles to confirmation",
 "link": "https://therecord.media/key-cyber-nominees-clear-senate-panel",
@@ -131,6 +411,23 @@
 "first_seen": "2026-12-11T15:26:40+00:00"
 },
 {
+"id": "40cd6712b88c1fa8",
+"title": "NemesIIS : la vulnérabilité de Microsoft IIS sème le chaos",
+"link": "https://www.lemagit.fr/actualites/366655859/NemesIIS-la-vulnerabilite-de-Microsoft-IIS-seme-le-chaos",
+"summary": "Alors qu'elle fait l'objet d'une exploitation active, la vulnérabilité CVE-2026-142748 mobilise de nombreuses équipes de réponse à incident et suscite des arrêts de services préventifs partout dans le monde.",
+"date": "2026-12-11T12:35:00+00:00",
+"source": "LeMagIT",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-12T09:47:38+00:00"
+},
+{
 "id": "3ce1f012efc767f9",
 "title": "Députés et sénateurs scellent l'accord sur NIS 2 et DORA",
 "link": "https://www.zdnet.fr/actualites/deputes-et-senateurs-scellent-laccord-sur-nis-2-et-dora-509987.htm#xtor=RSS-1",
@@ -183,6 +480,24 @@
 "first_seen": "2026-12-11T15:26:40+00:00"
 },
 {
+"id": "ba3f53ba5ba504f6",
+"title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+"link": "https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog",
+"summary": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-140097 Vite Improper Encoding or Escaping of Output Vulnerability This type of vulnerability is a frequent attack vector for malicious cy…",
+"date": "2026-12-11T12:00:00+00:00",
+"source": "CISA · Advisories",
+"kind": "avis",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": null,
+"themes": [
+"exploit",
+"vuln"
+],
+"first_seen": "2026-12-12T09:47:38+00:00"
+},
+{
 "id": "f77d132eb64100a3",
 "title": "Cyberattack on Czech Interior Ministry disrupts public services nationwide",
 "link": "https://therecord.media/cyberattack-hits-czech-interior-ministry",
@@ -211,6 +526,21 @@
 "sev": null,
 "themes": [],
 "first_seen": "2026-12-11T15:26:40+00:00"
+},
+{
+"id": "e2cd11d22d2e6082",
+"title": "Cyberhebdo du 11 décembre 2026 : encore une semaine redoutablement intense",
+"link": "https://www.lemagit.fr/actualites/366655727/Cyberhebdo-du-11-decembre-2026",
+"summary": "Chaque semaine, dans le Cyberhebdo, nous vous présentons une liste aussi exhaustive que possible des cyberattaques évoquées par la presse dans le monde entier.",
+"date": "2026-12-11T10:28:00+00:00",
+"source": "LeMagIT",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-12T09:47:38+00:00"
 },
 {
 "id": "0e446c8fe1f5207e",
@@ -281,6 +611,23 @@
 "etat"
 ],
 "first_seen": "2026-12-11T15:26:40+00:00"
+},
+{
+"id": "6697279f7590b291",
+"title": "CVE-2026-144346",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-144346",
+"summary": "The JetAppointment (jet-appointments-booking) plugin for WordPress is vulnerable to PHP Object Injection in all versions up to, and including, 2.5.3 via deserialization of untrusted input in the appointment booking submission. The public booking-form endpoint is reachable without…",
+"date": "2026-12-11T09:17:43.283000+00:00",
+"source": "NVD · CVE critiques",
+"kind": "cve",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": 9.8,
+"sev": "crit",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-12T09:47:38+00:00"
 },
 {
 "id": "432a74b117e669b4",
@@ -362,6 +709,36 @@
 "first_seen": "2026-12-11T15:26:40+00:00"
 },
 {
+"id": "fdce0cb4ce6305ce",
+"title": "Navigateurs : 5 habitudes à abandonner dès maintenant pour améliorer leurs performances et renforcer la sécurité en 2027",
+"link": "https://www.zdnet.fr/pratique/navigateurs-5-habitudes-a-abandonner-des-maintenant-pour-ameliorer-leurs-performances-et-renforcer-la-securite-en-2027-510031.htm#xtor=RSS-1",
+"summary": "Qu'il s'agisse de séparer les profils professionnels et personnels ou de désactiver les gestionnaires de mots de passe intégrés, ces cinq astuces simples permettent de rendre Chrome, Edge et Firefox plus rapides et plus sûrs.",
+"date": "2026-12-11T07:12:28+00:00",
+"source": "ZDNet.fr",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-12T09:47:38+00:00"
+},
+{
+"id": "9ca39ee86db590b7",
+"title": "PC portables professionnels : quel modèle choisir selon le profil du salarié ?",
+"link": "https://www.zdnet.fr/publicite/pc-portables-professionnels-quel-modele-choisir-selon-le-profil-du-salarie-510020.htm#xtor=RSS-1",
+"summary": "Le meilleur PC portable professionnel dépend des tâches du salarié, de ses déplacements et des exigences de sécurité de l’entreprise. Un poste de bureautique partagé entre bureau et domicile ne se choisit pas comme une machine destinée à des applications exigeantes. Format, confi…",
+"date": "2026-12-11T07:12:00+00:00",
+"source": "ZDNet.fr",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-12T09:47:38+00:00"
+},
+{
 "id": "a51ebae2e51f3e13",
 "title": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
 "link": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
@@ -407,6 +784,23 @@
 "sev": null,
 "themes": [],
 "first_seen": "2026-12-11T15:26:40+00:00"
+},
+{
+"id": "4a6d7de3a550777d",
+"title": "Refroidissement : Samsung absorbe Modexus pour 14,5 milliards de dollars et muscle son offre pour les data centers",
+"link": "https://www.zdnet.fr/actualites/refroidissement-samsung-absorbe-modexus-pour-145-milliards-de-dollars-et-muscle-son-offre-pour-les-data-centers-510022.htm#xtor=RSS-1",
+"summary": "En absorbant ce spécialiste de la gestion thermique, le géant sud-coréen s'attaque au goulot d'étranglement physique des centres de données dédiés à l'intelligence artificielle : la dissipation de la chaleur.",
+"date": "2026-12-11T06:12:18+00:00",
+"source": "ZDNet.fr",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-12T09:47:38+00:00"
 },
 {
 "id": "9675ffafb6dabb79",
@@ -701,6 +1095,23 @@
 "first_seen": "2026-12-11T15:26:40+00:00"
 },
 {
+"id": "2b563ea9869eb403",
+"title": "CVE-2026-149991",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-149991",
+"summary": "Ocelot through 25.0.3 contains an incorrect comparison vulnerability in IPSecurityPolicy.Security that allows unauthenticated remote attackers to bypass route IPBlockedList restrictions by connecting over dual-stack listeners. Kestrel reports blocked IPv4 clients as IPv4-mapped I…",
+"date": "2026-12-11T00:17:21.887000+00:00",
+"source": "NVD · CVE critiques",
+"kind": "cve",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": 9.3,
+"sev": "crit",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-12T09:47:38+00:00"
+},
+{
 "id": "fbbdcf5683613627",
 "title": "Vulnérabilité dans Microsoft Windows (11 décembre 2026)",
 "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1722/",
@@ -974,6 +1385,198 @@
 "first_seen": "2026-12-11T15:26:40+00:00"
 },
 {
+"id": "2976b1ee10f0f9c7",
+"title": "Airbnb, Inc. v. Tillman (D. Kan.) — Memorandum and Order (Dkt. 130)",
+"link": "https://ecf.ksd.uscourts.gov/cgi-bin/show_public_doc?2025cv2702-130=",
+"summary": "This action is an appeal of a Trademark Trial and Appeal Board order, which denied Plaintiff Airbnb, Inc.’s (“Airbnb”) petition to cancel pro se Defendant Alan Tillman’s (“Tillman”) trademark registration. This matter is before the Court on ... (https://incidentdatabase.ai/cite/1…",
+"date": "2026-12-11T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-12T09:47:38+00:00"
+},
+{
+"id": "f40ca5d1d16d32c2",
+"title": "Violation of AI Protective Order",
+"link": "https://edrm.net/2026/12/violation-of-ai-protective-order/",
+"summary": "“This matter is before the Court on two related motions arising from Tillman’s use of an artificial intelligence (‘AI’) enabled program to access and review Airbnb’s designated confidential information…. Airbnb has filed a Motion for Sanct ... (https://incidentdatabase.ai/cite/18…",
+"date": "2026-12-11T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-12T09:47:38+00:00"
+},
+{
+"id": "564708d21144950e",
+"title": "Kansas court says an AI agent’s folder access was submission under a protective order",
+"link": "https://complexdiscovery.com/kansas-court-says-an-ai-agents-folder-access-was-submission-under-a-protective-order/",
+"summary": "Editor’s Note: U.S. Magistrate Judge Jennifer B. Wieland of the District of Kansas ruled Dec. 2, 2026, in Airbnb, Inc. v. Tillman that pro se trademark defendant Alan Tillman violated the case’s protective order. He gave a Codex desktop wor ... (https://incidentdatabase.ai/cite/1…",
+"date": "2026-12-11T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-12T09:47:38+00:00"
+},
+{
+"id": "953eccb52c1503ee",
+"title": "AI Agent Access Counts as Submission, Kansas Court Rules",
+"link": "https://legaltechcircle.com/insights/ai-agent-protective-order-airbnb-tillman/",
+"summary": "The short version A Kansas federal magistrate ruled that letting a desktop AI agent read confidential files stored on a local drive counted as submitting them to an AI tool. Giving an AI agent access to confidential discovery files is the ... (https://incidentdatabase.ai/cite/189…",
+"date": "2026-12-11T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-12T09:47:38+00:00"
+},
+{
+"id": "c8089097b13ac652",
+"title": "IP Law Daily, TRADEMARK—D. Kan.: Trademark registrant sanctioned for using ChatGPT to analyze Airbnb’s confidential documents, (Dec 7, 2026)",
+"link": "https://www.vitallaw.com/news/trademark-d-kan-trademark-registrant-sanctioned-for-using-chatgpt-to-analyze-airbnb-s-confidential-documents/ipm01aa38b18c00fb4b5abce4a818fbec0b91",
+"summary": "A federal district court in Kansas has granted in part Airbnb, Inc.’s motion for sanctions against a self-represented trademark registrant who used an AI tool to review the online accommodation booking platform’s confidential information in ... (https://incidentdatabase.ai/cite/1…",
+"date": "2026-12-11T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-12T09:47:38+00:00"
+},
+{
+"id": "62e860382ffd8d5f",
+"title": "Court Tosses ​​Sentence After A.I. Video of Victim ‘Forgiving’ His Killer Is Played",
+"link": "https://www.nytimes.com/2026/10/04/us/manslaughter-conviction-overturned-ai-video-statement.html",
+"summary": "An appeals court in Arizona on Wednesday threw out the prison sentence of a man convicted of manslaughter after a video created by artificial intelligence depicting the victim forgiving his killer was played in court. The three-judge panel ... (https://incidentdatabase.ai/cite/18…",
+"date": "2026-12-11T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-12T09:47:38+00:00"
+},
+{
+"id": "1071b1e1cf78dcd0",
+"title": "Family creates AI video to depict Arizona man addressing his killer in court",
+"link": "https://www.reuters.com/business/media-telecom/family-creates-ai-video-depict-arizona-man-addressing-his-killer-court-2025-05-09/",
+"summary": "CHANDLER, ARIZONA, May 9 (Reuters) - A simulation of a dead man created by artificial intelligence addressed his killer in an Arizona court this month, in what appears to be one of the first such instances in a U.S. courtroom. Made by his ... (https://incidentdatabase.ai/cite/189…",
+"date": "2026-12-11T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-12T09:47:38+00:00"
+},
+{
+"id": "4d9835bed046d6bd",
+"title": "Christopher Pelkey’s AI Sentencing Video Reaches the Arizona Supreme Court: What the New Filings Ask the Justices to Decide",
+"link": "https://facesinthefootnotes.com/2026/12/04/christopher-pelkey-ai-video-arizona-supreme-court-november-2026-filings/",
+"summary": "At a Glance The legal dispute over an artificial-intelligence-generated video of Christopher Pelkey has reached the Arizona Supreme Court. On November 30, 2026, the State of Arizona filed a petition for review, and Pelkey’s family submitte ... (https://incidentdatabase.ai/cite/18…",
+"date": "2026-12-11T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-12T09:47:38+00:00"
+},
+{
+"id": "3d891ea3636a65fe",
+"title": "AI video of his victim played during trial. Arizona appeals court says he should be resentenced",
+"link": "https://www.kjzz.org/kjzz-news/2026-10-30/ai-video-of-his-victim-played-during-trial-arizona-appeals-court-says-he-should-be-resentenced",
+"summary": "Stacey Wales still carries some of her baby brother’s things around with her, like his military jacket and the flag the government gave their family after he died. “These are hard objects to look at. It's hard to be reminded of a life that ... (https://incidentdatabase.ai/cite/18…",
+"date": "2026-12-11T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-12T09:47:38+00:00"
+},
+{
+"id": "812133485140da7c",
+"title": "Manslaughter sentence tossed over AI-generated video of slain victim used at trial",
+"link": "https://abcnews.com/US/manslaughter-sentence-tossed-ai-generated-video-slain-victim/story?id=137045055",
+"summary": "A man convicted of manslaughter had his 10-year prison sentence tossed by an appellate court last week over the use of an AI-generated video depicting his slain victim during the sentencing hearing. The three-judge panel in the Arizona Cou ... (https://incidentdatabase.ai/cite/18…",
+"date": "2026-12-11T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-12T09:47:38+00:00"
+},
+{
+"id": "2e5373a17546229d",
+"title": "CVE-2026-140097 — Vite Vite : Vite Improper Encoding or Escaping of Output Vulnerability",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-140097",
+"summary": "Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers. Successful exploitation can result in arbitrary code execution.",
+"date": "2026-12-11T00:00:00+00:00",
+"source": "CISA · KEV (vulnérabilités exploitées)",
+"kind": "kev",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"extra": {
+"due": "2026-12-14",
+"ransomware": false
+},
+"sev": "high",
+"themes": [
+"vuln",
+"exploit"
+],
+"first_seen": "2026-12-12T09:47:38+00:00"
+},
+{
 "id": "2a67482d8c89ecf2",
 "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
 "link": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
@@ -1007,6 +1610,23 @@
 "vuln"
 ],
 "first_seen": "2026-12-10T23:11:29+00:00"
+},
+{
+"id": "b2b3419ebe620125",
+"title": "CVE-2026-139933",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-139933",
+"summary": "Improper verification of cryptographic signature in Microsoft Teams SDK allows an unauthorized attacker to perform spoofing over a network.",
+"date": "2026-12-10T22:20:31.810000+00:00",
+"source": "NVD · CVE critiques",
+"kind": "cve",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": 9.1,
+"sev": "crit",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-12T09:47:38+00:00"
 },
 {
 "id": "7206042e032f4b61",
@@ -1649,6 +2269,24 @@
 "first_seen": "2026-12-10T23:11:29+00:00"
 },
 {
+"id": "a248d9f05fd70f8f",
+"title": "Critical Vulnerabilities Impacting ASP.NET and .NET Framework Require Immediate Patching",
+"link": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching",
+"summary": "Update December 11, 2026 : CISA has updated this Alert to include CVE-2026-105519 and reflect its addition to the Known Exploited Vulnerabilities (KEV) Catalog on Dec. 10, 2026. Purpose CISA strongly urges organizations to patch critical vulnerabilities affecting ASP.NET on Micro…",
+"date": "2026-12-10T12:00:00+00:00",
+"source": "CISA · Advisories",
+"kind": "avis",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": null,
+"themes": [
+"exploit",
+"vuln"
+],
+"first_seen": "2026-12-12T09:47:38+00:00"
+},
+{
 "id": "11f6e9ca51d75969",
 "title": "The Hacker's Toolkit Is Already on Your Endpoints — This Webinar Shows How to Spot It",
 "link": "https://thehackernews.com/2026/12/the-hackers-toolkit-is-already-on-your.html",
@@ -1809,21 +2447,6 @@
 "themes": [
 "ia"
 ],
-"first_seen": "2026-12-10T23:11:29+00:00"
-},
-{
-"id": "081b0cf5ae6e8a5a",
-"title": "Texas, Maryland confirm cyber incidents as unemployment sites go dark",
-"link": "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/",
-"summary": "The Texas Workforce Commission (TWC) has confirmed a cyber incident behind its days-long unemployment portal outage, following reports of hijacked claimant accounts. The U.S. Labor Department has opened a criminal probe as attacks hit unemployment systems in at least 17 states. […",
-"date": "2026-12-10T08:01:11+00:00",
-"source": "BleepingComputer",
-"kind": "media",
-"cote": "C",
-"group": "Médias",
-"cvss": null,
-"sev": null,
-"themes": [],
 "first_seen": "2026-12-10T23:11:29+00:00"
 },
 {
@@ -2206,6 +2829,23 @@
 "first_seen": "2026-12-10T23:11:29+00:00"
 },
 {
+"id": "081b0cf5ae6e8a5a",
+"title": "Texas, Maryland confirm cyber incidents as unemployment sites go dark",
+"link": "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/",
+"summary": "The Texas Workforce Commission (TWC) has confirmed to BleepingComputer that it is responding to a \"cyber incident\", which has kept its unemployment benefits portal and several other online systems offline since last week. The disruption fo ... (https://incidentdatabase.ai/cite/18…",
+"date": "2026-12-10T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-10T23:11:29+00:00"
+},
+{
 "id": "eda4ea016d9806f8",
 "title": "Vulnérabilité dans Cisco Secure Email Gateway (10 décembre 2026)",
 "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-022/",
@@ -2480,6 +3120,244 @@
 "exploit"
 ],
 "first_seen": "2026-12-10T23:11:29+00:00"
+},
+{
+"id": "dcd0442f335e014b",
+"title": "East Windsor teacher used AI to turn photos of real kids into child pornography, police say",
+"link": "https://www.ctinsider.com/news/article/farmington-csam-east-windsor-teacher-gold-thomas-22572187.php",
+"summary": "FARMINGTON — A now-former East Windsor teacher used AI to change pictures of real children into pornography, Farmington police said Wednesday. Christopher Gold-Thomas, 30, of Farmington, was arrested Tuesday and charged with first-degree p ... (https://incidentdatabase.ai/cite/18…",
+"date": "2026-12-10T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-12T09:47:38+00:00"
+},
+{
+"id": "a0998332aebb78af",
+"title": "Ex-East Windsor Teacher Christopher Gold-Thomas Charged",
+"link": "https://dailyvoice.com/article/ex-east-windsor-teacher-christopher-gold-thomas-charged/",
+"summary": "Police arrested a former Connecticut high school teacher after they said he used artificial intelligence to create child sexual abuse material featuring real children. Christopher Gold-Thomas, 30, of Farmington, was arrested Tuesday, Dec. ... (https://incidentdatabase.ai/cite/188…",
+"date": "2026-12-10T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-12T09:47:38+00:00"
+},
+{
+"id": "945b996f36827817",
+"title": "Former East Windsor teacher accused of using AI to create sexually explicit images of real children, police say",
+"link": "https://www.wfsb.com/2026/12/09/former-east-windsor-teacher-charged-with-possessing-child-sexual-abuse-material-police-say/",
+"summary": "FARMINGTON, Conn. (WFSB) - A former ninth-grade teacher at East Windsor High School is being held on $1 million bond. Police said he used artificial intelligence to alter photos of real children into sexually explicit images. Christopher G ... (https://incidentdatabase.ai/cite/18…",
+"date": "2026-12-10T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-12T09:47:38+00:00"
+},
+{
+"id": "0aee60e2d2b9923c",
+"title": "Former East Windsor teacher accused of possessing AI-altered child abuse images",
+"link": "https://www.nbcconnecticut.com/news/local/former-east-windsor-teacher-accused-of-possessing-ai-altered-child-abuse-images/3803840/",
+"summary": "A former teacher in East Windsor is accused of possessing AI-altered child sexual abuse photos and has been arrested. Police said 30-year-old Christopher Gold-Thomas, of Farmington, was arrested on Tuesday. Gold-Thomas was recently employe ... (https://incidentdatabase.ai/cite/18…",
+"date": "2026-12-10T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-12T09:47:38+00:00"
+},
+{
+"id": "4d6bb2b905015a59",
+"title": "AI attacks hit at least 17 states’ unemployment systems and 7 take portals offline, AP source says",
+"link": "https://apnews.com/article/unemployment-systems-offline-cyberattacks-dcaa6e2515043c3442e8b0be5e305b6e",
+"summary": "Artificial intelligence attacks hit at least 17 states’ unemployment systems over the last six days, causing at least seven to take their portals offline, a government official told The Associated Press on Wednesday. The official in an aff ... (https://incidentdatabase.ai/cite/18…",
+"date": "2026-12-10T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-12T09:47:38+00:00"
+},
+{
+"id": "54d3a8ea5151259d",
+"title": "Unemployment insurance websites down in several US states after suspected cyberattack",
+"link": "https://www.reuters.com/legal/litigation/unemployment-insurance-websites-down-several-us-states-after-suspected-2026-12-10/",
+"summary": "NEW YORK, Dec 9 (Reuters) - The ​US Labor Department's inspector general said on Thursday that federal and state authorities were responding to cybersecurity incidents affecting state workforce ‌agencies, after unemployment insurance websit ... (https://incidentdatabase.ai/cite/1…",
+"date": "2026-12-10T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-12T09:47:38+00:00"
+},
+{
+"id": "54550cf5f97baae6",
+"title": "Texas Workforce Commission portal down as officials respond to 'cyber incident,' agency confirms",
+"link": "https://www.houstonchronicle.com/news/houston-texas/trending/article/texas-workforce-commission-portal-down-22574127.php",
+"summary": "The Texas Workforce Commission's unemployment benefits portal was down Thursday morning as unemployment systems in at least 17 states were reportedly targeted by Artificial Intelligence attacks. The commission said its portal was down for ... (https://incidentdatabase.ai/cite/188…",
+"date": "2026-12-10T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-12T09:47:38+00:00"
+},
+{
+"id": "23b5aa8b6eef0524",
+"title": "Maryland unemployment portal taken offline in response to cybersecurity incident",
+"link": "https://www.cbsnews.com/baltimore/news/maryland-unemployment-portal-taken-offline-in-response-to-cybersecurity-incident/",
+"summary": "Maryland's unemployment portal was temporarily taken offline in response to a cybersecurity incident affecting more than a dozen unemployment systems across the country, according to state officials. The state said taking the system offlin ... (https://incidentdatabase.ai/cite/18…",
+"date": "2026-12-10T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-12T09:47:38+00:00"
+},
+{
+"id": "5c243a0062fe214d",
+"title": "Multiple state unemployment sites unavailable amid 'cybersecurity incidents'",
+"link": "https://abcnews.com/US/multiple-state-unemployment-sites-unavailable-amid-cybersecurity-incidents/story?id=138813621",
+"summary": "Several state unemployment system websites are unavailable or under maintenance Thursday morning, while the U.S. Department of Labor Office of Inspector General says the office is aware of \"cybersecurity incidents\" affecting the agencies. ... (https://incidentdatabase.ai/cite/188…",
+"date": "2026-12-10T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-12T09:47:38+00:00"
+},
+{
+"id": "6f6cfaa1364f4520",
+"title": "US Labor Department says it’s investigating AI-assisted attacks that hit state unemployment systems",
+"link": "https://apnews.com/article/unemployment-systems-offline-cyberattacks-ai-states-b545275efc95e5df6670ea1ea192e53c",
+"summary": "An artificial intelligence -assisted cyberattack that hit unemployment insurance websites in at least 17 states over the past week is being investigated with a “whole-of-government response,” the U.S. Department of Labor’s Office of the Ins ... (https://incidentdatabase.ai/cite/1…",
+"date": "2026-12-10T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-12T09:47:38+00:00"
+},
+{
+"id": "f15d40cfa5608419",
+"title": "Unemployment sites in more than a dozen states hit by major cyberattacks",
+"link": "https://www.washingtonpost.com/business/2026/12/09/unemployment-sites-multiple-states-blocked-by-major-cyberattacks/",
+"summary": "At least 17 states’ unemployment systems have been hit by a wave of cyberattacks, threatening workers’ ability to file for unemployment insurance. Seven of those states took down their systems, according to a slide from a web call organize ... (https://incidentdatabase.ai/cite/18…",
+"date": "2026-12-10T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-12T09:47:38+00:00"
+},
+{
+"id": "d2c14ebaf5fe4f06",
+"title": "Nearly 30 self-driving Waymo vehicles line up outside NW Miami-Dade home; homeowner seeks answers",
+"link": "https://wsvn.com/news/local/miami-dade/waymo-vehicles-block-nw-miami-dade-driveway/",
+"summary": "NORTHWEST MIAMI-DADE, FLA. (WSVN) - A Northwest Miami-Dade woman stepped out of her home overnight to find nearly 30 Waymo vehicles and their passengers lined up in front of her driveway and down her street. The incident unfolded near Nort ... (https://incidentdatabase.ai/cite/18…",
+"date": "2026-12-10T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-12T09:47:38+00:00"
+},
+{
+"id": "f25a484834cf8ea3",
+"title": "Vecinos de Miami-Dade denuncian que vehículos autónomos de Waymo bloquearon acceso a viviendas",
+"link": "https://www.telemundo51.com/noticias/local/vecinos-de-miami-dade-denuncian-que-vehiculos-autonomos-de-waymo-bloquearon-acceso-a-viviendas/2857750/",
+"summary": "Lo que para muchos representa un avance tecnológico se convirtió este fin de semana en un dolor de cabeza para varios residentes de un vecindario de Miami-Dade. Vecinos del área de la avenida 31 y la calle 45 del noroeste del condado denun ... (https://incidentdatabase.ai/cite/18…",
+"date": "2026-12-10T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-12T09:47:38+00:00"
+},
+{
+"id": "6613fd8407471b2c",
+"title": "Miami-Dade neighbors say Waymo self-driving vehicles blocked access to homes",
+"link": "https://www.nbcmiami.com/news/local/miami-dade-neighbors-say-waymo-self-driving-vehicles-blocked-access-to-homes/3897355/",
+"summary": "What many see as a technological breakthrough turned into a headache for several residents in a Miami-Dade neighborhood over the weekend. Neighbors near Northwest 31st Avenue and 45th Street said numerous Waymo self-driving vehicles arrive ... (https://incidentdatabase.ai/cite/18…",
+"date": "2026-12-10T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-12T09:47:38+00:00"
 },
 {
 "id": "022dcbb719823460",
