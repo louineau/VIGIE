@@ -1,5 +1,125 @@
 [
 {
+"id": "d39a5d4bbfae4ef8",
+"title": "EVE Online data breach exposes players' real-world identities",
+"link": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+"summary": "Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities. [...]",
+"date": "2026-12-12T17:50:56+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"fuite"
+],
+"first_seen": "2026-12-13T04:43:07+00:00"
+},
+{
+"id": "eb2a7f886e20d335",
+"title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+"link": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+"summary": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driven cyberattacks. [...]",
+"date": "2026-12-12T15:16:54+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-13T04:43:07+00:00"
+},
+{
+"id": "45b7d51f5c3cf2f8",
+"title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
+"link": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
+"summary": "AI is helping cybercriminals reverse-engineer mobile apps at scale to uncover credentials, API endpoints, and opportunities for fraud. Digital.ai examines the growing threat to financial services applications and why security protections must extend beyond development and into de…",
+"date": "2026-12-12T14:10:19+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia",
+"identite"
+],
+"first_seen": "2026-12-13T04:43:07+00:00"
+},
+{
+"id": "eb9f99f2e292be02",
+"title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
+"link": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+"summary": "A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday. It affects Taproot accounts that sent bitcoin using a Ledger Bitcoin app older than version 2.6.0, as well as 7 other app…",
+"date": "2026-12-12T11:48:35+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-13T04:43:07+00:00"
+},
+{
+"id": "9fa4544099130afd",
+"title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+"link": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+"summary": "A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a \"small subset\" and said it has told them directly. HCP Terraform is the company's hosted Terraform service. It has been offline since Wednesday, when the…",
+"date": "2026-12-12T10:53:27+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-13T04:43:07+00:00"
+},
+{
+"id": "a998381d83f78eed",
+"title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+"link": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+"summary": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday. On one server, the first command came about a second after the server comp…",
+"date": "2026-12-12T10:10:06+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia",
+"vuln",
+"identite"
+],
+"first_seen": "2026-12-13T04:43:07+00:00"
+},
+{
+"id": "d304b035c868e58d",
+"title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+"link": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+"summary": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft said yesterday. Because the code arrives from the operators,…",
+"date": "2026-12-12T09:44:28+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"etat"
+],
+"first_seen": "2026-12-13T04:43:07+00:00"
+},
+{
 "id": "48aed1f145d62d90",
 "title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
 "link": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/",
@@ -801,6 +921,21 @@
 "ia"
 ],
 "first_seen": "2026-12-12T09:47:38+00:00"
+},
+{
+"id": "10d9a209153fb7f6",
+"title": "PC portables professionnels : quels modèles choisir selon la taille de l’entreprise ?",
+"link": "https://www.zdnet.fr/publicite/pc-portables-professionnels-quels-modeles-choisir-selon-la-taille-de-lentreprise-510016.htm#xtor=RSS-1",
+"summary": "Le bon PC portable professionnel dépend des tâches à réaliser, du nombre d’utilisateurs et des moyens disponibles pour gérer le matériel. Une petite entreprise peut privilégier un modèle accessible, tandis qu’une équipe en croissance gagne à examiner aussi la sécurité, le déploie…",
+"date": "2026-12-11T05:12:44+00:00",
+"source": "ZDNet.fr",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-13T04:43:07+00:00"
 },
 {
 "id": "9675ffafb6dabb79",
