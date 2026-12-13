@@ -1,5 +1,329 @@
 [
 {
+"id": "ee9febba20f1564c",
+"title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
+"link": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
+"summary": "Cloudflare will withdraw its 1.1.1.1 public DNS resolver from Belgium on January 2, 2027, following a court order requiring it to block access to copyright-infringing websites. [...]",
+"date": "2026-12-13T15:26:13+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-13T21:58:39+00:00"
+},
+{
+"id": "56a924eb7a65c88e",
+"title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+"link": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+"summary": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target Tibetan organizations with an aim to deliver the Sliver implant. The targeted spear-phishing campaigns have been attributed to a cyber espionage group that Volexi…",
+"date": "2026-12-13T06:14:43+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"identite",
+"etat"
+],
+"first_seen": "2026-12-13T21:58:39+00:00"
+},
+{
+"id": "b57939539c571dae",
+"title": "Interac statement on data security incident: payment and verification services not affected",
+"link": "https://www.interac.ca/en/content/news/interac-statement-on-data-security-incident-payment-and-verification-services-not-affected/",
+"summary": "On November 23, 2026, Interac detected a data security incident. An unauthorized party, using AI-assisted methods, gained access to non-critical administrative reporting tools. These tools are used by some of the financial institutions that ... (https://incidentdatabase.ai/cite/1…",
+"date": "2026-12-13T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-13T21:58:39+00:00"
+},
+{
+"id": "65eda6e1cb1b5689",
+"title": "Payment systems unaffected by Interac data security incident",
+"link": "https://www.payments.ca/payment-systems-unaffected-interac-data-security-incident",
+"summary": "Payments Canada is aware of the data security incident reported by Interac. We can confirm that Payments Canada’s systems, including the Real-Time Rail (RTR), were not impacted and continue to operate normally, safely and securely. For any ... (https://incidentdatabase.ai/cite/18…",
+"date": "2026-12-13T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-13T21:58:39+00:00"
+},
+{
+"id": "cf014d9becfa913c",
+"title": "Interac cyberattack latest in wave of data breaches",
+"link": "https://www.theglobeandmail.com/business/article-interac-ai-assisted-cyberattack-exposed-personal-or-sensitive/",
+"summary": "Interac Corp. said a cyberattack last month exposed “personal or sensitive information” belonging to thousands of people, according to a confidential letter sent Friday to affected participants. The corporation, which manages Canada’s nati ... (https://incidentdatabase.ai/cite/18…",
+"date": "2026-12-13T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia",
+"fuite"
+],
+"first_seen": "2026-12-13T21:58:39+00:00"
+},
+{
+"id": "9fb2ecb6de724984",
+"title": "Interac says AI-assisted 'data security incident' detected, contained",
+"link": "https://www.cbc.ca/news/canada/interac-data-security-9.7450260",
+"summary": "Interac said Saturday it detected an AI-assisted \"data security incident\" last month, but notes it was contained and customer services like debit, e-transfer and verification were not affected. \"An unauthorized party, using AI-assisted met ... (https://incidentdatabase.ai/cite/18…",
+"date": "2026-12-13T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-13T21:58:39+00:00"
+},
+{
+"id": "2ded72126155ba97",
+"title": "Interac says some customer data was exposed in AI-assisted cyberattack",
+"link": "https://globalnews.ca/news/12181781/interac-ai-cyberattack/",
+"summary": "Interac said it was hit by a cyberattack last month that the debit transactions company believes was assisted by artificial intelligence (AI), and some customer data was exposed. The company said in a statement over the weekend that the se ... (https://incidentdatabase.ai/cite/18…",
+"date": "2026-12-13T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-13T21:58:39+00:00"
+},
+{
+"id": "1349a2ff082aa1db",
+"title": "Interac suffers data breach, here’s what you need to know",
+"link": "https://mobilesyrup.com/2026/12/07/interac-data-breach-information-impacted/",
+"summary": "Interac says it suffered a cyberattack last month, the latest in a growing trend of companies impacted by hacks and security breaches. The Canadian interbank payment network reported that it suffered a “data security incident” on Nov. 23, ... (https://incidentdatabase.ai/cite/189…",
+"date": "2026-12-13T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia",
+"fuite"
+],
+"first_seen": "2026-12-13T21:58:39+00:00"
+},
+{
+"id": "de321ca63a456a7d",
+"title": "Letter from Senators Mark R. Warner, Jack Reed, and Christopher A. Coons Requesting an Investigation into AI-Enabled Targeting Errors",
+"link": "https://www.warner.senate.gov/wp-content/uploads/2026/09/Warner-Reed-Coons-to-Hegseth-Clayton-re-AI-targeting-09.19.2026.pdf",
+"summary": "The Honorable Pete Hegseth Secretary of Defense US Department of Defense 1000 Defense Pentagon Washington, DC 20301 The Honorable Jay Clayton Director of National Intelligence Office of the Director of National Intelligence 1500 Tysons McL ... (https://incidentdatabase.ai/cite/17…",
+"date": "2026-12-13T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-13T21:58:39+00:00"
+},
+{
+"id": "bf496b9c97af44a6",
+"title": "Democrats call for investigation into faulty AI-assisted intel report",
+"link": "https://www.cnn.com/2026/09/19/politics/democrats-letter-ai-investigation-military",
+"summary": "A group of top Democratic senators is calling on government watchdogs to investigate a series of mistakes in US military targeting plans caused by artificial intelligence, after a CNN report detailed how one such error, according to a sourc ... (https://incidentdatabase.ai/cite/1…",
+"date": "2026-12-13T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-13T21:58:39+00:00"
+},
+{
+"id": "71170917e4df21d2",
+"title": "Foreign Ministry Spokesperson Guo Jiakun’s Regular Press Conference on September 21, 2026",
+"link": "https://www.mfa.gov.cn/eng/xw/fyrbt/202609/t20260921_12027763.html",
+"summary": "Xinhua News Agency: China just announced President Xi’s state visit to the United States. Could you please share more information about the schedule and China’s expectation for China-U.S. relations? Guo Jiakun: At the invitation of Preside ... (https://incidentdatabase.ai/cite/17…",
+"date": "2026-12-13T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-13T21:58:39+00:00"
+},
+{
+"id": "d149bf7d71500b5f",
+"title": "Erin Burnett Outfront",
+"link": "https://transcripts.cnn.com/show/ebo/date/2026-09-18/segment/01",
+"summary": "\\[19:00:26] ERIN BURNETT, CNN HOST: OUTFRONT next: The breaking news, banning CNN. The president making that surprise announcement this afternoon. Even conservative legal experts say it's unconstitutional. So, what happens now? The very l ... (https://incidentdatabase.ai/cite/170…",
+"date": "2026-12-13T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-13T21:58:39+00:00"
+},
+{
+"id": "2f3c0547737d1243",
+"title": "Flawed AI-linked intel almost led US to board China ship: Report",
+"link": "https://www.straitstimes.com/world/united-states/flawed-ai-linked-intel-almost-led-us-to-board-china-ship-report",
+"summary": "WASHINGTON - The US military came close to boarding a Chinese vessel in the Middle East earlier in 2026 based on a flawed intelligence report prepared with the help of artificial intelligence, CNN said on Sept 18. US intelligence indicated ... (https://incidentdatabase.ai/cite/17…",
+"date": "2026-12-13T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-13T21:58:39+00:00"
+},
+{
+"id": "3b22bfb3e89b1681",
+"title": "False AI-generated US intelligence highlights urgent need for China-US cooperation on AI safety: experts",
+"link": "https://www.globaltimes.cn/page/202609/1370982.shtml",
+"summary": "A reported US military plan to board a Chinese ship over false intelligence generated with artificial intelligence has highlighted the urgency of China-US cooperation on AI safety, Chinese analysts said. CNN reported on Friday that US forc ... (https://incidentdatabase.ai/cite/17…",
+"date": "2026-12-13T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-13T21:58:39+00:00"
+},
+{
+"id": "2a8b06c6efa86e68",
+"title": "US military nearly sparked an international crisis by boarding a Chinese ship after getting intel from AI: report",
+"link": "https://www.independent.co.uk/news/world/americas/us-politics/us-military-ai-hallucination-chinese-ship-intercept-b3052760.html",
+"summary": "A significant miscalculation driven by artificial intelligence reportedly almost pushed the U.S. military to intercept a Chinese vessel in the Middle East this spring, amid the ongoing conflict with Iran. Special forces units, backed by ai ... (https://incidentdatabase.ai/cite/17…",
+"date": "2026-12-13T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-13T21:58:39+00:00"
+},
+{
+"id": "7949a59f2efcff7d",
+"title": "AI捏造情报 美军险在中东拦截中国船",
+"link": "https://www.dw.com/zh/%E7%BE%8E%E5%86%9B%E9%99%A9%E7%99%BB%E4%B8%AD%E5%9B%BD%E8%88%B9-%E5%8F%AA%E5%9B%A0ai%E5%81%87%E6%8A%A5%E5%91%8A%E6%83%B9%E7%A5%B8/a-79339041",
+"summary": "（德国之声中文网）据美国媒体报道，一份借助人工智能生成的错误情报报告，险些导致美军在伊朗战争期间强行登上一艘中国船只。美国有线电视新闻网（CNN）在当地时间周五援引熟悉该事件的知情人士报道称，关于该船载有核武器部件的情报信息“完全错误”，但在今年春季“差点引发一场战争”。 根据该报道，美军士兵此前已经做好登船准备。有消息人士透露，空军战机当时甚至已经升空。在中东的这次军事行动随后被取消，原因是官员们发现一名分析人员使用的AI聊天机器人错误识别了该船只的货物。 致命误判如何 ... (https://incidentdatabase.ai/cite/170…",
+"date": "2026-12-13T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-13T21:58:39+00:00"
+},
+{
+"id": "b93b5ebb92295260",
+"title": "The False AI Intelligence That Nearly Sent US Forces After a Chinese Ship",
+"link": "https://themedialine.org/life-lines/technology/the-false-ai-intelligence-that-nearly-sent-us-forces-after-a-chinese-ship/",
+"summary": "Verdict: False — the military intelligence claim, not CNN’s report What’s the Story? According to CNN, a US special operations analyst used an artificial intelligence chatbot to examine intelligence about the cargo of a Chinese vessel tra ... (https://incidentdatabase.ai/cite/170…",
+"date": "2026-12-13T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-13T21:58:39+00:00"
+},
+{
+"id": "7583d0f3d79e2a0c",
+"title": "When AI Fails Dangerously",
+"link": "https://www.sofx.com/when-ai-fails-dangerously/",
+"summary": "1\\. Bottom Line Up Front This spring, during the war with Iran, a special operations command analyst used an AI chatbot to assess intelligence on a Chinese cargo ship’s manifest. The chatbot got the cargo wrong. The analyst then used AI ag ... (https://incidentdatabase.ai/cite/17…",
+"date": "2026-12-13T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-13T21:58:39+00:00"
+},
+{
+"id": "69c5db84dac9e96e",
+"title": "A Chatbot Wrote the Intelligence Report, and an Armed Boarding Team Was Preparing to Act on It",
+"link": "https://brokenctrl.com/chatbot-intelligence-report-boarding-team",
+"summary": "Disclosure Source labels are Verified, Probable or Unverified and appear beside each claim. CNN’s report of 18 September 2026 and its follow-up of 19 September were read in full on 3 October 2026. The only sourcing for the incident itself ... (https://incidentdatabase.ai/cite/170…",
+"date": "2026-12-13T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-13T21:58:39+00:00"
+},
+{
 "id": "d39a5d4bbfae4ef8",
 "title": "EVE Online data breach exposes players' real-world identities",
 "link": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
