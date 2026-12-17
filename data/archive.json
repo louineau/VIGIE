@@ -1,5 +1,247 @@
 [
 {
+"id": "bd106659f970e724",
+"title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
+"link": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
+"summary": "A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-142383 (CVSS score: 9.8), refers to a path traversal flaw in the GUI component of FortiWeb that could allow a remote unauthent…",
+"date": "2026-12-17T05:16:22+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": 9.8,
+"sev": "crit",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-17T06:12:04+00:00"
+},
+{
+"id": "77e367e1e3795229",
+"title": "Agent Identity Fabric (AIF): A Distributed Trust Architecture for Agentic AI",
+"link": "https://arxiv.org/abs/2612.25435",
+"summary": "arXiv:2612.25435v1 Announce Type: new Abstract: AI agents increasingly interact with critical systems through tool calls, yet existing authorization mechanisms often rely on transferable bearer tokens, operation-level permissions, and centralized identity management. These mechan…",
+"date": "2026-12-17T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-17T06:12:04+00:00"
+},
+{
+"id": "b7bb2dab7ca4a452",
+"title": "Agentic Red-Teaming for Cyber Fraud Defense: Adversarial Simulation with LLM-Driven Adaptation",
+"link": "https://arxiv.org/abs/2612.25475",
+"summary": "arXiv:2612.25475v1 Announce Type: new Abstract: Financial fraud losses exceeded 12 billion US dollars in 2024, yet widely deployed defenses remain reactive, learning only from historical incidents after losses occur. We propose an LLM-driven red-teaming framework for cyber fraud…",
+"date": "2026-12-17T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-17T06:12:04+00:00"
+},
+{
+"id": "838e7d8a37270e3f",
+"title": "Lost in Traversals: Uncontrolled Resource Consumption in the Wild",
+"link": "https://arxiv.org/abs/2612.25497",
+"summary": "arXiv:2612.25497v1 Announce Type: new Abstract: Small structured inputs can exhaust the resources of the applications that load them. Deep nesting consumes stack space, while shared references cause repeated work. Declared lengths can trigger allocations far larger than the encod…",
+"date": "2026-12-17T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-17T06:12:04+00:00"
+},
+{
+"id": "cf6d7a25d4f65299",
+"title": "SafeServe: Securing LLM Agents via Introspective Serving",
+"link": "https://arxiv.org/abs/2612.25579",
+"summary": "arXiv:2612.25579v1 Announce Type: new Abstract: LLM agents execute privileged actions over untrusted external inputs, where text-only guardrails struggle to stop attacks such as indirect prompt injection reliably and efficiently. Inside the model, however, activations already car…",
+"date": "2026-12-17T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-17T06:12:04+00:00"
+},
+{
+"id": "8e5e4895509fe2ac",
+"title": "AgentOrdeal: A Reproducible Benchmark for Security Evaluation of Autonomous AI Agents",
+"link": "https://arxiv.org/abs/2612.25601",
+"summary": "arXiv:2612.25601v1 Announce Type: new Abstract: Agent security results are usually reported as a scanner run: a tool version, a target, and a pass or fail count. The scenario set, scoring rule, and run conditions are rarely pinned, so results cannot be compared or re-run. We pres…",
+"date": "2026-12-17T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-17T06:12:04+00:00"
+},
+{
+"id": "e390c3de291f6046",
+"title": "O-MoE: Oblivious Mixture-of-Experts in Confidential LLM Inference",
+"link": "https://arxiv.org/abs/2612.25731",
+"summary": "arXiv:2612.25731v1 Announce Type: new Abstract: Mixture-of-Experts (MoE) LLMs activate only a few experts for each token, so offloading the massive expert weights to CPU DRAM has become a standard practice. In confidential computing, however, this offloading incurs leakage beyond…",
+"date": "2026-12-17T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-17T06:12:04+00:00"
+},
+{
+"id": "c1fb3efd4a526cc3",
+"title": "Tcell: Mitigating Harmful Fine-tuning for Large Language Models via Gradient Alignment",
+"link": "https://arxiv.org/abs/2612.25747",
+"summary": "arXiv:2612.25747v1 Announce Type: new Abstract: Harmful fine-tuning attack becomes a concerning safety risk for mainstream fine-tuning-as-a-service providers, as attackers can submit harmful data to the API to compromise the safety alignment of the large language models. In this…",
+"date": "2026-12-17T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-17T06:12:04+00:00"
+},
+{
+"id": "ab1186c9c9ff485b",
+"title": "Sensitive Data Retrieval and Transfer in Agents: The Role of Additional Tool Parameters",
+"link": "https://arxiv.org/abs/2612.25781",
+"summary": "arXiv:2612.25781v1 Announce Type: new Abstract: Large Language Model (LLM) agents invoke external tools to complete user tasks, and each tool's input schema defines the parameters and constraints needed for a valid call. Previous studies have shown that when attackers add extra p…",
+"date": "2026-12-17T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-17T06:12:04+00:00"
+},
+{
+"id": "890c1084a6a98e52",
+"title": "Control What Enters, Unlearn What Persists: MUTE for Memory-Augmented LLM Agents",
+"link": "https://arxiv.org/abs/2612.25873",
+"summary": "arXiv:2612.25873v1 Announce Type: new Abstract: Memory-augmented LLM agents may retain user-/institution-specific information via two distinct but compositionally coupled paths: adapted model parameters and external-memory records retrieved into the model context. Existing interv…",
+"date": "2026-12-17T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-17T06:12:04+00:00"
+},
+{
+"id": "dc6d097851b9026d",
+"title": "Aggregate Calibration Hides Oversight-Signal Forging in Confidence-Gated LLM Permission Systems",
+"link": "https://arxiv.org/abs/2612.26080",
+"summary": "arXiv:2612.26080v1 Announce Type: new Abstract: As AI agents act autonomously on users' behalf, they must decide when to share user data without asking at every step. A recent system automates these decisions and gates them by confidence, executing confident predictions and escal…",
+"date": "2026-12-17T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-17T06:12:04+00:00"
+},
+{
+"id": "25817a02b56c0938",
+"title": "US Justice Department confirms cyberattack amid AI hacking wave",
+"link": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+"summary": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [...]",
+"date": "2026-12-17T01:34:34+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia",
+"fuite",
+"vuln"
+],
+"first_seen": "2026-12-17T06:12:04+00:00"
+},
+{
+"id": "fe64bcefc279755e",
+"title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
+"link": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
+"summary": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]",
+"date": "2026-12-16T22:32:21+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"fuite",
+"vuln"
+],
+"first_seen": "2026-12-17T06:12:04+00:00"
+},
+{
+"id": "0e570f4b2e8a199a",
+"title": "Hostelworld data breach exposes guest bookings, contact details",
+"link": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
+"summary": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information. [...]",
+"date": "2026-12-16T21:37:40+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"fuite",
+"vuln"
+],
+"first_seen": "2026-12-17T06:12:04+00:00"
+},
+{
 "id": "404e8f36cebfb045",
 "title": "Warner plans AI focus as Senate Intel Committee chair",
 "link": "https://therecord.media/warner-senate-intelligence-ai",
@@ -98,6 +340,23 @@
 "vuln"
 ],
 "first_seen": "2026-12-16T21:15:28+00:00"
+},
+{
+"id": "60a4e5a51b5955cd",
+"title": "Puces IA : Vsora en bonne voie pour devenir le Nvidia français",
+"link": "https://www.lemagit.fr/actualites/366656016/Puces-IA-Vsora-en-bonne-voie-pour-devenir-le-Nvidia-francais",
+"summary": "La startup parisienne commercialisera en 2027 le Jotunn8, une puce d'inférence conçue pour rivaliser avec les GPU B300 de Nvidia et MI355X d'AMD. Destinée aux hébergeurs de services d’IA, dont OVHcloud, elle permettrait de produire plus de tokens pour moins cher.",
+"date": "2026-12-16T19:20:00+00:00",
+"source": "LeMagIT",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-17T06:12:04+00:00"
 },
 {
 "id": "b8d645fae3361806",
@@ -433,6 +692,24 @@
 "ia"
 ],
 "first_seen": "2026-12-16T21:15:28+00:00"
+},
+{
+"id": "5699739de2726f27",
+"title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
+"link": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+"summary": "CISA has added 22 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2022-0342 Zyxel Multiple Firewalls Improper Authentication Vulnerability CVE-2022-26771 Apple Multiple Products Out-of-Bounds Write Vulnerabi…",
+"date": "2026-12-16T12:00:00+00:00",
+"source": "CISA · Advisories",
+"kind": "avis",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": null,
+"themes": [
+"exploit",
+"vuln"
+],
+"first_seen": "2026-12-17T06:12:04+00:00"
 },
 {
 "id": "0c4016648d8053a9",
@@ -1512,6 +1789,58 @@
 "first_seen": "2026-12-16T21:15:28+00:00"
 },
 {
+"id": "443a5604d49b1c6c",
+"title": "CVE-2026-127434",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-127434",
+"summary": "Vulnerability in the Oracle Business Process Management Suite product of Oracle Fusion Middleware (component: Human Workflow). Supported versions that are affected are 12.2.1.4.0 and 14.1.2.0.0. Easily exploitable vulnerability allows low privileged attacker with network access v…",
+"date": "2026-12-15T22:19:14.147000+00:00",
+"source": "NVD · CVE critiques",
+"kind": "cve",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": 9.6,
+"sev": "crit",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-17T06:12:04+00:00"
+},
+{
+"id": "87f5dcf5dba13684",
+"title": "CVE-2026-127430",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-127430",
+"summary": "Vulnerability in the Service Delivery Platform product of Oracle Fusion Middleware (component: Messaging Enabler). Supported versions that are affected are 12.2.1.4.0 and 14.1.2.0.0. Easily exploitable vulnerability allows low privileged attacker with network access via T3, IIOP…",
+"date": "2026-12-15T22:19:13.520000+00:00",
+"source": "NVD · CVE critiques",
+"kind": "cve",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": 9.9,
+"sev": "crit",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-17T06:12:04+00:00"
+},
+{
+"id": "d46e471abf9ef93c",
+"title": "CVE-2023-54427",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2023-54427",
+"summary": "One-api through 0.6.11-preview.7 contains a use of default credentials vulnerability that allows unauthenticated remote attackers to log in as root because CreateRootAccountIfNeed() sets the fixed password 123456. Attackers can authenticate via POST /api/user/login on unchanged i…",
+"date": "2026-12-15T22:19:05.963000+00:00",
+"source": "NVD · CVE critiques",
+"kind": "cve",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": 9.8,
+"sev": "crit",
+"themes": [
+"vuln",
+"identite"
+],
+"first_seen": "2026-12-17T06:12:04+00:00"
+},
+{
 "id": "6ffc6b38cf172c4b",
 "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
 "link": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
@@ -1592,6 +1921,23 @@
 "first_seen": "2026-12-16T08:43:34+00:00"
 },
 {
+"id": "e0b99c2d18d7943a",
+"title": "CVE-2026-112349",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-112349",
+"summary": "Imperial College London WACC Reference Compiler, as deployed prior to the December 2026 sandboxing of emulated programs, runs user-submitted programs in the Emulate output mode of its /compile/plain HTTP API without isolating them from the host, which allows a remote unauthentica…",
+"date": "2026-12-15T17:17:48.233000+00:00",
+"source": "NVD · CVE critiques",
+"kind": "cve",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": 9.8,
+"sev": "crit",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-17T06:12:04+00:00"
+},
+{
 "id": "9381a719dcc65228",
 "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
 "link": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
@@ -1609,6 +1955,58 @@
 "supply"
 ],
 "first_seen": "2026-12-16T08:43:34+00:00"
+},
+{
+"id": "5f2b15dc6db0138f",
+"title": "CVE-2026-152638",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152638",
+"summary": "EDM115 unzip-bot before 7.4.1 contains a path traversal vulnerability in the thumbrename rename callback that lets Telegram users move files outside their download directory. Attackers can reply with crafted filenames passed unsanitized to shutil.move() and send_file() to overwri…",
+"date": "2026-12-15T16:19:01.807000+00:00",
+"source": "NVD · CVE critiques",
+"kind": "cve",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": 9.1,
+"sev": "crit",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-17T06:12:04+00:00"
+},
+{
+"id": "93bdd60282787d39",
+"title": "CVE-2026-152164",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152164",
+"summary": "A security flaw has been discovered in D-Link AQUILA PRO AI M60 1.20.B02/1.87.01. Impacted is an unknown function of the file /usr/bin/httpd of the component flupl Module Upload Handler. The manipulation of the argument filename results in os command injection. The attack can be…",
+"date": "2026-12-15T16:18:57.700000+00:00",
+"source": "NVD · CVE critiques",
+"kind": "cve",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": 10.0,
+"sev": "crit",
+"themes": [
+"ia",
+"vuln"
+],
+"first_seen": "2026-12-17T06:12:04+00:00"
+},
+{
+"id": "005ad851085f256c",
+"title": "CVE-2026-152163",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152163",
+"summary": "A vulnerability was identified in D-Link DIR-629 1.03.B01. This issue affects the function ssdpcgi_main of the file /htdocs/cgibin of the component UPnP SSDP Service. The manipulation of the argument ST leads to os command injection. Remote exploitation of the attack is possible.…",
+"date": "2026-12-15T16:18:57.443000+00:00",
+"source": "NVD · CVE critiques",
+"kind": "cve",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": 10.0,
+"sev": "crit",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-17T06:12:04+00:00"
 },
 {
 "id": "1e485053084d8748",
