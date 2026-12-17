@@ -1,5 +1,338 @@
 [
 {
+"id": "6183de788c54d1c2",
+"title": "TikTok fined $2 bilion in Europe over addictive design",
+"link": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
+"summary": "The European Commission has fined TikTok a record €1.91 billion (approximately $2 billion) for breaching the EU's Digital Services Act (DSA) by failing to address how its addictive design affects users' well-being. [...]",
+"date": "2026-12-17T13:24:48+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-17T13:30:41+00:00"
+},
+{
+"id": "1ec0c251869934dd",
+"title": "I-Tracing mise sur l'IA agentique pour accélérer la qualification des vulnérabilités critiques",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/i-tracing-mise-sur-l-ia-agentique-pour-accelerer-la-qualification-des-vulnerabilites-critiques",
+"summary": "Avec Agentic VOC, I-Tracing développe un service de qualification des vulnérabilités reposant sur des agents IA. L'objectif est d'identifier les systèmes potentiellement exposés dès la divulgation d'une faille, sans attendre la mise à jour des scanners. Encore en développement, l…",
+"date": "2026-12-17T13:15:00+00:00",
+"source": "Le Monde Informatique · Sécurité",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia",
+"vuln"
+],
+"first_seen": "2026-12-17T13:30:41+00:00"
+},
+{
+"id": "d8c3a6440a7d8297",
+"title": "v4.100.0",
+"link": "https://github.com/langfuse/langfuse/releases/tag/v4.100.0",
+"summary": "What's Changed Features feat(billing): switch a migrated org to ClickHouse billing at its start by @Steffen911 in #21947 feat(dashboards): colour number tiles by configured thresholds by @nkabardin in #19829 feat(topics): Allow users to create custom facets by @LysanderKie in #21…",
+"date": "2026-12-17T13:01:26+00:00",
+"source": "Langfuse · Versions sécurité",
+"kind": "version",
+"cote": "A",
+"group": "Écosystème IA open source",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-17T13:30:41+00:00"
+},
+{
+"id": "ea27dcd337a51427",
+"title": "Germany commandeers Android malware to alert victims to device infections",
+"link": "https://therecord.media/germany-android-malware-infection",
+"summary": "Germany’s cybersecurity agency has commandeered the command-and-control infrastructure for a strain of malware that comes pre-installed on cheap Android tablets to send a pop-up warning owners that their devices are infected.",
+"date": "2026-12-17T13:00:00+00:00",
+"source": "The Record",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-17T13:30:41+00:00"
+},
+{
+"id": "d5e13d5782d64e39",
+"title": "Une faille critique dans les pare-feux Cisco activement exploitée",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/une-faille-critique-dans-les-pare-feux-cisco-activement-exploitee",
+"summary": "Cisco alerte sur l'exploitation active d'une vulnérabilité critique dans ses pare-feux Secure Firewall ASA et FTD. Notée 10 sur 10 sur l'échelle CVSS, cette faille permet à un attaquant distant non authentifié d'exécuter du code avec les privilèges root. Si des correctifs existen…",
+"date": "2026-12-17T12:30:00+00:00",
+"source": "Le Monde Informatique · Sécurité",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": "crit",
+"themes": [
+"exploit",
+"vuln"
+],
+"first_seen": "2026-12-17T13:30:41+00:00"
+},
+{
+"id": "d38ef773975dc9b6",
+"title": "Microsoft: Users may need to reinstall Windows to fix update failures",
+"link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
+"summary": "Microsoft says users may need to reinstall Windows to resolve a known issue that causes failures when installing the December 2026 security update. [...]",
+"date": "2026-12-17T12:21:42+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-17T13:30:41+00:00"
+},
+{
+"id": "5e089cdce295b9fa",
+"title": "IA : quatre États américains veulent suspendre le développement des modèles jugés à haut risque",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/ia-quatre-etats-americains-veulent-suspendre-le-developpement-des-modeles-juges-a-haut-risque",
+"summary": "Le Kentucky, le Nouveau-Mexique, le New Hampshire et le Rhode Island ont engagé des poursuites contre neuf entreprises spécialisées dans l'IA, dont OpenAI, Google, Meta et Anthropic. Ils demandent à la justice de suspendre le développement de certains modèles jusqu'à la mise en p…",
+"date": "2026-12-17T12:08:37+00:00",
+"source": "Le Monde Informatique · Sécurité",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-17T13:30:41+00:00"
+},
+{
+"id": "f5301bb035a0cab9",
+"title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
+"link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
+"summary": "Microsoft warned customers on Wednesday that attackers are now exploiting a high-severity flaw recently patched in the Windows HTTP.sys kernel driver. [...]",
+"date": "2026-12-17T11:19:46+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-17T13:30:41+00:00"
+},
+{
+"id": "bb2af624734b4c88",
+"title": "PHP prépare de nouveaux correctifs pour des failles critiques",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/php-prepare-de-nouveaux-correctifs-pour-des-failles-critiques",
+"summary": "Après les alertes d'octobre et de novembre, l'équipe de sécurité de PHP s'apprête à publier de nouveaux correctifs ce jeudi 17 décembre. Cette troisième vague de mises à jour en moins de deux mois concerne toutes les versions encore sous support du langage, alors que l'intelligen…",
+"date": "2026-12-17T10:55:11+00:00",
+"source": "Le Monde Informatique · Sécurité",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-17T13:30:41+00:00"
+},
+{
+"id": "252c51205216767d",
+"title": "OpenAI, Google, Meta… La course à l’intelligence artificielle menacée d’un coup d’arrêt aux États-Unis",
+"link": "https://www.zdnet.fr/actualites/openai-google-meta-la-course-a-lintelligence-artificielle-menacee-dun-coup-darret-aux-etats-unis-510369.htm#xtor=RSS-1",
+"summary": "Plusieurs géants de l’intelligence artificielle sont poursuivis en justice pour leurs pratiques en matière de sécurité. Les plaignants réclament des audits indépendants obligatoires et veulent encadrer le recours à l’IA pour concevoir les prochaines générations de modèles.",
+"date": "2026-12-17T10:12:23+00:00",
+"source": "ZDNet.fr",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-17T13:30:41+00:00"
+},
+{
+"id": "94b0f5e33b2f4b61",
+"title": "New GhostBroker Android malware uses 133 exploits to root devices",
+"link": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
+"summary": "A new Android malware called GhostBroker, distributed through a fraudulent investment platform, is packing more than 100 exploits to root devices. [...]",
+"date": "2026-12-17T10:00:00+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-17T13:30:41+00:00"
+},
+{
+"id": "9d9cf3cfc7c30464",
+"title": "Scammers deploy new Android and iOS malware to target victims’ crypto savings",
+"link": "https://therecord.media/scam-malware-android-ios-ghostbroker-darkswordbroker",
+"summary": "Researchers at ESET identified previously undocumented malware that crypto-thieving cybercriminals offered to victims through a bogus investment platform known as AuroraEx.",
+"date": "2026-12-17T10:00:00+00:00",
+"source": "The Record",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-17T13:30:41+00:00"
+},
+{
+"id": "7852360d63cf3c33",
+"title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
+"link": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
+"summary": "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release. The security release, per the PHP Foundation, is scheduled for December 17, 2026, between 2:00 and 2:30 p.m. UTC. \"These releases are part of PHP's reg…",
+"date": "2026-12-17T08:47:35+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-17T13:30:41+00:00"
+},
+{
+"id": "7829509fb294d566",
+"title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
+"link": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
+"summary": "Attackers have exploited a critical flaw in Barracuda Email Security Gateway (ESG) appliances to gain root access, install persistent malicious files, and remove log entries, Barracuda said yesterday. The appliances filter an organization's email. The company has released a patch…",
+"date": "2026-12-17T08:36:28+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": "crit",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-17T13:30:41+00:00"
+},
+{
+"id": "f999c1ba40bf221c",
+"title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
+"link": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
+"summary": "Cybersecurity researchers have disclosed details of an espionage-motivated threat cluster called TA393 that mainly singles out government, investment, and energy organizations in the United Arab Emirates and Saudi Arabia, as well as consultancies, law firms, and advisory institut…",
+"date": "2026-12-17T08:30:11+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"identite",
+"etat"
+],
+"first_seen": "2026-12-17T13:30:41+00:00"
+},
+{
+"id": "bf576b9bca85df66",
+"title": "Google dévoile Gemini Titanium, un modèle de cybersécurité qui débusque et corrige les failles",
+"link": "https://www.zdnet.fr/actualites/google-devoile-gemini-titanium-un-modele-de-cybersecurite-qui-debusque-et-corrige-les-failles-510365.htm#xtor=RSS-1",
+"summary": "D'après Google, Gemini Titanium détecte cinq fois plus de vulnérabilités vérifiées que des modèles comparables. Son accès reste réservé à des organisations triées sur le volet.",
+"date": "2026-12-17T08:12:13+00:00",
+"source": "ZDNet.fr",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia",
+"vuln"
+],
+"first_seen": "2026-12-17T13:30:41+00:00"
+},
+{
+"id": "13cb8a387c28fb83",
+"title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
+"link": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
+"summary": "Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the incident. Files copied from the system's databases are believed to include employees' phone numbers and text comm…",
+"date": "2026-12-17T08:01:26+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-17T13:30:41+00:00"
+},
+{
+"id": "568b32081cbc021d",
+"title": "NemesIIS : un ver automatise les attaques contre les serveurs Microsoft IIS",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/nemesiis-un-ver-automatise-les-attaques-contre-les-serveurs-microsoft-iis",
+"summary": "La vulnérabilité critique NemesIIS est désormais exploitée par un ver informatique capable de se propager de manière autonome. Microsoft confirme cette menace, tandis que les chercheurs d'ESET identifient la France parmi les 34 pays privilégiés par le logiciel malveillant.",
+"date": "2026-12-17T07:15:00+00:00",
+"source": "Le Monde Informatique · Sécurité",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": "crit",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-17T13:30:41+00:00"
+},
+{
+"id": "d8320cc8fccaf298",
+"title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
+"link": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
+"summary": "Attackers are exploiting a critical vulnerability in Drupal's core JSON:API module that can expose restricted site data, the Drupal security team said yesterday. The module gives applications a web interface to site content, and only sites with it installed are affected. Fixed ve…",
+"date": "2026-12-17T07:14:15+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": "crit",
+"themes": [
+"exploit",
+"vuln"
+],
+"first_seen": "2026-12-17T13:30:41+00:00"
+},
+{
+"id": "7e13b21ea4972ec8",
+"title": "Anthropic, OpenAI et Meta mettent au jour un réseau de recrutement militaire russe exploitant l'IA",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/anthropic-openai-et-meta-mettent-au-jour-un-reseau-de-recrutement-militaire-russe-exploitant-l-ia",
+"summary": "Une société informatique basée à Moscou aurait détourné plusieurs outils d'IA générative pour recruter des ressortissants étrangers destinés à combattre en Ukraine. Les investigations d'Anthropic, d'OpenAI et de Meta révèlent une infrastructure numérique associant automatisation…",
+"date": "2026-12-17T07:00:00+00:00",
+"source": "Le Monde Informatique · Sécurité",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-17T13:30:41+00:00"
+},
+{
 "id": "bd106659f970e724",
 "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
 "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
@@ -206,6 +539,23 @@
 "first_seen": "2026-12-17T06:12:04+00:00"
 },
 {
+"id": "36f091734c97c5b4",
+"title": "Switzerland warns of surge in cyberattacks on its critical infrastructure",
+"link": "https://therecord.media/swiss-ncsc-warns-of-ai-driving-attacks-on-critical-infrastructure",
+"summary": "Critical infrastructure operators in Switzerland reported more cyberattacks in the first two weeks of December than in all of November, the government said Wednesday, blaming the surge at least in part to hackers using AI agents.",
+"date": "2026-12-17T00:00:00+00:00",
+"source": "The Record",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-17T13:30:41+00:00"
+},
+{
 "id": "fe64bcefc279755e",
 "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
 "link": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
@@ -342,23 +692,6 @@
 "first_seen": "2026-12-16T21:15:28+00:00"
 },
 {
-"id": "60a4e5a51b5955cd",
-"title": "Puces IA : Vsora en bonne voie pour devenir le Nvidia français",
-"link": "https://www.lemagit.fr/actualites/366656016/Puces-IA-Vsora-en-bonne-voie-pour-devenir-le-Nvidia-francais",
-"summary": "La startup parisienne commercialisera en 2027 le Jotunn8, une puce d'inférence conçue pour rivaliser avec les GPU B300 de Nvidia et MI355X d'AMD. Destinée aux hébergeurs de services d’IA, dont OVHcloud, elle permettrait de produire plus de tokens pour moins cher.",
-"date": "2026-12-16T19:20:00+00:00",
-"source": "LeMagIT",
-"kind": "media",
-"cote": "C",
-"group": "Médias",
-"cvss": null,
-"sev": null,
-"themes": [
-"ia"
-],
-"first_seen": "2026-12-17T06:12:04+00:00"
-},
-{
 "id": "b8d645fae3361806",
 "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
 "link": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
@@ -493,6 +826,40 @@
 "first_seen": "2026-12-16T21:15:28+00:00"
 },
 {
+"id": "9dbefe60b009f0a7",
+"title": "ONLYOFFICE - CVE-2026-142119",
+"link": "https://esante.gouv.fr/produits-services/cybersecurite/cyberveille/alertes/onlyoffice-cve-2026-142119-2026-12-16",
+"summary": "Il s'agit d'une vulnérabilité de désérialisation de données non fiables dans ONLYOFFICE Workspace , liée à l'absence de vérification d'intégrité des données ASP.NET ViewState (CWE ...",
+"date": "2026-12-16T16:29:23+00:00",
+"source": "CERT Santé · Alertes",
+"kind": "alerte",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": "high",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-17T13:30:41+00:00"
+},
+{
+"id": "5ea5f482258f0f1d",
+"title": "Vite - CVE-2026-140097",
+"link": "https://esante.gouv.fr/produits-services/cybersecurite/cyberveille/alertes/vite-cve-2026-140097-2026-12-16",
+"summary": "Il s'agit d'une vulnérabilité d'encodage ou d'échappement incorrect de la sortie dans le serveur de développement de Vite . Vite est un outil de développement front-end pour ...",
+"date": "2026-12-16T16:24:48+00:00",
+"source": "CERT Santé · Alertes",
+"kind": "alerte",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": "high",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-17T13:30:41+00:00"
+},
+{
 "id": "b49b1246a2597bcf",
 "title": "Le flou sur l'hébergement des entrepôts de données de santé expose les hôpitaux à un risque juridique (Cour des comptes)",
 "link": "https://www.ticsante.com/Story?Id=8574",
@@ -510,6 +877,40 @@
 "first_seen": "2026-12-16T21:15:28+00:00"
 },
 {
+"id": "90f9cf1ee157cd54",
+"title": "Oracle - CVE-2026-127438",
+"link": "https://esante.gouv.fr/produits-services/cybersecurite/cyberveille/alertes/oracle-cve-2026-127438-2026-12-16",
+"summary": "Il s'agit d'une vulnérabilité de contrôle d'accès dans le composant MFT Runtime Server d'Oracle Managed File Transfer, corrigée dans le Critical Patch Update d'Oracle de décembre...",
+"date": "2026-12-16T15:45:00+00:00",
+"source": "CERT Santé · Alertes",
+"kind": "alerte",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": "high",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-17T13:30:41+00:00"
+},
+{
+"id": "4b648f0d592c748a",
+"title": "NVIDIA - CVE-2026-133315",
+"link": "https://esante.gouv.fr/produits-services/cybersecurite/cyberveille/alertes/nvidia-cve-2026-133315-2026-12-16",
+"summary": "Il s'agit d'une vulnérabilité de désérialisation de données non fiables dans NVIDIA Cosmos Framework pour Linux (bulletin de sécurité NVIDIA de décembre 2026). NVIDIA Cosmos ...",
+"date": "2026-12-16T15:34:20+00:00",
+"source": "CERT Santé · Alertes",
+"kind": "alerte",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": "high",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-17T13:30:41+00:00"
+},
+{
 "id": "bded8154ecec102d",
 "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
 "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
@@ -525,6 +926,23 @@
 "vuln"
 ],
 "first_seen": "2026-12-16T21:15:28+00:00"
+},
+{
+"id": "f5617af661cbd426",
+"title": "Red Hat - CVE-2026-119789",
+"link": "https://esante.gouv.fr/produits-services/cybersecurite/cyberveille/alertes/red-hat-cve-2026-119789-2026-12-16",
+"summary": "Il s'agit d'une vulnérabilité de type contournement d'autorisation affectant le contrôleur forklift-controller de Red Hat Migration Toolkit for Virtualization . Red Hat Migration ...",
+"date": "2026-12-16T15:22:00+00:00",
+"source": "CERT Santé · Alertes",
+"kind": "alerte",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": "high",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-17T13:30:41+00:00"
 },
 {
 "id": "beff3ad1c82a3019",
@@ -594,6 +1012,23 @@
 "first_seen": "2026-12-16T21:15:28+00:00"
 },
 {
+"id": "60a4e5a51b5955cd",
+"title": "Puces IA : Vsora en bonne voie pour devenir le Nvidia français",
+"link": "https://www.lemagit.fr/actualites/366656016/Puces-IA-Vsora-en-bonne-voie-pour-devenir-le-Nvidia-francais",
+"summary": "La startup parisienne commercialisera en 2027 le Jotunn8, une puce d’inférence conçue pour rivaliser avec les GPU B300 de Nvidia et MI355X d’AMD. Destinée aux hébergeurs de services d’IA, dont OVHcloud, elle permettrait de produire plus de tokens pour moins cher.",
+"date": "2026-12-16T14:15:00+00:00",
+"source": "LeMagIT",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-17T06:12:04+00:00"
+},
+{
 "id": "d3fa652040db6c56",
 "title": "Deux décrets réorganisent la gouvernance du numérique de l'État",
 "link": "https://www.ticsante.com/Story?Id=8572",
@@ -612,7 +1047,7 @@
 },
 {
 "id": "e207c2c4a73da7b4",
-"title": "Data Marketplace: Huwise organise la cohabitation des humains et des agents IA",
+"title": "Data Marketplace : Huwise organise la cohabitation des humains et des agents IA",
 "link": "https://www.lemagit.fr/actualites/366655997/Data-Marketplace-Huwise-organise-la-cohabitation-des-humains-et-des-agents-IA",
 "summary": "L’éditeur français voit les usages agentiques décoller sur sa place de marché de données. Il cherche à les accompagner en anticipant les enjeux de gouvernance, de sécurité et de monétisation.",
 "date": "2026-12-16T13:29:00+00:00",
@@ -1789,6 +2224,23 @@
 "first_seen": "2026-12-16T21:15:28+00:00"
 },
 {
+"id": "d6ac6cb45bfd0eab",
+"title": "CVE-2026-127436",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-127436",
+"summary": "Vulnerability in the Oracle Business Process Management Suite product of Oracle Fusion Middleware (component: BPM Composer). Supported versions that are affected are 12.2.1.4.0 and 14.1.2.0.0. Easily exploitable vulnerability allows unauthenticated attacker with logon to the infr…",
+"date": "2026-12-15T22:19:14.460000+00:00",
+"source": "NVD · CVE critiques",
+"kind": "cve",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": 9.0,
+"sev": "crit",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-17T13:30:41+00:00"
+},
+{
 "id": "443a5604d49b1c6c",
 "title": "CVE-2026-127434",
 "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-127434",
@@ -2026,6 +2478,23 @@
 "first_seen": "2026-12-16T08:43:34+00:00"
 },
 {
+"id": "673612cf0d87f22e",
+"title": "Microsoft - CVE-2026-145705",
+"link": "https://esante.gouv.fr/produits-services/cybersecurite/cyberveille/alertes/microsoft-cve-2026-145705-2026-12-15",
+"summary": "Il s'agit d'une vulnérabilité de lecture mémoire hors limites ( out-of-bounds read ) dans le pilote HTTP.sys de Microsoft Windows , au niveau du traitement des réponses multiparties ...",
+"date": "2026-12-15T16:14:05+00:00",
+"source": "CERT Santé · Alertes",
+"kind": "alerte",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": "high",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-17T13:30:41+00:00"
+},
+{
 "id": "16dcfae38f7ede32",
 "title": "Healthcare imaging giant RadNet reports multiple AI-backed cyber intrusions",
 "link": "https://therecord.media/radnet-radiology-company-reports-cyberattacks",
@@ -2076,6 +2545,74 @@
 "identite"
 ],
 "first_seen": "2026-12-16T08:43:34+00:00"
+},
+{
+"id": "b2110446de3d6d08",
+"title": "Eclipse - CVE-2026-147453",
+"link": "https://esante.gouv.fr/produits-services/cybersecurite/cyberveille/alertes/eclipse-cve-2026-147453-2026-12-15",
+"summary": "Il s'agit d'une vulnérabilité d' injection d'expressions EL (Expression Language) dans le traitement de la balise c:set du moteur de modèles Facelets. Eclipse Mojarra est une...",
+"date": "2026-12-15T15:35:38+00:00",
+"source": "CERT Santé · Alertes",
+"kind": "alerte",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": "high",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-17T13:30:41+00:00"
+},
+{
+"id": "d4a786685eaa2b8c",
+"title": "Progress Software - CVE-2026-133833",
+"link": "https://esante.gouv.fr/produits-services/cybersecurite/cyberveille/alertes/progress-software-cve-2026-133833-2026-12-15",
+"summary": "Il s'agit d'une vulnérabilité dans le mécanisme de validation des jetons d'accès WOPI (Web Application Open Platform Interface) , un protocole utilisé pour la consultation et la...",
+"date": "2026-12-15T15:34:38+00:00",
+"source": "CERT Santé · Alertes",
+"kind": "alerte",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": "high",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-17T13:30:41+00:00"
+},
+{
+"id": "759fdf2d5b9132ed",
+"title": "Apache - CVE-2026-126696",
+"link": "https://esante.gouv.fr/produits-services/cybersecurite/cyberveille/alertes/apache-cve-2026-126696-2026-12-15",
+"summary": "Il s'agit d'une vulnérabilité de consommation excessive de ressources processeur dans le mécanisme de désérialisation des messages MIME multipart, notamment les messages SOAP avec...",
+"date": "2026-12-15T15:33:21+00:00",
+"source": "CERT Santé · Alertes",
+"kind": "alerte",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": "high",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-17T13:30:41+00:00"
+},
+{
+"id": "a9461fa6673a870c",
+"title": "Zyxel - CVE-2026-124634",
+"link": "https://esante.gouv.fr/produits-services/cybersecurite/cyberveille/alertes/zyxel-cve-2026-124634-2026-12-15",
+"summary": "Il s'agit d'une vulnérabilité de débordement de tampon dans la fonction de traitement des attributs du protocole ZDP (Zyxel Discovery Protocol), utilisé pour la découverte des...",
+"date": "2026-12-15T15:32:14+00:00",
+"source": "CERT Santé · Alertes",
+"kind": "alerte",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": "high",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-17T13:30:41+00:00"
 },
 {
 "id": "2a5acbe90d5136df",
