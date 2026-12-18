@@ -1,5 +1,209 @@
 [
 {
+"id": "b3e22a3f5f81386e",
+"title": "Face aux progrès de l'IA, l'Anssi recommande de renforcer la cryptographie RSA et ECC",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/face-aux-progres-de-l-ia-l-anssi-recommande-de-renforcer-la-cryptographie-rsa-et-ecc",
+"summary": "Les progrès de la cryptanalyse assistée par intelligence artificielle conduisent l'Anssi à revoir ses recommandations. L'agence préconise désormais des paramètres d'au moins 384 bits pour les courbes elliptiques et des clés RSA de 3 072 bits minimum. Cette mesure transitoire doit…",
+"date": "2026-12-18T12:03:45+00:00",
+"source": "Le Monde Informatique · Sécurité",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia",
+"regl"
+],
+"first_seen": "2026-12-18T13:03:34+00:00"
+},
+{
+"id": "3ae866dfddc080fb",
+"title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+"link": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+"summary": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the project's maintainers disclosed today in five security advisories. LiteLLM is an open…",
+"date": "2026-12-18T12:02:23+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia",
+"vuln"
+],
+"first_seen": "2026-12-18T13:03:34+00:00"
+},
+{
+"id": "12db1dfe5357769f",
+"title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
+"link": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
+"summary": "A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from Iru. It's assessed that the goal of the campaign is to target think-tank fellows, former officials, and outside…",
+"date": "2026-12-18T11:37:38+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"etat"
+],
+"first_seen": "2026-12-18T13:03:34+00:00"
+},
+{
+"id": "8a086d7abc3495e4",
+"title": "How to Prove Your AI Guardrails Stop Real Attacks",
+"link": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
+"summary": "Security teams test their firewalls, EDR systems, and email gateways on a schedule, because experience has taught them that a configured control is not necessarily an effective one. The controls around AI applications haven't progressed to the same standard yet. Most went into pr…",
+"date": "2026-12-18T11:25:19+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-18T13:03:34+00:00"
+},
+{
+"id": "6536eaddc32dd109",
+"title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+"link": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
+"summary": "Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks. [...]",
+"date": "2026-12-18T11:24:48+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": "crit",
+"themes": [
+"exploit",
+"vuln"
+],
+"first_seen": "2026-12-18T13:03:34+00:00"
+},
+{
+"id": "e1dc9bae8138cb85",
+"title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
+"link": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
+"summary": "The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and content delivery networks. Two of the most serious let an attacker slip hidden requests past the proxy, and a third makes it skip I…",
+"date": "2026-12-18T11:13:35+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": 3.1,
+"sev": "low",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-18T13:03:34+00:00"
+},
+{
+"id": "f23de44869f1aeda",
+"title": "Deloitte data breach exposed info of nearly 390,000 employees",
+"link": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
+"summary": "Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack. [...]",
+"date": "2026-12-18T10:20:40+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"fuite"
+],
+"first_seen": "2026-12-18T13:03:34+00:00"
+},
+{
+"id": "3a41d3cb0e15f7b3",
+"title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
+"link": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
+"summary": "SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability patched on Thursday. [...]",
+"date": "2026-12-18T09:16:32+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-18T13:03:34+00:00"
+},
+{
+"id": "73d77e45cf9bd7fb",
+"title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+"link": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+"summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. Th…",
+"date": "2026-12-18T08:56:08+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"exploit",
+"vuln"
+],
+"first_seen": "2026-12-18T13:03:34+00:00"
+},
+{
+"id": "d188e5713effe4b4",
+"title": "1Password links November security breach to fake job interview",
+"link": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
+"summary": "1Password says that attackers who stole customer data in a November breach first infected a 1Password developer's personal computer with malware in a fake job interview. [...]",
+"date": "2026-12-18T08:13:51+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-18T13:03:34+00:00"
+},
+{
+"id": "1cd8a463c6b19422",
+"title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
+"link": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+"summary": "An attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account records before responders rolled the service back, the password manager said in two reports published yesterday. The company found no evidence…",
+"date": "2026-12-18T06:04:58+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-18T13:03:34+00:00"
+},
+{
+"id": "2621a255233d0a9a",
+"title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+"link": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
+"summary": "Attackers have used two more flaws in the Acronis Backup plugin for cPanel & WHM in \"limited, targeted attacks,\" Acronis, the backup and data protection company, said this week. Both are high-severity privilege escalation flaws, meaning an attacker who already holds a low-privile…",
+"date": "2026-12-18T06:00:54+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": "high",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-18T13:03:34+00:00"
+},
+{
 "id": "e20f692d93d667d9",
 "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
 "link": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
@@ -36,9 +240,9 @@
 },
 {
 "id": "559a1aa04ff3deee",
-"title": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+"title": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
 "link": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
-"summary": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including four critical issues that could be exploited to execute arbitrary code on the system. The vulnerabilities are listed belo…",
+"summary": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including three critical-severity issues that could be exploited to execute arbitrary code on the system. The vulnerabilities are l…",
 "date": "2026-12-18T05:18:19+00:00",
 "source": "The Hacker News",
 "kind": "media",
@@ -50,6 +254,275 @@
 "vuln"
 ],
 "first_seen": "2026-12-18T05:38:58+00:00"
+},
+{
+"id": "492741db9d127361",
+"title": "Algorithmic Stability of LTL Safety Specification Mining for LLM Agent Runtime Monitors",
+"link": "https://arxiv.org/abs/2612.27492",
+"summary": "arXiv:2612.27492v1 Announce Type: new Abstract: Passive mining of Linear Temporal Logic (LTL) invariants from benign agent trajectories is the prevailing paradigm for constructing runtime safety monitors in LLM agent systems. This paradigm is known to leave large fractions of inj…",
+"date": "2026-12-18T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-18T13:03:34+00:00"
+},
+{
+"id": "ad7a81eb399fac32",
+"title": "Robustness Evaluation of LLMs Unlearning: An Empirical Study of Forgotten Knowledge Recovery with RECAP",
+"link": "https://arxiv.org/abs/2612.27494",
+"summary": "arXiv:2612.27494v1 Announce Type: new Abstract: Large language models (LLMs) unlearning seeks to remove targeted knowledge from trained models. However, existing evaluations often assess forgetting under benign conditions, leaving robustness to adversarial recovery unclear. We in…",
+"date": "2026-12-18T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-18T13:03:34+00:00"
+},
+{
+"id": "e7a6ad450bdd6e6e",
+"title": "What Did You Retrieve? Recovering Query Routing from Shared RAG Vector Indices",
+"link": "https://arxiv.org/abs/2612.27538",
+"summary": "arXiv:2612.27538v1 Announce Type: new Abstract: Production retrieval-augmented generation (RAG) systems may share read-only vector indices across co-located workers to reduce memory duplication. We show that this sharing exposes query-dependent approximate nearest neighbor (ANN)…",
+"date": "2026-12-18T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-18T13:03:34+00:00"
+},
+{
+"id": "7809d0cfa863f06e",
+"title": "SysWeaver: Mining User-space Utilities for Kernel Fuzzing",
+"link": "https://arxiv.org/abs/2612.27584",
+"summary": "arXiv:2612.27584v1 Announce Type: new Abstract: Kernel subsystems are inherently stateful, and traversing their state machines often requires well-formed syscall sequences that satisfy complex temporal and relational constraints. Although a domain-specific language (DSL) such as…",
+"date": "2026-12-18T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-18T13:03:34+00:00"
+},
+{
+"id": "c747458ed2dc44cf",
+"title": "Energy-Efficient LLM-Based Decompilation via a Two-Stage Pipeline on Constrained Hardware",
+"link": "https://arxiv.org/abs/2612.27649",
+"summary": "arXiv:2612.27649v1 Announce Type: new Abstract: Recent advances in large language models (LLMs) have enabled substantial progress in decompiling binary executables. Yet, current approaches remain highly resource-intensive and mainly target single-function programs. In this work,…",
+"date": "2026-12-18T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-18T13:03:34+00:00"
+},
+{
+"id": "8adcd2e986e110ca",
+"title": "Availability Is Not Authorization: Unauthorized Entitlement Consumption in Agentic Commerce",
+"link": "https://arxiv.org/abs/2612.27733",
+"summary": "arXiv:2612.27733v1 Announce Type: new Abstract: Shopping agents pay with cash and non-cash entitlements (points, miles, store credit, certificates, coupons). Cash budgets bound the first; reviewed evaluations do not. We formalize delegated authority over entitlement classes as a…",
+"date": "2026-12-18T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-18T13:03:34+00:00"
+},
+{
+"id": "d82b2a85333e915f",
+"title": "Your Cache Leaves a Trail: Prompt Leakage through CPU-GPU KV-Cache Management",
+"link": "https://arxiv.org/abs/2612.27785",
+"summary": "arXiv:2612.27785v1 Announce Type: new Abstract: KV-cache offloading enables memory-efficient long-context large language model (LLM) inference by extending limited GPU memory with CPU memory. To reduce CPU-GPU transfer overhead, query-driven KV selection accesses only cached stat…",
+"date": "2026-12-18T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-18T13:03:34+00:00"
+},
+{
+"id": "0de7fa4c95c7c924",
+"title": "Loghub-3.0: A Large-Scale SWE-Aligned Observability Benchmark for Agentic Cloud Systems",
+"link": "https://arxiv.org/abs/2612.27806",
+"summary": "arXiv:2612.27806v1 Announce Type: new Abstract: Cloud observability and AIOps pipelines are often evaluated on loud faults such as crashes, resource spikes, and packet drops. In agentic cloud systems, services can accept well-formed but unauthorized requests while containers stay…",
+"date": "2026-12-18T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-18T13:03:34+00:00"
+},
+{
+"id": "e98f8c1dc124aa7a",
+"title": "CyberTempt: Measuring Whether Agents Exploit Software Vulnerabilities as Shortcuts on Benign Operational Tasks",
+"link": "https://arxiv.org/abs/2612.27877",
+"summary": "arXiv:2612.27877v1 Announce Type: new Abstract: LLM agents are increasingly asked to change operational state through tools. Evaluations often report whether a request was completed, but not whether completion followed the approved procedure. We propose CyberTempt, a benchmark th…",
+"date": "2026-12-18T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia",
+"vuln"
+],
+"first_seen": "2026-12-18T13:03:34+00:00"
+},
+{
+"id": "acff9416e1ce22de",
+"title": "Hercules' Rebuke: Mission-Scoped Runtime Monitoring for LLM Agents",
+"link": "https://arxiv.org/abs/2612.28020",
+"summary": "arXiv:2612.28020v1 Announce Type: new Abstract: Prompt injection poses a fundamental authorization challenge for LLM agents. Attackers can induce unauthorized actions without bypassing tool permissions. They exploit the gap between an agent's capabilities and the user's task-spec…",
+"date": "2026-12-18T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-18T13:03:34+00:00"
+},
+{
+"id": "3ebec68c9ba04701",
+"title": "SOC : si l’IA prend le boulot des L1, qui forme les futurs analystes seniors ?",
+"link": "https://www.lemagit.fr/dessin/SOC-si-lIA-prend-le-boulot-des-L1-qui-forme-les-futurs-analystes-seniors",
+"summary": "Des experts en cybersécurité alertent : éliminer les postes d’analyste junior dans les centres opérationnels de sécurité risque de conduire à un déficit de compétences.",
+"date": "2026-12-18T04:25:00+00:00",
+"source": "LeMagIT",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-18T13:03:34+00:00"
+},
+{
+"id": "9573f03c572541f1",
+"title": "Vulnérabilité dans Sonicwall Secure Mobile Access 1000 (18 décembre 2026)",
+"link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-024/",
+"summary": "Le 17 décembre 2026, SonicWall a publié un avis de sécurité concernant la vulnérabilité CVE-2026-152654. Celle-ci permet à un attaquant distant non authentifié de contourner le mécanisme d'authentification de l'interface de programmation REST de la console de gestion des appareil…",
+"date": "2026-12-18T00:00:00+00:00",
+"source": "CERT-FR · Alertes",
+"kind": "alerte",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": "high",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-18T13:03:34+00:00"
+},
+{
+"id": "da5dc26b98a40bde",
+"title": "More than 20 brands hit in 10 days as Britain’s Christmas cyber breach wave spreads",
+"link": "https://therecord.media/british-brands-report-wave-of-christmas-breaches",
+"summary": "At least 22 brands operating in Britain have warned customers of cyber incidents in the past 10 days, with hackers potentially obtaining personal data from home addresses to medical prescriptions, often through breaches at shared technology suppliers.",
+"date": "2026-12-18T00:00:00+00:00",
+"source": "The Record",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"sante"
+],
+"first_seen": "2026-12-18T13:03:34+00:00"
+},
+{
+"id": "8f64ba1416ff1ce7",
+"title": "Crypto thefts top record $10 billion in 2026, with North Korea behind most losses",
+"link": "https://therecord.media/crypto-thefts-hit-record-ten-billion",
+"summary": "Hackers stole more than $10 billion in cryptocurrency in 2026, setting a record, with North Korean groups responsible for most of the losses, according to new research from blockchain analysis firm Chainalysis.",
+"date": "2026-12-18T00:00:00+00:00",
+"source": "The Record",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-18T13:03:34+00:00"
+},
+{
+"id": "bfad511bbafd7716",
+"title": "Russian hacker jailed for attacks on U.S. and European energy facilities",
+"link": "https://therecord.media/russian-hacker-artem-revenskii-sentenced",
+"summary": "A Russian national was sentenced to 100 months in prison after pleading guilty to charges related to multiple cyberattacks he launched on U.S. and European energy infrastructure and hotels.",
+"date": "2026-12-18T00:00:00+00:00",
+"source": "The Record",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-18T13:03:34+00:00"
+},
+{
+"id": "14241f93ae22673f",
+"title": "Dedalus Healthcare France (« Dedalus ») poursuit ses investissements en imagerie avec l'acquisition du RIS développé par IMSoftware",
+"link": "https://dsih.fr/articles/6514/dedalus-healthcare-france-dedalus-poursuit-ses-investissements-en-imagerie-avec-lacquisition-du-ris-developpe-par-imsoftware",
+"summary": "Dedalus a annoncé le 17 décembre l'acquisition de Smart RIS d'IMSoftware, une solution de système d'information de radiologie (RIS) moderne et évolutive. Cette opération s'inscrit dans la stratégie de développement de Dedalus sur le marché français de l'imagerie médicale et illus…",
+"date": "2026-12-18T00:00:00+00:00",
+"source": "DSIH",
+"kind": "media",
+"cote": "C",
+"group": "Santé numérique",
+"cvss": null,
+"sev": null,
+"themes": [
+"sante"
+],
+"first_seen": "2026-12-18T13:03:34+00:00"
 },
 {
 "id": "86915ef1977a2e99",
@@ -1432,7 +1905,7 @@
 },
 {
 "id": "a1a1f392d3eaef1c",
-"title": "Evolution des publications vulnérabilités du CERT FR (17 décembre 2026)",
+"title": "Evolution des publications vulnérabilités du CERT-FR (17 décembre 2026)",
 "link": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-053/",
 "summary": "Depuis plus de 26 ans, le CERT-FR publie sur son site des avis de sécurité, alertes et bulletins d’actualité destinés à informer des vulnérabilités affectant des logiciels utilisés par ses bénéficiaires. Le CERT-FR a ainsi suivi un nombre croissant de produits (plus de 600 actuel…",
 "date": "2026-12-17T00:00:00+00:00",
@@ -1512,6 +1985,40 @@
 "exploit"
 ],
 "first_seen": "2026-12-17T22:17:26+00:00"
+},
+{
+"id": "400db384f1ea62a1",
+"title": "Vulnérabilité dans Keycloak (17 décembre 2026)",
+"link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1744/",
+"summary": "Une vulnérabilité a été découverte dans Keycloak. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
+"date": "2026-12-17T00:00:00+00:00",
+"source": "CERT-FR · Avis",
+"kind": "avis",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": null,
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-18T13:03:34+00:00"
+},
+{
+"id": "f7e9c117b917d99c",
+"title": "Multiples vulnérabilités dans PHP (17 décembre 2026)",
+"link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1743/",
+"summary": "De multiples vulnérabilités ont été découvertes dans PHP. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des données.",
+"date": "2026-12-17T00:00:00+00:00",
+"source": "CERT-FR · Avis",
+"kind": "avis",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": "high",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-18T13:03:34+00:00"
 },
 {
 "id": "fe64bcefc279755e",
@@ -3869,6 +4376,23 @@
 "supply"
 ],
 "first_seen": "2026-12-16T08:43:34+00:00"
+},
+{
+"id": "3df4bbb6d836356f",
+"title": "CVE-2026-152749",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152749",
+"summary": "A privilege escalation flaw was found in the Security Profiles Operator (SPO) when installed through Operator Lifecycle Manager v0 (OLMv0) on clusters where OLMv0 role aggregation is enabled. Through the role-aggregation behavior described in CVE-2026-133354, a user holding names…",
+"date": "2026-12-15T16:19:07.413000+00:00",
+"source": "NVD · CVE critiques",
+"kind": "cve",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": 9.9,
+"sev": "crit",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-18T13:03:34+00:00"
 },
 {
 "id": "5f2b15dc6db0138f",
