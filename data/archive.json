@@ -1,5 +1,364 @@
 [
 {
+"id": "96d4e41f6a10f0a7",
+"title": "FreshBooks takes accounting platform offline after security threat",
+"link": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
+"summary": "Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24 hours. [...]",
+"date": "2026-12-18T21:11:31+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-18T22:13:04+00:00"
+},
+{
+"id": "8e65929329f3caa9",
+"title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+"link": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+"summary": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]",
+"date": "2026-12-18T20:12:09+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-18T22:13:04+00:00"
+},
+{
+"id": "80944e86e4239b54",
+"title": "Side-channel attack could leak 1Password vault data to any site",
+"link": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+"summary": "A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with their password vault is unlocked. [...]",
+"date": "2026-12-18T19:54:51+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-18T22:13:04+00:00"
+},
+{
+"id": "842f889b3c367a9f",
+"title": "Italy passes social media bill for young teens, joining wave of countries banning access",
+"link": "https://therecord.media/italy-social-media-ban-children",
+"summary": "Italy's proposed law for social media use by children sets the bar at 13 years or younger. It would join Turkey, Australia, Indonesia and Malaysia in enacting a ban.",
+"date": "2026-12-18T18:32:00+00:00",
+"source": "The Record",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-18T22:13:04+00:00"
+},
+{
+"id": "3f7cfb7c7d371236",
+"title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+"link": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+"summary": "ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called SUOMIRAT. \"SUOMIRAT is delivered as a malicious loader DLL that decrypts, decompresse…",
+"date": "2026-12-18T17:45:31+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-18T22:13:04+00:00"
+},
+{
+"id": "76687b0fff96a887",
+"title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+"link": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+"summary": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help customers mitigate their exposure. The list of exploited vulnerabi…",
+"date": "2026-12-18T17:44:35+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-18T22:13:04+00:00"
+},
+{
+"id": "0d85f865a879048d",
+"title": "Progress MOVEit Transfer - CVE-2026-125649",
+"link": "https://esante.gouv.fr/produits-services/cybersecurite/cyberveille/alertes/progress-moveit-transfer-cve-2026-125649-2026-12-18-0",
+"summary": "Il s'agit d'une vulnérabilité de type cross-site scripting réfléchi dans Progress MOVEit Transfer. Progress MOVEit Transfer est une solution de transfert de fichiers sécurisé...",
+"date": "2026-12-18T17:41:11+00:00",
+"source": "CERT Santé · Alertes",
+"kind": "alerte",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": "high",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-18T22:13:04+00:00"
+},
+{
+"id": "ac12521890e9e23f",
+"title": "Cisco Secure Firewall ASA et FTD - CVE-2026-131524",
+"link": "https://esante.gouv.fr/produits-services/cybersecurite/cyberveille/alertes/cisco-secure-firewall-asa-et-ftd-cve-2026-131524-2026-12-18-0",
+"summary": "Il s'agit d'un débordement de tampon dans le tas, dans le serveur web VPN de Cisco Secure Firewall ASA et FTD, Cisco Secure Firewall Adaptive Security Appliance et Secure Firewall...",
+"date": "2026-12-18T17:19:14+00:00",
+"source": "CERT Santé · Alertes",
+"kind": "alerte",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": "high",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-18T22:13:04+00:00"
+},
+{
+"id": "715f3b40e6acdd1c",
+"title": "Accelerating the transition to stronger cryptography",
+"link": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/",
+"summary": "The move to post-quantum cryptography will be one of the most consequential security transitions our industry has faced. The post Accelerating the transition to stronger cryptography appeared first on Microsoft Security Blog .",
+"date": "2026-12-18T17:00:00+00:00",
+"source": "Microsoft Security Blog",
+"kind": "cti",
+"cote": "B",
+"group": "Éditeurs",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-18T22:13:04+00:00"
+},
+{
+"id": "479426669976b6dd",
+"title": "MDASH helps teams strengthen cryptography in source code",
+"link": "https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/",
+"summary": "New cryptographic detection in MDASH helps teams strengthen cryptography in source code, understand the security impact, and plan the transition to post-quantum cryptography. The post MDASH helps teams strengthen cryptography in source code appeared first on Microsoft Security Bl…",
+"date": "2026-12-18T17:00:00+00:00",
+"source": "Microsoft Security Blog",
+"kind": "cti",
+"cote": "B",
+"group": "Éditeurs",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-18T22:13:04+00:00"
+},
+{
+"id": "362daaa3f1656e7f",
+"title": "Microsoft Windows Admin Center - CVE-2026-145711",
+"link": "https://esante.gouv.fr/produits-services/cybersecurite/cyberveille/alertes/microsoft-windows-admin-center-cve-2026-145711-2026-12-18",
+"summary": "Il s'agit d'une vulnérabilité de traversée de répertoire relative dans Windows Admin Center, un attaquant authentifié disposant d'un accès réseau peut l'exploiter pour élever ses p ...",
+"date": "2026-12-18T16:35:11+00:00",
+"source": "CERT Santé · Alertes",
+"kind": "alerte",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": "high",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-18T22:13:04+00:00"
+},
+{
+"id": "06abf141283e1d31",
+"title": "Oracle Database Server - CVE-2026-127507",
+"link": "https://esante.gouv.fr/produits-services/cybersecurite/cyberveille/alertes/oracle-database-server-cve-2026-127507-2026-12-18-0",
+"summary": "Il s'agit d'une vulnérabilité dans le composant XML Database d'Oracle Database Server, corrigée dans le Critical Patch Update d'Oracle de décembre 2026. Oracle Database Server est...",
+"date": "2026-12-18T16:07:11+00:00",
+"source": "CERT Santé · Alertes",
+"kind": "alerte",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": "high",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-18T22:13:04+00:00"
+},
+{
+"id": "dd0b6b8085f80550",
+"title": "Le Grades Auvergne-Rhône-Alpes \"transformé\" par la cybersécurité",
+"link": "https://www.ticsante.com/Story?Id=8580",
+"summary": "AUBIÈRE (Puy-de-Dôme) (TICsanté) - \"La cybersécurité est le champ qui a le plus transformé depuis 2022 Sara\", le groupement régional d'appui au développement de l'e-santé (Grades) d'Auvergne-Rhône-Alpes, a expliqué son directeur, Bertrand Pellet, dans un entretien à TICsanté fin…",
+"date": "2026-12-18T16:00:00+00:00",
+"source": "TICsanté",
+"kind": "media",
+"cote": "C",
+"group": "Santé numérique",
+"cvss": null,
+"sev": null,
+"themes": [
+"sante"
+],
+"first_seen": "2026-12-18T22:13:04+00:00"
+},
+{
+"id": "cc9936743c45cacc",
+"title": "Nvidia renforce la surveillance des utilisateurs de ses puces chez les fournisseurs cloud",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/nvidia-renforce-la-surveillance-des-utilisateurs-de-ses-puces-chez-les-fournisseurs-cloud",
+"summary": "Nvidia demande aux fournisseurs de cloud spécialisés dans l'IA de mieux contrôler l'identité des entreprises qui utilisent leurs infrastructures, y compris les clients de leurs propres clients. Cette évolution de ses procédures de conformité vise notamment à limiter les contourne…",
+"date": "2026-12-18T15:54:19+00:00",
+"source": "Le Monde Informatique · Sécurité",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia",
+"regl"
+],
+"first_seen": "2026-12-18T22:13:04+00:00"
+},
+{
+"id": "92642746f4c04ccb",
+"title": "British tax agency was hacked and never told 8.5 million people their data was stolen",
+"link": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+"summary": "The Information Commission, Britain’s data protection watchdog, reprimanded HMRC on Friday over its failure to patch CVE-2017-10271 — an “easily exploitable” vulnerability in Oracle’s WebLogic server first disclosed in 2017.",
+"date": "2026-12-18T15:22:00+00:00",
+"source": "The Record",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-18T22:13:04+00:00"
+},
+{
+"id": "cd999295a3b50938",
+"title": "Polish energy giants report cyberattacks, warn of service disruptions, possible data theft",
+"link": "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions",
+"summary": "Orlen, which runs thousands of gas stations across Europe, reported a widely disruptive cyberattack. Tauron, a major Polish energy supplier, said it was investigating a data breach.",
+"date": "2026-12-18T15:21:00+00:00",
+"source": "The Record",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"fuite"
+],
+"first_seen": "2026-12-18T22:13:04+00:00"
+},
+{
+"id": "21ab7510fabbc415",
+"title": "Chatbots Are Your Frontline and Your Biggest Risk",
+"link": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
+"summary": "AI chatbots can violate company policies, disclose sensitive information, and create regulatory risks even when interacting with well-intentioned users. Anaconda explains why organizations need automated security testing and continuously updated guardrails to govern chatbot behav…",
+"date": "2026-12-18T15:00:10+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-18T22:13:04+00:00"
+},
+{
+"id": "5fe46f89d5e9becf",
+"title": "Certification périodique des professionnels de santé : ouverture du téléservice \"Ma Certif' Pro Santé\"",
+"link": "https://www.ticsante.com/Story?Id=8579",
+"summary": "PARIS (TICsanté) - Le téléservice \"Ma Certif' Pro Santé\", destiné au 1,2 million de professionnels de santé soumis à l'obligation de certification périodique, a été mis en service le 30 novembre, a annoncé la direction générale de l'offre de soins (DGOS) lors d'un point presse.",
+"date": "2026-12-18T15:00:00+00:00",
+"source": "TICsanté",
+"kind": "media",
+"cote": "C",
+"group": "Santé numérique",
+"cvss": null,
+"sev": null,
+"themes": [
+"sante"
+],
+"first_seen": "2026-12-18T22:13:04+00:00"
+},
+{
+"id": "66a028cbd3267f44",
+"title": "Le laboratoire d’IA de Salesforce parie sur l’amélioration auto-récursive",
+"link": "https://www.lemagit.fr/actualites/366656095/Le-laboratoire-dIA-de-Salesforce-parie-sur-lamelioration-auto-recursive",
+"summary": "Alors qu’Anthropic et OpenAI ont joué la carte du marketing de la peur concernant cette technique d’amélioration des IA par les IA, Salesforce AI Research considère pouvoir la maîtriser en 2027 après des expérimentations fructueuses qui a déjà permis d’optimiser le système RAG de…",
+"date": "2026-12-18T14:55:00+00:00",
+"source": "LeMagIT",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-18T22:13:04+00:00"
+},
+{
+"id": "f0c924e34cbdbc7f",
+"title": "FBI warns of fake ‘CITA Lab’ company operating as North Korean front for blockchain attacks",
+"link": "https://therecord.media/fbi-warns-of-fake-cita-lab-company-operating-as-north-korean-front",
+"summary": "In an alert published on Thursday evening, the FBI said North Korean hacking group TraderTraitor has used CITA Lab to “lure targets into fraudulent employment interviews and ‘code review tests’ that surreptitiously installed malware on victims' computers” since July.",
+"date": "2026-12-18T14:20:00+00:00",
+"source": "The Record",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-18T22:13:04+00:00"
+},
+{
+"id": "311a97729d22a25e",
+"title": "L'Anap publie un guide sur la gestion des systèmes d'information dans le médico-social",
+"link": "https://www.ticsante.com/Story?Id=8578",
+"summary": "PARIS - L'Agence nationale de la performance sanitaire et médico-sociale (Anap) a publié début décembre un guide de gestion des systèmes d'information (SI) dans le secteur médico-social.",
+"date": "2026-12-18T14:00:00+00:00",
+"source": "TICsanté",
+"kind": "media",
+"cote": "C",
+"group": "Santé numérique",
+"cvss": null,
+"sev": null,
+"themes": [
+"sante"
+],
+"first_seen": "2026-12-18T22:13:04+00:00"
+},
+{
+"id": "573ddfc4d5a0dd51",
+"title": "Régulation numérique : Meta débouté par la justice britannique face à Ofcom",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/regulation-numerique-meta-deboute-par-la-justice-britannique-face-a-ofcom",
+"summary": "Le groupe de Mark Zuckerberg a perdu son recours devant la Haute Cour de Londres contre Ofcom, le régulateur britannique des médias et des télécommunications.",
+"date": "2026-12-18T13:34:46+00:00",
+"source": "Le Monde Informatique · Sécurité",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-18T22:13:04+00:00"
+},
+{
 "id": "b3e22a3f5f81386e",
 "title": "Face aux progrès de l'IA, l'Anssi recommande de renforcer la cryptographie RSA et ECC",
 "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/face-aux-progres-de-l-ia-l-anssi-recommande-de-renforcer-la-cryptographie-rsa-et-ecc",
@@ -36,6 +395,41 @@
 "first_seen": "2026-12-18T13:03:34+00:00"
 },
 {
+"id": "a9ddf10af16b9918",
+"title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
+"link": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
+"summary": "CISA has added 10 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-146857 Mitel MiCollab SQL Injection Vulnerability CVE-2026-146859 Mitel MiCollab OS Command Injection Vulnerability CVE-2026-146868 Mite…",
+"date": "2026-12-18T12:00:00+00:00",
+"source": "CISA · Advisories",
+"kind": "avis",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": null,
+"themes": [
+"exploit",
+"vuln"
+],
+"first_seen": "2026-12-18T22:13:04+00:00"
+},
+{
+"id": "486d0efe476587e4",
+"title": "IAM : 6 tendances à surveiller en 2027",
+"link": "https://www.lemagit.fr/actualites/366655947/IAM-6-tendances-a-surveiller-en-2027",
+"summary": "La gestion des identités et des accès, composante historique de la sécurité d’entreprise, est plus critique que jamais à l’heure de l’IA et de la multiplication des identités non humaines.",
+"date": "2026-12-18T11:59:00+00:00",
+"source": "LeMagIT",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-18T22:13:04+00:00"
+},
+{
 "id": "12db1dfe5357769f",
 "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
 "link": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
@@ -49,6 +443,23 @@
 "sev": null,
 "themes": [
 "etat"
+],
+"first_seen": "2026-12-18T13:03:34+00:00"
+},
+{
+"id": "da5dc26b98a40bde",
+"title": "More than 20 brands hit in 10 days as Britain’s Christmas cyber breach wave spreads",
+"link": "https://therecord.media/british-brands-report-wave-of-christmas-breaches",
+"summary": "At least 22 brands operating in Britain have warned customers of cyber incidents in the past 10 days, with hackers potentially obtaining personal data from home addresses to medical prescriptions, often through breaches at shared technology suppliers.",
+"date": "2026-12-18T11:26:00+00:00",
+"source": "The Record",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"sante"
 ],
 "first_seen": "2026-12-18T13:03:34+00:00"
 },
@@ -88,6 +499,21 @@
 "first_seen": "2026-12-18T13:03:34+00:00"
 },
 {
+"id": "69b00ae56f196a1f",
+"title": "Cyberhebdo du 18 décembre 2026 : le secteur de l’énergie polonais dans la tourmente",
+"link": "https://www.lemagit.fr/actualites/366656093/Cyberhebdo-du-18-decembre-2026",
+"summary": "Chaque semaine, dans le Cyberhebdo, nous vous présentons une liste aussi exhaustive que possible des cyberattaques évoquées par la presse dans le monde entier.",
+"date": "2026-12-18T11:15:00+00:00",
+"source": "LeMagIT",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-18T22:13:04+00:00"
+},
+{
 "id": "e1dc9bae8138cb85",
 "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
 "link": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
@@ -103,6 +529,23 @@
 "vuln"
 ],
 "first_seen": "2026-12-18T13:03:34+00:00"
+},
+{
+"id": "dc8f42ba31dc5fc2",
+"title": "Avec Mistral 5 Flash et Nano, Mistral AI s’affiche en expert de l’optimisation des LLM",
+"link": "https://www.lemagit.fr/actualites/366656112/Avec-Mistral-5-Flash-et-Nano-Mistral-AI-saffiche-en-expert-de-loptimisation-des-LLM",
+"summary": "Mistral AI avait annoncé son retour sur le devant de la scène avec Mistral Large 4. Ce semi-échec était en réalité un prélude à la collection Mistral 5. Avec l’aide de Nvidia, la startup optimise son architecture pour l’inférer sur un à huit GPU Hopper ou Blackwell dans un data c…",
+"date": "2026-12-18T10:55:00+00:00",
+"source": "LeMagIT",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-18T22:13:04+00:00"
 },
 {
 "id": "f23de44869f1aeda",
@@ -170,6 +613,23 @@
 "sev": null,
 "themes": [],
 "first_seen": "2026-12-18T13:03:34+00:00"
+},
+{
+"id": "5b95e6887d30b83d",
+"title": "Applications Android oubliées : 2 méthodes rapides pour faire le tri sans risque (et une alternative)",
+"link": "https://www.zdnet.fr/pratique/applications-android-oubliees-2-methodes-rapides-pour-faire-le-tri-sans-risque-et-une-alternative-510563.htm#xtor=RSS-1",
+"summary": "Laisser traîner d'anciennes applications sur son smartphone Android grignote le stockage et expose parfois vos données à des failles. Voici deux méthodes natives pour faire le ménage rapidement — plus l'option d'archivage si vous hésitez à tout effacer.",
+"date": "2026-12-18T07:12:30+00:00",
+"source": "ZDNet.fr",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-18T22:13:04+00:00"
 },
 {
 "id": "1cd8a463c6b19422",
@@ -444,6 +904,24 @@
 "first_seen": "2026-12-18T13:03:34+00:00"
 },
 {
+"id": "571d8e02e50323a8",
+"title": "Faille critique dans Wallix Bastion : Synacktiv publie un exploit développé avec l'IA",
+"link": "https://www.zdnet.fr/actualites/faille-critique-dans-wallix-bastion-synacktiv-publie-un-exploit-developpe-avec-lia-510546.htm#xtor=RSS-1",
+"summary": "Synacktiv publie l'analyse technique et une preuve de concept, conçue avec l'aide de l'IA, d'une vulnérabilité critique permettant de prendre le contrôle total (root) de la solution de cybersécurité Wallix Bastion sans authentification. Les correctifs (12.0.27 et 12.5.0) sont dis…",
+"date": "2026-12-18T03:12:12+00:00",
+"source": "ZDNet.fr",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": "crit",
+"themes": [
+"ia",
+"vuln"
+],
+"first_seen": "2026-12-18T22:13:04+00:00"
+},
+{
 "id": "9573f03c572541f1",
 "title": "Vulnérabilité dans Sonicwall Secure Mobile Access 1000 (18 décembre 2026)",
 "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-024/",
@@ -457,23 +935,6 @@
 "sev": "high",
 "themes": [
 "vuln"
-],
-"first_seen": "2026-12-18T13:03:34+00:00"
-},
-{
-"id": "da5dc26b98a40bde",
-"title": "More than 20 brands hit in 10 days as Britain’s Christmas cyber breach wave spreads",
-"link": "https://therecord.media/british-brands-report-wave-of-christmas-breaches",
-"summary": "At least 22 brands operating in Britain have warned customers of cyber incidents in the past 10 days, with hackers potentially obtaining personal data from home addresses to medical prescriptions, often through breaches at shared technology suppliers.",
-"date": "2026-12-18T00:00:00+00:00",
-"source": "The Record",
-"kind": "media",
-"cote": "C",
-"group": "Médias",
-"cvss": null,
-"sev": null,
-"themes": [
-"sante"
 ],
 "first_seen": "2026-12-18T13:03:34+00:00"
 },
@@ -523,6 +984,262 @@
 "sante"
 ],
 "first_seen": "2026-12-18T13:03:34+00:00"
+},
+{
+"id": "f1e1b1ed106794fe",
+"title": "Vulnérabilité dans Node.js (18 décembre 2026)",
+"link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1745/",
+"summary": "Une vulnérabilité a été découverte dans Node.js. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance et un déni de service à distance.",
+"date": "2026-12-18T00:00:00+00:00",
+"source": "CERT-FR · Avis",
+"kind": "avis",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": "high",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-18T22:13:04+00:00"
+},
+{
+"id": "20aa3363962c4a10",
+"title": "Vulnérabilité dans le noyau Linux (DirtyWrap) (18 décembre 2026)",
+"link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1746/",
+"summary": "Une vulnérabilité a été découverte dans le noyau Linux (DirtyWrap). Elle permet à un attaquant de provoquer une élévation de privilèges.",
+"date": "2026-12-18T00:00:00+00:00",
+"source": "CERT-FR · Avis",
+"kind": "avis",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": "high",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-18T22:13:04+00:00"
+},
+{
+"id": "d432fb95e3a0fa74",
+"title": "CVE-2026-152070 — Acronis Acronis Backup : Acronis Backup Improper Authorization Vulnerability",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152070",
+"summary": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collectioon that allows for local privilege escalation.",
+"date": "2026-12-18T00:00:00+00:00",
+"source": "CISA · KEV (vulnérabilités exploitées)",
+"kind": "kev",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"extra": {
+"due": "2027-01-01",
+"ransomware": false
+},
+"sev": "high",
+"themes": [
+"vuln",
+"exploit"
+],
+"first_seen": "2026-12-18T22:13:04+00:00"
+},
+{
+"id": "45a05a3f4c86da05",
+"title": "CVE-2026-152079 — Acronis Acronis Backup : Acronis Backup OS Command Injection Vulnerability",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152079",
+"summary": "Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for local privilege escalation.",
+"date": "2026-12-18T00:00:00+00:00",
+"source": "CISA · KEV (vulnérabilités exploitées)",
+"kind": "kev",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"extra": {
+"due": "2027-01-01",
+"ransomware": false
+},
+"sev": "high",
+"themes": [
+"vuln",
+"exploit"
+],
+"first_seen": "2026-12-18T22:13:04+00:00"
+},
+{
+"id": "6b05ab8d319ce1a5",
+"title": "CVE-2026-146888 — Mitel MiCollab : Mitel MiCollab OS Command Injection Vulnerability",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146888",
+"summary": "Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary commands on the affected system due to insufficient validation of attacker-controlled input.",
+"date": "2026-12-18T00:00:00+00:00",
+"source": "CISA · KEV (vulnérabilités exploitées)",
+"kind": "kev",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"extra": {
+"due": "2026-12-21",
+"ransomware": false
+},
+"sev": "high",
+"themes": [
+"vuln",
+"exploit"
+],
+"first_seen": "2026-12-18T22:13:04+00:00"
+},
+{
+"id": "6621345e51261728",
+"title": "CVE-2026-146879 — Mitel MiCollab : Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146879",
+"summary": "Mitel MiCollab contains a use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated remote attacker to gain unauthorized access to conferencing functionality due to embedded service account credentials…",
+"date": "2026-12-18T00:00:00+00:00",
+"source": "CISA · KEV (vulnérabilités exploitées)",
+"kind": "kev",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"extra": {
+"due": "2026-12-21",
+"ransomware": false
+},
+"sev": "high",
+"themes": [
+"vuln",
+"identite",
+"exploit"
+],
+"first_seen": "2026-12-18T22:13:04+00:00"
+},
+{
+"id": "5868f8a5c41e5b06",
+"title": "CVE-2026-146868 — Mitel MiCollab and MiVoice : Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146868",
+"summary": "Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) contain an unrestricted upload of file with dangerous type vulnerability in the MiCollab Client Service component that could allow an authenticated remote attacker to upload a specially crafted file due to i…",
+"date": "2026-12-18T00:00:00+00:00",
+"source": "CISA · KEV (vulnérabilités exploitées)",
+"kind": "kev",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"extra": {
+"due": "2026-12-21",
+"ransomware": false
+},
+"sev": "high",
+"themes": [
+"vuln",
+"exploit"
+],
+"first_seen": "2026-12-18T22:13:04+00:00"
+},
+{
+"id": "f5d456192d8de6a0",
+"title": "CVE-2026-146859 — Mitel MiCollab : Mitel MiCollab OS Command Injection Vulnerability",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146859",
+"summary": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to execute arbitrary commands within the context of the system due to improper h…",
+"date": "2026-12-18T00:00:00+00:00",
+"source": "CISA · KEV (vulnérabilités exploitées)",
+"kind": "kev",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"extra": {
+"due": "2026-12-21",
+"ransomware": false
+},
+"sev": "high",
+"themes": [
+"vuln",
+"exploit"
+],
+"first_seen": "2026-12-18T22:13:04+00:00"
+},
+{
+"id": "b0b26841fb650311",
+"title": "CVE-2026-146857 — Mitel MiCollab : Mitel MiCollab SQL Injection Vulnerability",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146857",
+"summary": "Mitel MiCollab contains a SQL injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to conduct a SQL injection attack due to insufficient input validation. Successful explo…",
+"date": "2026-12-18T00:00:00+00:00",
+"source": "CISA · KEV (vulnérabilités exploitées)",
+"kind": "kev",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"extra": {
+"due": "2026-12-21",
+"ransomware": false
+},
+"sev": "high",
+"themes": [
+"vuln",
+"exploit"
+],
+"first_seen": "2026-12-18T22:13:04+00:00"
+},
+{
+"id": "0f75f220dc3d3760",
+"title": "CVE-2026-155117 — Mitel MiCollab : Mitel MiCollab Untrusted Search Path Vulnerability",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155117",
+"summary": "Mitel MiCollab contains an untrusted search path vulnerability in the NuPoint Unified Messaging (NPM) component that could allow an authenticated local attacker to execute arbitrary commands with elevated privileges due to improper validation of externally supplied configuration…",
+"date": "2026-12-18T00:00:00+00:00",
+"source": "CISA · KEV (vulnérabilités exploitées)",
+"kind": "kev",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"extra": {
+"due": "2026-12-21",
+"ransomware": false
+},
+"sev": "high",
+"themes": [
+"vuln",
+"supply",
+"exploit"
+],
+"first_seen": "2026-12-18T22:13:04+00:00"
+},
+{
+"id": "2d127909ea0f9182",
+"title": "CVE-2026-155111 — Mitel MiCollab : Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155111",
+"summary": "Mitel MiCollab contains an initialization of a resource with an insecure default vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute pre-staged malicious content due to an insecure web server configuration…",
+"date": "2026-12-18T00:00:00+00:00",
+"source": "CISA · KEV (vulnérabilités exploitées)",
+"kind": "kev",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"extra": {
+"due": "2026-12-21",
+"ransomware": false
+},
+"sev": "high",
+"themes": [
+"vuln",
+"exploit"
+],
+"first_seen": "2026-12-18T22:13:04+00:00"
+},
+{
+"id": "1609ad6aa99a0e35",
+"title": "CVE-2026-155112 — Mitel MiCollab : Mitel MiCollab OS Command Injection Vulnerability",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155112",
+"summary": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization. Successful…",
+"date": "2026-12-18T00:00:00+00:00",
+"source": "CISA · KEV (vulnérabilités exploitées)",
+"kind": "kev",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"extra": {
+"due": "2026-12-21",
+"ransomware": false
+},
+"sev": "high",
+"themes": [
+"vuln",
+"exploit"
+],
+"first_seen": "2026-12-18T22:13:04+00:00"
 },
 {
 "id": "86915ef1977a2e99",
@@ -2055,6 +2772,23 @@
 "vuln"
 ],
 "first_seen": "2026-12-17T06:12:04+00:00"
+},
+{
+"id": "5f9eac6d621aeefb",
+"title": "CVE-2026-151754",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-151754",
+"summary": "Improper neutralization of special elements used in an OS command in a mail log-related web endpoint in Barracuda Email Security Gateway builds before 9.4.0.033 allows unauthenticated remote attackers to execute operating-system commands with the privileges of the web service via…",
+"date": "2026-12-16T21:22:07.210000+00:00",
+"source": "NVD · CVE critiques",
+"kind": "cve",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": 9.8,
+"sev": "crit",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-18T22:13:04+00:00"
 },
 {
 "id": "404e8f36cebfb045",
@@ -4123,6 +4857,40 @@
 "ia"
 ],
 "first_seen": "2026-12-17T22:17:26+00:00"
+},
+{
+"id": "6250303b44a18e44",
+"title": "CVE-2026-127583",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-127583",
+"summary": "Vulnerability in the Oracle Hyperion Calculation Manager product of Oracle Hyperion (component: Rules). The supported version that is affected is 11.2.26. Easily exploitable vulnerability allows low privileged attacker with network access via HTTP to compromise Oracle Hyperion Ca…",
+"date": "2026-12-15T22:19:36.800000+00:00",
+"source": "NVD · CVE critiques",
+"kind": "cve",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": 9.9,
+"sev": "crit",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-18T22:13:04+00:00"
+},
+{
+"id": "eb1a9912d8ba74c6",
+"title": "CVE-2026-127581",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-127581",
+"summary": "Vulnerability in the Oracle Hospitality OPERA 5 Property Services product of Oracle Hospitality Applications (component: Opera Servlet). Supported versions that are affected are 5.6.27.0-5.6.27.9 and 5.6.28.0-5.6.28.3. Easily exploitable vulnerability allows low privileged attack…",
+"date": "2026-12-15T22:19:36.483000+00:00",
+"source": "NVD · CVE critiques",
+"kind": "cve",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": 9.0,
+"sev": "crit",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-18T22:13:04+00:00"
 },
 {
 "id": "0bcc0b73f7ec8648",
@@ -41231,23 +41999,6 @@
 "sev": null,
 "themes": [
 "vuln"
-],
-"first_seen": "2026-11-19T10:50:56+00:00"
-},
-{
-"id": "f93ad61da391d3b2",
-"title": "Going with the Flow(s): Distinct Clusters Target Individuals of Interest to Russia",
-"link": "https://cloud.google.com/blog/topics/threat-intelligence/distinct-clusters-target-individuals-of-interest-to-russia/",
-"summary": "Written by: Gabby Roncone, Wesley Shields Overview Google Threat Intelligence Group (GTIG) is tracking three distinct suspected Russian cyber espionage threat clusters abusing legitimate authentication flows to target individuals working in academia, aerospace and defense, govern…",
-"date": "2026-08-20T14:00:00+00:00",
-"source": "Google Threat Intelligence",
-"kind": "cti",
-"cote": "B",
-"group": "Éditeurs",
-"cvss": null,
-"sev": null,
-"themes": [
-"etat"
 ],
 "first_seen": "2026-11-19T10:50:56+00:00"
 }
