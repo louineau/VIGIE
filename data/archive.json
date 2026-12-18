@@ -1,5 +1,91 @@
 [
 {
+"id": "e20f692d93d667d9",
+"title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+"link": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+"summary": "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance. Tracked as CVE-2026-138442 (CVSS score: 9.3), the vulnerability is a sandbox escape flaw…",
+"date": "2026-12-18T05:21:43+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": 9.3,
+"sev": "crit",
+"themes": [
+"ia",
+"vuln"
+],
+"first_seen": "2026-12-18T05:38:58+00:00"
+},
+{
+"id": "7ad7d1ad5b679869",
+"title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
+"link": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
+"summary": "SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that's believed to have witnessed exploitation attempts in the wild. The vulnerability, tracked as CVE-2026-152654 (CVSS score: 9.8), has been described as a case of aut…",
+"date": "2026-12-18T05:21:26+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": 9.8,
+"sev": "crit",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-18T05:38:58+00:00"
+},
+{
+"id": "559a1aa04ff3deee",
+"title": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+"link": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
+"summary": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including four critical issues that could be exploited to execute arbitrary code on the system. The vulnerabilities are listed belo…",
+"date": "2026-12-18T05:18:19+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-18T05:38:58+00:00"
+},
+{
+"id": "86915ef1977a2e99",
+"title": "v4.101.0",
+"link": "https://github.com/langfuse/langfuse/releases/tag/v4.101.0",
+"summary": "What's Changed fix(clickhouse): apply FINAL only to the table it is written on by @tomas-karnagel in #22351 fix(shared): keep top-level text beside tool calls in normalized IO by @LysanderKie in #20639 feat(ci): label Slack failures, link merged PRs, and filter manual deploy aler…",
+"date": "2026-12-17T22:32:18+00:00",
+"source": "Langfuse · Versions sécurité",
+"kind": "version",
+"cote": "A",
+"group": "Écosystème IA open source",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-18T05:38:58+00:00"
+},
+{
+"id": "0c6ccb3ec7624d7b",
+"title": "How Project Hyenas found a missing reference in ksmbd",
+"link": "https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/",
+"summary": "Microsoft researchers used Project Hyenas to identify and validate a use-after-free vulnerability in the Linux kernel's SMB server. The post How Project Hyenas found a missing reference in ksmbd appeared first on Microsoft Security Blog .",
+"date": "2026-12-17T21:07:16+00:00",
+"source": "Microsoft Security Blog",
+"kind": "cti",
+"cote": "B",
+"group": "Éditeurs",
+"cvss": null,
+"sev": null,
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-18T05:38:58+00:00"
+},
+{
 "id": "03ae1b5cd9473d93",
 "title": "Booking.com warns of third-party breach exposing ID verification data",
 "link": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
