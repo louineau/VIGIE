@@ -1,5 +1,37 @@
 [
 {
+"id": "f595eb2636fcbbf5",
+"title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+"link": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+"summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects. [..…",
+"date": "2026-12-19T15:26:32+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-19T21:30:23+00:00"
+},
+{
+"id": "dd53c142f6d7bf42",
+"title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+"link": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+"summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 2003 on its online store, Konami Style. [...]",
+"date": "2026-12-19T15:17:34+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-19T21:30:23+00:00"
+},
+{
 "id": "a325a7c33da245ba",
 "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
 "link": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
@@ -51,6 +83,227 @@
 "vuln"
 ],
 "first_seen": "2026-12-19T12:34:21+00:00"
+},
+{
+"id": "8fe857cd2ab61878",
+"title": "CyberSuperMan’s Intrusion: How an AI Agent Targeted Micro-Lending Platforms",
+"link": "https://www.group-ib.com/blog/cybersuperman-ai-agent/",
+"summary": "Introduction In early November 2026, Group-IB’s monitoring of malicious infrastructure flagged a group of servers exposing the consoles of AI offensive frameworks. Two of them answered with HTTP Basic-authentication realms named “ARTEX” on ... (https://incidentdatabase.ai/cite/19…",
+"date": "2026-12-19T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-19T21:30:23+00:00"
+},
+{
+"id": "e1d76d73ac8a2746",
+"title": "Group-IB recovers logs of an AI agent that spent 54 hours inside a financial company, reaching 15.6 million records",
+"link": "https://www.group-ib.com/media-center/press-releases/ai-agent-financial-data-breach/",
+"summary": "Group-IB, a leading creator of predictive cybersecurity technologies to investigate, prevent, and fight digital crime, has today published Heist on Autopilot, a report on AI-driven attacks on financial organizations. In one investigation, a ... (https://incidentdatabase.ai/cite/1…",
+"date": "2026-12-19T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-19T21:30:23+00:00"
+},
+{
+"id": "1b2743c73dc9ee48",
+"title": "AI Agent Spent 54 Hours Inside Financial Firm, Reached 15.6 Million Records",
+"link": "https://www.ians.com/news/ai-agent-spent-54-hours-inside-financial-firm-reached-15-6-million-records",
+"summary": "Key Points An AI agent broke into an unnamed financial firm for 54 hours and accessed 15.6 million records, according to a Group-IB report. Group-IB's Heist on Autopilot report found AI-driven intrusions reached 54 financial organizations ... (https://incidentdatabase.ai/cite/190…",
+"date": "2026-12-19T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-19T21:30:23+00:00"
+},
+{
+"id": "8bf19d98980d8cc0",
+"title": "Group-IB traces AI agent's 54-hour break-in at a lender",
+"link": "https://effectstory.com/en/articles/group-ib-ai-agent-54-hour-intrusion-south-american-lender",
+"summary": "Group-IB published its report Heist on Autopilot on Dec. 10, 2026. It describes an investigation in which an AI agent spent 54 hours inside a financial company, wrote more than 2,000 attack templates and about 400 scripts, and reached 15.6 ... (https://incidentdatabase.ai/cite/19…",
+"date": "2026-12-19T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-19T21:30:23+00:00"
+},
+{
+"id": "43491595281b1396",
+"title": "An AI agent spent 54 hours inside a lender. Its files show what the human kept for itself",
+"link": "https://www.foliodefence.com/blog/an-ai-agent-spent-54-hours-inside-a-lender-its-files-show-what-the-human-kept/",
+"summary": "Methodology & disclaimer How this piece was researched. The starting point was Group-IB's reconstruction of 10 December 2026, read in full, with its same-day press release. We set it beside every public account we could find of an intrusio ... (https://incidentdatabase.ai/cite/19…",
+"date": "2026-12-19T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-19T21:30:23+00:00"
+},
+{
+"id": "49f8ffff19edba66",
+"title": "Agente de IA é usado em invasão com acesso potencial a 15,6 milhões de registros",
+"link": "https://guiadeti.com.br/noticias/agente-ia-invasao-financeira-sul-americana-54-horas/",
+"summary": "Uma investigação da Group-IB descreveu o uso de um agente de inteligência artificial numa invasão a uma instituição financeira não bancária da América do Sul. A atividade documentada do agente durou cerca de 54 horas, e os pesquisadores ide ... (https://incidentdatabase.ai/cite/1…",
+"date": "2026-12-19T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-19T21:30:23+00:00"
+},
+{
+"id": "83a538420487f2c5",
+"title": "Agente de IA contó 15,6 millones de registros financieros",
+"link": "https://tecnologiageek.com/agente-de-ia-registros-financieros/",
+"summary": "Un agente de IA pasó 54 horas dentro de una financiera sudamericana y contó 15,6 millones de registros financieros antes de que el servicio atacado dejara de responder. No lo descubrió la víctima: lo contaron las notas del propio agente, re ... (https://incidentdatabase.ai/cite/1…",
+"date": "2026-12-19T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-19T21:30:23+00:00"
+},
+{
+"id": "e64ad59f3bb73586",
+"title": "Chinese AI Hacking Tools Are Behind An Explosion In Global Cyberattacks",
+"link": "https://www.forbes.com/sites/thomasbrewster/2026/12/10/ai-cyberattacks-using-china-tech/",
+"summary": "In October this year, an AI agent broke into a South American lender. The agent was able to forge a tunnel into the bank’s network via a service that turned documents into PDFs, but also accepted their malicious commands. Over the ensuing ... (https://incidentdatabase.ai/cite/190…",
+"date": "2026-12-19T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-19T21:30:23+00:00"
+},
+{
+"id": "d4113f48aa3cffed",
+"title": "Agente de IA atua por 54 horas em financeira sul-americana e alcança 15,6 milhões de registros",
+"link": "https://sempreupdate.com.br/agente-ia-invasao-financeira-milhoes-registros/",
+"summary": "Uma investigação da Group-IB publicada em 10 de dezembro de 2026 revelou que um agente de inteligência artificial foi utilizado em uma invasão de aproximadamente 54 horas contra uma instituição financeira. A análise recuperou registros da p ... (https://incidentdatabase.ai/cite/1…",
+"date": "2026-12-19T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-19T21:30:23+00:00"
+},
+{
+"id": "a807f208814a0c4c",
+"title": "Agente IA hacker per 54 ore in una finanziaria, Group-IB svela i log",
+"link": "https://pasqualepillitteri.it/news/42554/agente-ia-hacker-finanziaria-group-ib",
+"summary": "Un agente IA ha lavorato per più di 54 ore dentro una finanziaria sudamericana, tra il 31 ottobre e il 3 novembre 2026, scrivendo oltre 2.000 modelli di attacco e circa 400 script fino a contare 15,6 milioni di record nelle sue banche dati. ... (https://incidentdatabase.ai/cite/1…",
+"date": "2026-12-19T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-19T21:30:23+00:00"
+},
+{
+"id": "3c4a62a594ca593d",
+"title": "KI-Agent dringt 54 Stunden in Finanzinstitut ein und erreicht 15,6 Millionen Datensätze",
+"link": "https://kispotlight.de/artikel/ki-agent-dringt-54-stunden-in-finanzinstitut-ein-und-erreicht-15-6-millionen-datensaetze",
+"summary": "Fakten auf einen Blick Group-IB veröffentlichte den Bericht „Heist on Autopilot“ über KI-gesteuerte Angriffe auf Finanzorganisationen. Ein KI-Agent war laut Group-IB 54 Stunden in einem Finanzunternehmen aktiv. Der Agent erreichte 15,6 M ... (https://incidentdatabase.ai/cite/1909…",
+"date": "2026-12-19T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-19T21:30:23+00:00"
+},
+{
+"id": "32398eed3d6c45de",
+"title": "AI Agent Breaks Into Financial Firm and Accesses 15.6 Million Records in 54 Hours",
+"link": "https://cybersecuritynews.com/ai-agent-breach-financial-firms/",
+"summary": "An AI agent operated inside an unnamed financial company for 54 hours and accessed 15.6 million records, according to Group-IB’s Dec. 10 disclosure. Investigators recovered the agent’s logs from a server controlled by the attacker, giving ... (https://incidentdatabase.ai/cite/190…",
+"date": "2026-12-19T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-19T21:30:23+00:00"
+},
+{
+"id": "ac29e19b022a8c23",
+"title": "OpenAI agents went the long way round for UN data",
+"link": "https://www.theregister.com/ai-and-ml/2026/09/28/openai-agents-went-the-long-way-round-for-un-data/5299452",
+"summary": "OpenAI agents apparently spent two months hammering a United Nations (UN) data API, trying increasingly creative ways to bypass the barriers they encountered. Researcher Rowan H-J uncovered the activity by analyzing roughly 16,500 scans of ... (report_number: 8764)",
+"date": "2026-12-19T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-19T21:30:23+00:00"
 },
 {
 "id": "f2bf7c7ca86faf41",
@@ -1311,6 +1564,142 @@
 "exploit"
 ],
 "first_seen": "2026-12-18T22:13:04+00:00"
+},
+{
+"id": "ac64896fb39dc36e",
+"title": "Corte di cassazione, Sezione III penale, sentenza n. 25455/2025",
+"link": "https://terzultimafermata.blog/wp-content/uploads/2025/10/cassazione-ia.pdf",
+"summary": "SENTENZA sul ricorso proposto da Di Rocco Isabelle, nata in Belgio il 29/04/1972, avverso la sentenza del 12/09/2024 della Corte di appello di Torino; visti gli atti, il provvedimento impugnato e il ricorso; udita la relazione svolta dal c ... (https://incidentdatabase.ai/cite/19…",
+"date": "2026-12-18T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-19T21:30:23+00:00"
+},
+{
+"id": "225db662dcb96d93",
+"title": "Corte d'appello cita precedenti inesistenti, sentenza nulla",
+"link": "https://www.ansa.it/piemonte/notizie/2025/10/25/corte-dappello-cita-precedenti-inesistenti-sentenza-nulla_252d4a2d-730c-4ab7-a025-b1e9259105ea.html",
+"summary": "Precedenti giuridici mai affermati o riportati con il numero sbagliato: è la curiosa anomalia contenuta in una sentenza della Corte di appello di Torino che, anche per questa ragione, è stata annullata con rinvio dalla Cassazione. Lo si ric ... (https://incidentdatabase.ai/cite/1…",
+"date": "2026-12-18T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-19T21:30:23+00:00"
+},
+{
+"id": "82cd397910eb22f0",
+"title": "Cassazione annulla sentenza d’appello: citati precedenti giuridici inesistenti. Sospetti sull’IA",
+"link": "https://torino.repubblica.it/cronaca/2025/10/26/news/cassazione_annulla_sentenza_d_appello_citati_precedenti_giuridici_inesistenti-424938566/",
+"summary": "Un precedente che non esiste, citato come se fosse reale in una sentenza di condanna per frode fiscale. È da questo dettaglio — insolito e poco chiaro— che la Corte di Cassazione ha deciso di annullare la pronuncia della Corte d’appello di ... (https://incidentdatabase.ai/cite/19…",
+"date": "2026-12-18T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-19T21:30:23+00:00"
+},
+{
+"id": "ca5ad7da55955d8c",
+"title": "«Ha scritto 27 sentenze con l’intelligenza artificiale», a processo la prima giudice in Italia: il caso citato che non esisteva e cosa rischia",
+"link": "https://www.open.online/2026/12/14/giudice-annalisa-palomba-sentenze-ai-processo-disciplinare-csm/",
+"summary": "Dice di aver usato l’intelligenza artificiale solo per sistemare i testi, ma la sua versione non ha convinto la Procura generale della Cassazione, che per lei chiede la censura. Al centro del caso c’è Annalisa Palomba, giudice della Corte d ... (https://incidentdatabase.ai/cite/1…",
+"date": "2026-12-18T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-19T21:30:23+00:00"
+},
+{
+"id": "e439a1e156d43369",
+"title": "Il Csm condanna la giudice che ha scritto 27 sentenze usando l’intelligenza artificiale",
+"link": "https://www.editorialedomani.it/giustizia/il-csm-condanna-la-giudice-che-ha-scritto-27-sentenze-usando-lintelligenza-artificiale-gysnvfpl",
+"summary": "La sezione disciplinare del Csm ha condannato la consigliera della corte d’appello di Torino Annalisa Palomba per aver utilizzato l’intelligenza artificiale nella redazione delle sue sentenze. Si tratta della prima sentenza di condanna disc ... (https://incidentdatabase.ai/cite/1…",
+"date": "2026-12-18T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-19T21:30:23+00:00"
+},
+{
+"id": "9ea7342fea60893b",
+"title": "“Ha scritto 27 sentenze in sei mesi con ChatGpt”: giudice di Torino sanzionata dal Csm. “Citati precedenti inesistenti”",
+"link": "https://www.ilfattoquotidiano.it/2026/12/15/chatgpt-sentenze-giudice-torino-csm-notizie/8603082/",
+"summary": "Ha redatto (almeno) 27 sentenze in sei mesi “aiutandosi” con ChatGpt, che però ha inserito nelle motivazioni errori e citazioni di precedenti giurisprudenziali inesistenti. Per questo motivo una giudice della Corte d’Appello di Torino, Anna ... (https://incidentdatabase.ai/cite/1…",
+"date": "2026-12-18T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-19T21:30:23+00:00"
+},
+{
+"id": "518731747ac93d37",
+"title": "Italian judge censured for using AI to help write rulings",
+"link": "https://www.ft.com/content/ff6fa6e4-b69a-413f-be3f-40e61c688275",
+"summary": "An Italian judge has been censured for using ChatGPT to help write 27 appeals court judgments in 2024, a disciplinary proceeding that puts a fresh spotlight on the use of artificial intelligence in the legal system. The disciplinary ruling ... (https://incidentdatabase.ai/cite/19…",
+"date": "2026-12-18T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-19T21:30:23+00:00"
+},
+{
+"id": "39efbede3c6f042f",
+"title": "Giudice censurata dal CSM per le sentenze passate da ChatGPT: che cosa è stato deciso davvero e che cosa cambia per gli avvocati",
+"link": "https://www.processociviletelematico.it/2026/12/16/censura-csm-giudice-chatgpt-sentenze/",
+"summary": "Il 14 dicembre 2026 la sezione disciplinare del Consiglio superiore della magistratura ha inflitto la censura a una consigliera della Corte d’appello di Torino per l’uso di ChatGPT nelle motivazioni di 27 sentenze penali del 2024. La notizi ... (https://incidentdatabase.ai/cite/1…",
+"date": "2026-12-18T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-19T21:30:23+00:00"
 },
 {
 "id": "86915ef1977a2e99",
@@ -2807,6 +3196,74 @@
 "vuln"
 ],
 "first_seen": "2026-12-18T13:03:34+00:00"
+},
+{
+"id": "a364741d32c4691f",
+"title": "AI targeting by Russian drones puts Ukrainians in greater peril, experts warn",
+"link": "https://www.reuters.com/business/aerospace-defense/ai-targeting-by-russian-drones-puts-ukrainians-greater-peril-experts-warn-2026-12-11/",
+"summary": "Summary Russia uses automatic target recognition to outsmart air defences Zelenskiy's adviser says drones used in Kyiv attacks relied on AI targeting System has around 80 foreign components, adviser says Experts warn AI targeting height ... (https://incidentdatabase.ai/cite/1907#…",
+"date": "2026-12-17T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-19T21:30:23+00:00"
+},
+{
+"id": "c379c650ab5adb5d",
+"title": "\"Флеш\" пояснив, чому \"шахеди\" долітають до Києва, попри РЕБ та ППО",
+"link": "https://www.dw.com/uk/fles-poasniv-comu-sahedi-dolitaut-do-kieva-popri-reb-ta-ppo/a-80131891",
+"summary": "Росія застосовує нову систему оптичної навігації для дронів Shahed, на яку не діють українські засоби радіоелектронної боротьби (РЕБ), заявив у четвер, 3 грудня, радник президента з питань розвитку технологічних напрямів оборони Сергій \"Фле ... (https://incidentdatabase.ai/cite/1…",
+"date": "2026-12-17T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-19T21:30:23+00:00"
+},
+{
+"id": "48ed228e7c3aab88",
+"title": "Statement by H.E. Ambassador Ruge on the Aftermath of the Russian Attack Near the German Embassy in Kyiv",
+"link": "https://ukraine.diplo.de/ua-de/2814292-2814292",
+"summary": "Yesterday afternoon, a Russian drone hit a car park across from the Embassy, right in front of the Kyiv Opera. As far as we know, at least one person was killed and several were injured in this attack. In Kyiv yesterday, according to offici ... (https://incidentdatabase.ai/cite/1…",
+"date": "2026-12-17T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-19T21:30:23+00:00"
+},
+{
+"id": "86587e4901b5ddda",
+"title": "'Center of Kyiv burning' as Russian drones kill 10, including 16-year-old, injure 59 others in daytime attack",
+"link": "https://kyivindependent.com/fire-in-9-story-kyiv-residential-building-as-russian-daytime-attack-kills-1-injures-7/",
+"summary": "Continuous Russian daytime attacks on Kyiv have killed 10 people, injured 59 others, and sparked several fires in Ukraine's capital, including near the Opera House and the German Embassy, Ukrainian authorities and EU officials said on Dec. ... (https://incidentdatabase.ai/cite/19…",
+"date": "2026-12-17T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-19T21:30:23+00:00"
 },
 {
 "id": "fe64bcefc279755e",
