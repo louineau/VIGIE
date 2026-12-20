@@ -1,5 +1,91 @@
 [
 {
+"id": "0abb455d4cd3e00d",
+"title": "Ping Identity PingAM - CVE-2026-133146",
+"link": "https://esante.gouv.fr/produits-services/cybersecurite/cyberveille/alertes/ping-identity-pingam-cve-2026-133146-2026-12-19",
+"summary": "Il s'agit d'une vulnérabilité de validation incomplète dans l'auto-inscription de PingAM (avis SECADV202609 de Ping Identity). La liste des identifiants interdits à l'inscription...",
+"date": "2026-12-19T22:59:19+00:00",
+"source": "CERT Santé · Alertes",
+"kind": "alerte",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": "high",
+"themes": [
+"vuln",
+"identite"
+],
+"first_seen": "2026-12-20T05:21:46+00:00"
+},
+{
+"id": "fef7a10bb3f20601",
+"title": "VMware ESX - CVE-2026-149556",
+"link": "https://esante.gouv.fr/produits-services/cybersecurite/cyberveille/alertes/vmware-esx-cve-2026-149556-2026-12-19",
+"summary": "Il s'agit d'un accès mémoire hors limites dans le tas, dans le périphérique graphique virtuel SVGA de VMware ESX, Workstation et Fusion (avis VMSA-2026-0012 de Broadcom) . Un ...",
+"date": "2026-12-19T22:45:15+00:00",
+"source": "CERT Santé · Alertes",
+"kind": "alerte",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": "high",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-20T05:21:46+00:00"
+},
+{
+"id": "9fed349bd96c2439",
+"title": "Node.js - CVE-2026-143945",
+"link": "https://esante.gouv.fr/produits-services/cybersecurite/cyberveille/alertes/nodejs-cve-2026-143945-2026-12-19",
+"summary": "Il s'agit d 'une vulnérabilité d'utilisation de mémoire après libération dans l'analyseur JSON de V8 , le moteur JavaScript embarqué dans Node.js 26. Lorsque JSON.parse() rejette cer...",
+"date": "2026-12-19T22:23:03+00:00",
+"source": "CERT Santé · Alertes",
+"kind": "alerte",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": "high",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-20T05:21:46+00:00"
+},
+{
+"id": "d5a11308551dfa5d",
+"title": "Google Chrome - CVE-2026-155242",
+"link": "https://esante.gouv.fr/produits-services/cybersecurite/cyberveille/alertes/google-chrome-cve-2026-155242-2026-12-19",
+"summary": "Il s'agit d'une vulnérabilité d'utilisation de mémoire après libération dans le composant FileAPI de Google Chrome, classée critique par Google. Un attaquant distant peut amener un...",
+"date": "2026-12-19T21:45:59+00:00",
+"source": "CERT Santé · Alertes",
+"kind": "alerte",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": "high",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-20T05:21:46+00:00"
+},
+{
+"id": "f1651f1885fd1541",
+"title": "Barracuda Email Security Gateway - CVE-2026-151754",
+"link": "https://esante.gouv.fr/produits-services/cybersecurite/cyberveille/alertes/barracuda-email-security-gateway-cve-2026-151754-2026-12-19",
+"summary": "Il s'agit d'une vulnérabilité d'injection de commandes système dans l'interface web de Barracuda Email Security Gateway . Un composant de cette interface, lié aux journaux de...",
+"date": "2026-12-19T21:29:01+00:00",
+"source": "CERT Santé · Alertes",
+"kind": "alerte",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": "high",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-20T05:21:46+00:00"
+},
+{
 "id": "f595eb2636fcbbf5",
 "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
 "link": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
@@ -30,6 +116,23 @@
 "sev": null,
 "themes": [],
 "first_seen": "2026-12-19T21:30:23+00:00"
+},
+{
+"id": "0d17c5bb237e30e2",
+"title": "Piratage au Crédit mutuel Arkéa, 220 millions d'euros volés sur cinq mois",
+"link": "https://www.zdnet.fr/actualites/piratage-au-credit-mutuel-arkea-220-millions-deuros-voles-sur-cinq-mois-510588.htm#xtor=RSS-1",
+"summary": "Neuf personnes ont été mises en examen après la cyberattaque visant le Crédit mutuel Arkéa. L'enquête judiciaire révèle un préjudice de 220 millions d'euros blanchis vers la crypto Monero, plus du double de la première estimation, et une faille exploitée pendant cinq mois avant l…",
+"date": "2026-12-19T11:12:50+00:00",
+"source": "ZDNet.fr",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-20T05:21:46+00:00"
 },
 {
 "id": "a325a7c33da245ba",
