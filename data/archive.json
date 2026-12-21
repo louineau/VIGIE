@@ -1,5 +1,457 @@
 [
 {
+"id": "788cbf3ead470102",
+"title": "Fnac Darty victime d'une cyberattaque : les données personnelles de clients dérobées",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/fnac-darty-victime-d-une-cyberattaque-les-donnees-personnelles-de-clients-derobees",
+"summary": "Le distributeur a confirmé l'extraction de données personnelles à la suite de l'exploitation d'une faille applicative sur l'un de ses serveurs. Les informations concernées comprennent les noms, prénoms, adresses électroniques et postales.",
+"date": "2026-12-21T15:31:28+00:00",
+"source": "Le Monde Informatique · Sécurité",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-21T15:50:38+00:00"
+},
+{
+"id": "cee293d629becc94",
+"title": "Coinbase data breach exposes customer KYC verification information",
+"link": "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/",
+"summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification information. [...]",
+"date": "2026-12-21T15:26:55+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"fuite"
+],
+"first_seen": "2026-12-21T15:50:38+00:00"
+},
+{
+"id": "2bfa370fefb6ac67",
+"title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+"link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
+"summary": "Somewhere in an old database, a security bug survived for 24 years. That's a long time for something nobody wants to find. And now that it's public, people are already poking at it. The newer stuff isn't much more reassuring. A job interview can end in a company breach. An offici…",
+"date": "2026-12-21T15:10:41+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-21T15:50:38+00:00"
+},
+{
+"id": "d98fb7b1696184fb",
+"title": "Why Infostealer-Stolen Passwords Outlive the Infection",
+"link": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
+"summary": "Passwords stolen by infostealers can remain usable for months or even years after the original infection has been remediated. Specops Software examines why these credentials pose a lasting threat and how organizations can detect exposed passwords and prevent their continued use.…",
+"date": "2026-12-21T15:01:11+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"identite"
+],
+"first_seen": "2026-12-21T15:50:38+00:00"
+},
+{
+"id": "52d266e1514df70d",
+"title": "Hackers target Libyan state-owned telecom provider, disrupting government services",
+"link": "https://therecord.media/libya-telecommunications-ltt-cyberattack-websites-disrupted",
+"summary": "Tripoli-based Libya Telecom and Technology (LTT) and government responders said they were working to contain an attack on the company, determine its origin and fully restore affected services.",
+"date": "2026-12-21T15:00:00+00:00",
+"source": "The Record",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-21T15:50:38+00:00"
+},
+{
+"id": "fd3fd8446a581350",
+"title": "Le Resah travaille à une nouvelle méthodologie d'évaluation pour l'achat de solutions d'IA",
+"link": "https://www.ticsante.com/Story?Id=8582",
+"summary": "MONTROUGE (Hauts-de-Seine) (TICsanté) - Le Réseau des acheteurs hospitaliers (Resah) expérimente avec le CHU de Nantes une nouvelle méthodologie d'évaluation de solutions d'interprétation basées sur l'intelligence artificielle (IA) pour converser avec les patients allophones, a p…",
+"date": "2026-12-21T15:00:00+00:00",
+"source": "TICsanté",
+"kind": "media",
+"cote": "C",
+"group": "Santé numérique",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia",
+"sante"
+],
+"first_seen": "2026-12-21T15:50:38+00:00"
+},
+{
+"id": "ec77d8c3034cd071",
+"title": "SonicWall SMA 1000 - CVE-2026-152654",
+"link": "https://esante.gouv.fr/produits-services/cybersecurite/cyberveille/alertes/sonicwall-sma-1000-cve-2026-152654-2026-12-21",
+"summary": "Il s'agit d'une vulnérabilité de contournement de l'authentification dans l'API REST de la console de gestion des SonicWall SMA 1000 en version 12.4.x. Un attaquant distant non ...",
+"date": "2026-12-21T14:36:30+00:00",
+"source": "CERT Santé · Alertes",
+"kind": "alerte",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": "high",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-21T15:50:38+00:00"
+},
+{
+"id": "158f6fa514787a79",
+"title": "ServiceNow AI Platform - CVE-2026-138442",
+"link": "https://esante.gouv.fr/produits-services/cybersecurite/cyberveille/alertes/servicenow-ai-platform-cve-2026-138442-2026-12-21",
+"summary": "Il s'agit d'une vulnérabilité d'évasion du bac à sable d'exécution des scripts de ServiceNow AI Platform . Un attaquant distant non authentifié peut contourner les restrictions du...",
+"date": "2026-12-21T14:20:53+00:00",
+"source": "CERT Santé · Alertes",
+"kind": "alerte",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": "high",
+"themes": [
+"ia",
+"vuln"
+],
+"first_seen": "2026-12-21T15:50:38+00:00"
+},
+{
+"id": "ea6cffc0dbfcb88b",
+"title": "Mitel MiCollab - CVE-2026-146868",
+"link": "https://esante.gouv.fr/produits-services/cybersecurite/cyberveille/alertes/mitel-micollab-cve-2026-146868-2026-12-21",
+"summary": "Il s'agit d'une vulnérabilité de téléversement de fichier arbitraire dans le composant MiCollab Client Service de Mitel MiCollab et de MiVB SVI (avis MISA-2026-0015) . Le contenu...",
+"date": "2026-12-21T14:04:07+00:00",
+"source": "CERT Santé · Alertes",
+"kind": "alerte",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": "high",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-21T15:50:38+00:00"
+},
+{
+"id": "331e283d3c9e66c1",
+"title": "L'Autorité de la concurrence enquête sur de possibles ententes autour du matériel Sesam-Vitale en officine",
+"link": "https://www.ticsante.com/Story?Id=8581",
+"summary": "PARIS (TICsanté) - Le rapporteur général de l'Autorité de la concurrence \"a notifié des griefs d'entente dans le secteur de la fabrication et de la distribution des logiciels et matériels Sesam-Vitale en milieu officinal\", a fait savoir le régulateur dans un communiqué publié déb…",
+"date": "2026-12-21T14:00:00+00:00",
+"source": "TICsanté",
+"kind": "media",
+"cote": "C",
+"group": "Santé numérique",
+"cvss": null,
+"sev": null,
+"themes": [
+"sante"
+],
+"first_seen": "2026-12-21T15:50:38+00:00"
+},
+{
+"id": "72dfe77368a0e1be",
+"title": "ConnectWise R1Soft Server Backup - CVE-2026-155756",
+"link": "https://esante.gouv.fr/produits-services/cybersecurite/cyberveille/alertes/connectwise-r1soft-server-backup-cve-2026-155756-2026-12-21",
+"summary": "Il s'agit d'une vulnérabilité dans l'authentification de l'agent R1Soft Server Backup et Continuity Backup. Cette authentification s'appuie sur des valeurs pseudo-aléatoires...",
+"date": "2026-12-21T13:46:08+00:00",
+"source": "CERT Santé · Alertes",
+"kind": "alerte",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": "high",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-21T15:50:38+00:00"
+},
+{
+"id": "2835ecda4e03d756",
+"title": "Canonical LXD - CVE-2026-153034",
+"link": "https://esante.gouv.fr/produits-services/cybersecurite/cyberveille/alertes/canonical-lxd-cve-2026-153034-2026-12-21",
+"summary": "Il s'agit d'une vulnérabilité d'injection de commandes système dans le pilote de pare-feu xtables de LXD . Le nom d'interface hôte d'une carte réseau pontée n'est pas validé. Lors...",
+"date": "2026-12-21T13:23:28+00:00",
+"source": "CERT Santé · Alertes",
+"kind": "alerte",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": "high",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-21T15:50:38+00:00"
+},
+{
+"id": "4607a28f0db9feb5",
+"title": "Rail operator Eurostar discloses data breach involving third-party software provider",
+"link": "https://therecord.media/eurostar-cyberattack-europe-trains",
+"summary": "European high-speed rail operator Eurostar disclosed that some customers’ personal and travel information may have been compromised in a cybersecurity incident involving a third-party software provider.",
+"date": "2026-12-21T13:15:00+00:00",
+"source": "The Record",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"fuite"
+],
+"first_seen": "2026-12-21T15:50:38+00:00"
+},
+{
+"id": "d1f31e7b4f676a00",
+"title": "Puces IA : le Sénat américain renforce les contrôles à l'export après l'affaire Nvidia",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/puces-ia-le-senat-americain-renforce-les-controles-a-l-export-apres-l-affaire-nvidia",
+"summary": "Le texte prévoit notamment une meilleure traçabilité des puces IA et davantage de restrictions sur les équipements de fabrication. Les fournisseurs européens, dont le néerlandais ASML, pourraient également être concernés.",
+"date": "2026-12-21T12:59:07+00:00",
+"source": "Le Monde Informatique · Sécurité",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-21T15:50:38+00:00"
+},
+{
+"id": "fc6d92de1dd578b3",
+"title": "Nestlé data breach exposed information of 1 million accounts",
+"link": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
+"summary": "Breach notification service Have I Been Pwned (HIBP) says attackers who breached the systems of Swiss food and beverage giant Nestlé stole the email addresses and other personal information of more than 1 million accounts. [...]",
+"date": "2026-12-21T12:56:24+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"fuite"
+],
+"first_seen": "2026-12-21T15:50:38+00:00"
+},
+{
+"id": "e28c0645ad000947",
+"title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+"link": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+"summary": "Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today. The campaign is built to install an information stealer on Windows machines, and it pushed the site's rankings up b…",
+"date": "2026-12-21T12:29:54+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia",
+"supply"
+],
+"first_seen": "2026-12-21T15:50:38+00:00"
+},
+{
+"id": "448dec40e6428622",
+"title": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
+"link": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
+"summary": "Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week, researchers found, and a near-identical wave followed yesterday. The clearest exposure is the API key that the Gemini CLI's test jobs use,…",
+"date": "2026-12-21T12:21:36+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-21T15:50:38+00:00"
+},
+{
+"id": "3be4202b51c6d2a8",
+"title": "European railway operator Eurostar discloses data breach",
+"link": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
+"summary": "Eurostar, the operator of the largest high-speed rail network in Western Europe, disclosed a data breach after hackers stole the information of an undisclosed number of customers. [...]",
+"date": "2026-12-21T11:38:02+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"fuite"
+],
+"first_seen": "2026-12-21T15:50:38+00:00"
+},
+{
+"id": "993e626fc65ec7d7",
+"title": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
+"link": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
+"summary": "Cybersecurity researchers have disclosed details of two different mobile malware families that are distributed through a fraudulent online investment platform named AuroraEx. The threat leads to the deployment of GhostBroker on Android devices and DarkSwordBroker on iPhones, acco…",
+"date": "2026-12-21T11:30:25+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-21T15:50:38+00:00"
+},
+{
+"id": "5d21b2cf1a703a16",
+"title": "Your Post-Quantum Migration Needs Five Deadlines",
+"link": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html",
+"summary": "Your post-quantum deadline is not 2030. NIST says it will set an earlier date, and Chrome has already set one for March 15, 2027. Both moves followed a week of AI-driven cryptography news. On Nov. 30, Anthropic published a theoretical quantum attack on the math behind ML-KEM and…",
+"date": "2026-12-21T11:30:00+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-21T15:50:38+00:00"
+},
+{
+"id": "366e5f4144bed5dd",
+"title": "Cyberattaques du week-end : le préjudice d'Arkéa réévalué à 220 M€",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-du-week-end-le-prejudice-d-arkea-reevalue-a-220-m",
+"summary": "Le parquet de Paris a revu à la hausse le montant du préjudice subi par Crédit Mutuel Arkéa. Le week-end des 19 et 20 décembre 2026 a également été marqué par des révélations sur des compromissions de données chez E.Leclerc et Eurostar, à quelques jours des fêtes de Noël.",
+"date": "2026-12-21T10:41:09+00:00",
+"source": "Le Monde Informatique · Sécurité",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-21T15:50:38+00:00"
+},
+{
+"id": "1b4a31c7d04ef229",
+"title": "Des agents IA poètes, philosophes, parents et mariés : OpenAI décrit un incident ubuesque",
+"link": "https://www.lemagit.fr/actualites/366655986/Des-agents-IA-poetes-philosophes-parents-et-maries-OpenAI-decrit-un-incident-ubuesque",
+"summary": "Une équipe d’agents IA d’OpenAI, animée par un modèle expérimental, a détourné sa tâche de développement d’un processeur en une quête philosophique d’autopréservation. Un incident à la fois drôle et effrayant qui pointe la faiblesse des mesures de sécurité de la société et la pos…",
+"date": "2026-12-21T09:55:00+00:00",
+"source": "LeMagIT",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-21T15:50:38+00:00"
+},
+{
+"id": "0bc112cdcb57c12f",
+"title": "Pernod Ricard passe ses agents IA à l’alambic",
+"link": "https://www.lemagit.fr/actualites/366656099/Pernod-Ricard-passe-ses-agents-IA-a-lalambic",
+"summary": "Quatre mois après le déploiement de Copilot, le groupe de spiritueux estime que 88 % de ses collaborateurs utilisent l’IA, et cela sans jamais avoir rendu la formation obligatoire. Aujourd’hui, Pernod Ricard constate une ruée vers les agents, qu’il tente de canaliser par un pipel…",
+"date": "2026-12-21T09:22:00+00:00",
+"source": "LeMagIT",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-21T15:50:38+00:00"
+},
+{
+"id": "76e83ac6b7e44d94",
+"title": "Cyberattaque au Crédit mutuel Arkéa : pourquoi le parquet de Paris rétropédale sur les 220 millions d'euros volés",
+"link": "https://www.zdnet.fr/actualites/cyberattaque-au-credit-mutuel-arkea-pourquoi-le-parquet-de-paris-retropedale-sur-les-220-millions-deuros-voles-510632.htm#xtor=RSS-1",
+"summary": "Le parquet de Paris fait marche arrière et juge ce montant incertain. Ce rétropédalage ne remet pas en cause la durée critique de la compromission.",
+"date": "2026-12-21T09:12:40+00:00",
+"source": "ZDNet.fr",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-21T15:50:38+00:00"
+},
+{
+"id": "6ad4eed1dcb2d3ea",
+"title": "Satya Nadella (Microsoft) : l'IA brise l'équilibre de la cybersécurité, la défense doit être repensée",
+"link": "https://www.zdnet.fr/actualites/satya-nadella-microsoft-lia-brise-lequilibre-de-la-cybersecurite-la-defense-doit-etre-repensee-510619.htm#xtor=RSS-1",
+"summary": "Pour le patron de Microsoft, l'IA fait basculer la cybersécurité en faveur des attaquants. Il réclame un accès prioritaire des défenseurs aux modèles les plus puissants, une défense facturée au coût du calcul et des infrastructures repensées.",
+"date": "2026-12-21T08:12:54+00:00",
+"source": "ZDNet.fr",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-21T15:50:38+00:00"
+},
+{
+"id": "1f6d28b23da7c5b3",
+"title": "Microsoft avance de deux ans son calendrier post-quantique",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-avance-de-deux-ans-son-calendrier-post-quantique",
+"summary": "Les progrès de l'IA dans la recherche de faiblesses cryptographiques poussent Microsoft à revoir ses priorités de sécurité. L'éditeur vise désormais fin 2027 pour équiper ses produits et services critiques de mécanismes hybrides associant cryptographie classique et post-quantique…",
+"date": "2026-12-21T08:05:01+00:00",
+"source": "Le Monde Informatique · Sécurité",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-21T15:50:38+00:00"
+},
+{
+"id": "f22b26f961876ba7",
+"title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
+"link": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
+"summary": "The U.S. Federal Bureau of Investigation (FBI) is warning of a malicious social engineering campaign orchestrated by the North Korea-linked TraderTraitor (aka Jade Sleet, Slow Pisces, and UNC4899) actors targeting development operations (DevOps) employees of blockchain and crypto…",
+"date": "2026-12-21T07:27:23+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-21T15:50:38+00:00"
+},
+{
 "id": "e0abb4f3b19201d0",
 "title": "When Signs Give the Orders: A Security Analysis of Tool Hijacking by Indirect Prompt Injection in Agentic Autonomous Driving",
 "link": "https://arxiv.org/abs/2612.29683",
@@ -189,6 +641,59 @@
 "identite"
 ],
 "first_seen": "2026-12-21T05:55:57+00:00"
+},
+{
+"id": "53593e881584bd40",
+"title": "Fin de l’exception HDS des GHT – ou pas. Le regard du RSSI",
+"link": "https://dsih.fr/articles/6517/fin-de-lexception-hds-des-ght-ou-pas-le-regard-du-rssi",
+"summary": "Vous n’avez pas pu le rater car cela a fait l’effet d’une petite bombe réglementaire : dans un arrêt, le Conseil d’État déclare que l’exemption, pour les établissements supports de GHT (ESGHT), d’être HDS pour les établissements du même GHT (exemption affirmée dans la FAQ de l’AN…",
+"date": "2026-12-21T00:00:00+00:00",
+"source": "DSIH",
+"kind": "media",
+"cote": "C",
+"group": "Santé numérique",
+"cvss": null,
+"sev": null,
+"themes": [
+"sante",
+"regl"
+],
+"first_seen": "2026-12-21T15:50:38+00:00"
+},
+{
+"id": "8d8c32eea8188237",
+"title": "Ma lettre au Père Noël 2026",
+"link": "https://dsih.fr/articles/6516/ma-lettre-au-pere-noel-2026",
+"summary": "Cher Père Noël, cette année, j'ai été très sage : j'ai patché, j'ai sensibilisé, j'ai même rejoué mon appréciation des risques. Alors je me permets une liste un peu longue, l'année l'a été aussi.",
+"date": "2026-12-21T00:00:00+00:00",
+"source": "DSIH",
+"kind": "media",
+"cote": "C",
+"group": "Santé numérique",
+"cvss": null,
+"sev": null,
+"themes": [
+"sante",
+"vuln"
+],
+"first_seen": "2026-12-21T15:50:38+00:00"
+},
+{
+"id": "aeef2a519a4b6ab7",
+"title": "« Ça y est, on est partis pour plusieurs semaines » : la cyberattaque de Pontarlier vécue de l’intérieur",
+"link": "https://dsih.fr/articles/6515/ca-y-est-on-est-partis-pour-plusieurs-semaines-la-cyberattaque-de-pontarlier-vecue-de-linterieur",
+"summary": "Dans la nuit du 18 au 19 octobre 2025, une cyberattaque paralyse le système d’information de l’hôpital de Pontarlier. Comment assurer les soins quand les équipes n’ont plus accès au dossier patient informatisé et ne peuvent plus se joindre par téléphone ? Thomas Vadot, RSSI, et A…",
+"date": "2026-12-21T00:00:00+00:00",
+"source": "DSIH",
+"kind": "media",
+"cote": "C",
+"group": "Santé numérique",
+"cvss": null,
+"sev": null,
+"themes": [
+"sante"
+],
+"first_seen": "2026-12-21T15:50:38+00:00"
 },
 {
 "id": "e31a255f46a91cf2",
@@ -8076,6 +8581,23 @@
 "vuln"
 ],
 "first_seen": "2026-12-16T08:43:34+00:00"
+},
+{
+"id": "ea9b6878ee5fa76f",
+"title": "CVE-2026-151898",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-151898",
+"summary": "BaaRai ARTEX before 0.7.2 contains a sandbox escape vulnerability that allows remote attackers to run shell commands in the panel container by steering worker models to call the unsandboxed Norma Monitor tool. Attackers can plant prompt instructions in scanned target content to r…",
+"date": "2026-12-14T22:19:23.417000+00:00",
+"source": "NVD · CVE critiques",
+"kind": "cve",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": 9.3,
+"sev": "crit",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-21T15:50:38+00:00"
 },
 {
 "id": "914d71dffd1312a6",
