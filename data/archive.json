@@ -1,5 +1,196 @@
 [
 {
+"id": "e0abb4f3b19201d0",
+"title": "When Signs Give the Orders: A Security Analysis of Tool Hijacking by Indirect Prompt Injection in Agentic Autonomous Driving",
+"link": "https://arxiv.org/abs/2612.29683",
+"summary": "arXiv:2612.29683v1 Announce Type: new Abstract: The shift from the standalone use of Large Language Models (LLMs) and Vision-Language Models (VLMs) to agentic deployment, in which models invoke tools and act on external information, introduces new attack surfaces. In agentic syst…",
+"date": "2026-12-21T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-21T05:55:57+00:00"
+},
+{
+"id": "fba3ba4235c60c99",
+"title": "Capability-Preserving Payload Injection in Open-Weight LLMs: Vulnerability Characterization, Limits, and Defense",
+"link": "https://arxiv.org/abs/2612.29739",
+"summary": "arXiv:2612.29739v1 Announce Type: new Abstract: The growing adoption of open-weight large language models (LLMs) from public repositories introduces a supply-chain security risk. A checkpoint may preserve its expected capabilities while concealing dormant, trigger-dependent behav…",
+"date": "2026-12-21T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia",
+"vuln",
+"supply"
+],
+"first_seen": "2026-12-21T05:55:57+00:00"
+},
+{
+"id": "94e601842a8e2d8b",
+"title": "AuthDiff: Measuring and Constraining Authorization Drift in LLM Agents",
+"link": "https://arxiv.org/abs/2612.29904",
+"summary": "arXiv:2612.29904v1 Announce Type: new Abstract: LLM agents update their authorization policies during execution to accommodate task requirements revealed by tool results. Existing agent-security evaluations focus on attack success rate and task completion, leaving changes to the…",
+"date": "2026-12-21T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-21T05:55:57+00:00"
+},
+{
+"id": "03b0cdd044021fd4",
+"title": "Does the LLM Earn Its Place? Benchmark Validity and a Deployable Cascade for LLM-Based CVE Triage",
+"link": "https://arxiv.org/abs/2612.29935",
+"summary": "arXiv:2612.29935v1 Announce Type: new Abstract: Cyber-threat-intelligence teams triaging newly disclosed CVEs need to separate remote code execution (RCE), server-side request forgery (SSRF) and XML external entity (XXE) disclosures, the three classes most commonly chained into c…",
+"date": "2026-12-21T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": "high",
+"themes": [
+"ia",
+"vuln"
+],
+"first_seen": "2026-12-21T05:55:57+00:00"
+},
+{
+"id": "b521bc663e0d18b5",
+"title": "Who Holds the Wallet? A Multivocal Review of Authorization and Recovery Disclosures in Transactional AI Agents",
+"link": "https://arxiv.org/abs/2612.30153",
+"summary": "arXiv:2612.30153v1 Announce Type: new Abstract: Context: AI agents now prepare purchases, initiate payments, issue refunds and change travel bookings. Because they hold delegated financial authority, how their actions are authorized and how failures are handled are central softwa…",
+"date": "2026-12-21T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-21T05:55:57+00:00"
+},
+{
+"id": "41bbc0cff7d58130",
+"title": "Uninterrupted Retrievals: Depleting Resources in Retrieval-Augmented Generation",
+"link": "https://arxiv.org/abs/2612.30341",
+"summary": "arXiv:2612.30341v1 Announce Type: new Abstract: Iterative retrieval-augmented generation (RAG) powers modern Web services including search engines and AI-driven platforms that operate over Web-scale corpora, incurring costs for both token generation and retrieval operations. Howe…",
+"date": "2026-12-21T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-21T05:55:57+00:00"
+},
+{
+"id": "ce8cea4978e16125",
+"title": "SynForge: Agentic AI-assisted Secured High-Level Synthesis for Integrated Circuits",
+"link": "https://arxiv.org/abs/2612.30548",
+"summary": "arXiv:2612.30548v1 Announce Type: new Abstract: AI-driven chip design is reshaping electronic design automation (EDA). As Moores Law slows and 3D stacking and chiplet architectures gain traction, AI-enabled toolchains are expected to automate more of the design flow, leaving manu…",
+"date": "2026-12-21T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-21T05:55:57+00:00"
+},
+{
+"id": "057705e18c7a0ad1",
+"title": "Recovering Unlearned Information in LLMs via Inter-Layer Guidance Decoding",
+"link": "https://arxiv.org/abs/2612.30611",
+"summary": "arXiv:2612.30611v1 Announce Type: new Abstract: LLM unlearning aims to remove sensitive or copyrighted knowledge introduced during pretraining without full retraining. However, prior work shows that limited post-unlearning updates may recover supposedly forgotten content. We inve…",
+"date": "2026-12-21T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-21T05:55:57+00:00"
+},
+{
+"id": "392b67fbda8c6f5a",
+"title": "EditForensics: Detection and Extraction of Edits in LLMs",
+"link": "https://arxiv.org/abs/2612.30760",
+"summary": "arXiv:2612.30760v1 Announce Type: new Abstract: As Large Language Models (LLMs) are increasingly trusted by users and companies, and employed in automated pipelines, undisclosed modifications to their parameters can have serious consequences. In particular, recent model editing t…",
+"date": "2026-12-21T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-21T05:55:57+00:00"
+},
+{
+"id": "8641f971bd486f74",
+"title": "ProvMem: An Authority-to-Commit Monitor for Persistent-Memory LLM Agents",
+"link": "https://arxiv.org/abs/2612.31089",
+"summary": "arXiv:2612.31089v1 Announce Type: new Abstract: Persistent-memory LLM agents reuse past observations and summaries when proposing durable actions. Authentic records alone cannot establish current authority for an exact operation, target, payload, and execution context. Current au…",
+"date": "2026-12-21T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-21T05:55:57+00:00"
+},
+{
+"id": "922b219737d5c516",
+"title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+"link": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+"summary": "A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including administrators' accounts, without knowing their passwords or completing multi-factor authentication (MFA). [...]",
+"date": "2026-12-21T03:53:54+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"vuln",
+"identite"
+],
+"first_seen": "2026-12-21T05:55:57+00:00"
+},
+{
 "id": "e31a255f46a91cf2",
 "title": "Senate approves FISA renewal, sending it to Trump",
 "link": "https://therecord.media/senate-approves-fisa-renewal-sending-it-to-trump",
@@ -471,6 +662,75 @@
 "ia"
 ],
 "first_seen": "2026-12-19T21:30:23+00:00"
+},
+{
+"id": "f25beb4a6ff859c3",
+"title": "Pretraining data can play a large role in misalignment",
+"link": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+"summary": "TL;DR We find several lines of evidence that suggest pretraining data contributes to model misalignment, and argue that AI developers should mitigate this. 1\\) Intro In this post we show that models can learn some misaligned behaviors fr ... (https://incidentdatabase.ai/cite/1910…",
+"date": "2026-12-19T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-21T05:55:57+00:00"
+},
+{
+"id": "90a1bb4421d9bc23",
+"title": "Anthropic Model Leaks Internal Key via ‘Spontaneous Misalignment’",
+"link": "https://techstrong.ai/ai-governance/anthropic-model-leaks-internal-key-via-spontaneous-misalignment/",
+"summary": "Earlier this year, an early snapshot of an unreleased Anthropic frontier model leaked a live internal access token, bypassing the safety gateways, onto an external website via cURL. The guardrail monitors didn’t catch it. How it got there, ... (https://incidentdatabase.ai/cite/19…",
+"date": "2026-12-19T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia",
+"fuite"
+],
+"first_seen": "2026-12-21T05:55:57+00:00"
+},
+{
+"id": "e2af8dc08894e980",
+"title": "Anthropic's Pretraining Study: What Filtering Misses",
+"link": "https://quantumauditlab.com/en/articles/anthropic-pretraining-misalignment/",
+"summary": "Anthropic’s December 9 study reports misalignment flags reaching about 25% in its strongest unfiltered base models; a recent stronger model with improved filtering scored about 16%. Removing 3% of pretraining tokens helped in research runs, ... (https://incidentdatabase.ai/cite/1…",
+"date": "2026-12-19T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-21T05:55:57+00:00"
+},
+{
+"id": "f29cb961565c4e5b",
+"title": "Le « langage secret » Gaberil vient d'une étude d'Anthropic sur les données de pré-entraînement",
+"link": "https://www.actuia.com/actualite/le-langage-secret-gaberil-vient-dune-etude-danthropic-sur-les-donnees-de-pre-entrainement/",
+"summary": "Une version préliminaire de Claude Opus 5.5, utilisée en interne chez Anthropic, devait produire un appel d'outil avec des champs imposés. Elle y a ajouté un champ que personne n'avait demandé, preflight_note, et une commande hostile destin ... (https://incidentdatabase.ai/cite/1…",
+"date": "2026-12-19T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-21T05:55:57+00:00"
 },
 {
 "id": "f2bf7c7ca86faf41",
