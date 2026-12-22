@@ -1,5 +1,286 @@
 [
 {
+"id": "51f151ad4a65d35d",
+"title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
+"link": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
+"summary": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]",
+"date": "2026-12-22T22:32:06+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-22T23:21:13+00:00"
+},
+{
+"id": "084bd074643d6dae",
+"title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
+"link": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
+"summary": "Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies. [...]",
+"date": "2026-12-22T21:25:12+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-22T23:21:13+00:00"
+},
+{
+"id": "8f586e49341d874e",
+"title": "Guitar Center says 4.3 million had payment card info stolen during Black Friday breach",
+"link": "https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach",
+"summary": "The California-based company filed breach notifications in four states telling victims that it suffered a cyberattack on its e-commerce system on November 27. Most of the payment cards appeared to have already expired, according to notifications.",
+"date": "2026-12-22T18:51:00+00:00",
+"source": "The Record",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-22T23:21:13+00:00"
+},
+{
+"id": "2011bb0ebc6def17",
+"title": "German police investigate teen behind AI-built Prime Market drug platform",
+"link": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
+"summary": "German authorities have identified a teenager suspected of operating the Prime Market darkweb platform for selling drugs that was developed using AI agents. [...]",
+"date": "2026-12-22T18:50:58+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-22T23:21:13+00:00"
+},
+{
+"id": "a93e102c773ad9a3",
+"title": "FTC sues Roblox, alleging it failed to protect children from predators",
+"link": "https://therecord.media/ftc-sues-roblox-arguing-it-failed-to-protect-children",
+"summary": "At the heart of the complaint are the chat features central to Roblox’s gameplay, which allow users to interact with other players.",
+"date": "2026-12-22T18:14:00+00:00",
+"source": "The Record",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-22T23:21:13+00:00"
+},
+{
+"id": "b0131a4859cc532a",
+"title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+"link": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+"summary": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account passwords, the organization said yesterday. The attacker got in…",
+"date": "2026-12-22T17:42:41+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-22T23:21:13+00:00"
+},
+{
+"id": "3e9c6ee4d1003fd5",
+"title": "UK Labour Party confirms member data ‘accessed’ in cyber incident",
+"link": "https://therecord.media/uk-labor-party-data-breach",
+"summary": "In an email to members seen by Recorded Future News, the party said some personal data belonging to Labour Party members and to supporters was compromised.",
+"date": "2026-12-22T17:39:00+00:00",
+"source": "The Record",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-22T23:21:13+00:00"
+},
+{
+"id": "4e3d83064b283916",
+"title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+"link": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+"summary": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor authentication (MFA) enabled. The discovery, reported by ZeroB…",
+"date": "2026-12-22T17:31:20+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"identite"
+],
+"first_seen": "2026-12-22T23:21:13+00:00"
+},
+{
+"id": "b40b894716086405",
+"title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
+"link": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
+"summary": "Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox sessions. [...]",
+"date": "2026-12-22T16:32:08+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia",
+"identite"
+],
+"first_seen": "2026-12-22T23:21:13+00:00"
+},
+{
+"id": "dfc21351ab94020f",
+"title": "UK PM tells ministers to move faster on cyber defense as AI risk accelerates",
+"link": "https://therecord.media/uk-prime-minister-urges-faster-ai-cyberdefense-development",
+"summary": "Prime Minister Andy Burnham told the new Cabinet Committee on Artificial Intelligence that the government must work faster to respond to developments in cyberthreats from AI.",
+"date": "2026-12-22T16:20:00+00:00",
+"source": "The Record",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-22T23:21:13+00:00"
+},
+{
+"id": "d0b89a7cc13028e5",
+"title": "Au CHU de Clermont-Ferrand, une prise de participation dans les start-up très encadrée",
+"link": "https://www.ticsante.com/Story?Id=8586",
+"summary": "LYON (TICsanté) - Le CHU de Clermont-Ferrand s'est fixé un cadre pour ses prises de participation dans des start-up, a expliqué Laëticia Goutorbe, juriste au sein de l'établissement, lors d'un atelier organisé aux CHU Healthtech Connexion Days, qui se sont tenus début décembre.",
+"date": "2026-12-22T16:00:00+00:00",
+"source": "TICsanté",
+"kind": "media",
+"cote": "C",
+"group": "Santé numérique",
+"cvss": null,
+"sev": null,
+"themes": [
+"sante"
+],
+"first_seen": "2026-12-22T23:21:13+00:00"
+},
+{
+"id": "cd20216b17a8f3af",
+"title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
+"link": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
+"summary": "The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen customer, employee, and financial data from the agency. [...]",
+"date": "2026-12-22T15:36:47+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ransomware"
+],
+"first_seen": "2026-12-22T23:21:13+00:00"
+},
+{
+"id": "e492fc310c7cfb06",
+"title": "USPS says it contained cyberattack after finding suspicious activity on servers",
+"link": "https://therecord.media/usps-contained-cyberattack-after-suspicious-activity",
+"summary": "After discovering the hackers in USPS systems, they “took appropriate steps to investigate, contain, and remediate the activity.”",
+"date": "2026-12-22T15:30:00+00:00",
+"source": "The Record",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-22T23:21:13+00:00"
+},
+{
+"id": "0789ad72e3c49041",
+"title": "Cyberattaque du CHU de Bordeaux : 4 millions de patients concernés par la fuite de données",
+"link": "https://www.ticsante.com/Story?Id=8585",
+"summary": "BORDEAUX (TICsanté) - Le CHU de Bordeaux a revu à la hausse son estimation de l'ampleur des dégâts provoqués par la cyberattaque survenue fin novembre, avançant désormais le nombre de 4 millions de patients qui seraient concernés par la fuite de leurs données, a-t-il fait savoir…",
+"date": "2026-12-22T15:00:00+00:00",
+"source": "TICsanté",
+"kind": "media",
+"cote": "C",
+"group": "Santé numérique",
+"cvss": null,
+"sev": null,
+"themes": [
+"sante",
+"fuite"
+],
+"first_seen": "2026-12-22T23:21:13+00:00"
+},
+{
+"id": "7633dadf49bd0560",
+"title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
+"link": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+"summary": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. According to reports from Aikido, Endor Labs, JFrog, SafeDep, Socket, and StepSecurity, version 3.0.6 of the PyPI p…",
+"date": "2026-12-22T14:53:38+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia",
+"identite",
+"supply"
+],
+"first_seen": "2026-12-22T23:21:13+00:00"
+},
+{
+"id": "57d157ea3c16ba27",
+"title": "Drupal core - CVE-2026-154269",
+"link": "https://esante.gouv.fr/produits-services/cybersecurite/cyberveille/alertes/drupal-core-cve-2026-154269-2026-12-22",
+"summary": "Il s'agit d'une vulnérabilité de contrôle d'accès insuffisant dans le module JSON:API de Drupal core (avis SA-CORE-2026-020). Le module ne vérifie pas assez les droits d'accès à...",
+"date": "2026-12-22T14:40:20+00:00",
+"source": "CERT Santé · Alertes",
+"kind": "alerte",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": "high",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-22T23:21:13+00:00"
+},
+{
+"id": "86896965537fe238",
+"title": "dcm4che - CVE-2026-144471",
+"link": "https://esante.gouv.fr/produits-services/cybersecurite/cyberveille/alertes/dcm4che-cve-2026-144471-2026-12-22",
+"summary": "Il s'agit d'une vulnérabilité de traversée de répertoires dans l'outil StoreSCP de dcm4che . Quand aucun format de chemin (--filepath) n'est configuré, StoreSCP utilise l...",
+"date": "2026-12-22T14:28:06+00:00",
+"source": "CERT Santé · Alertes",
+"kind": "alerte",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": "high",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-22T23:21:13+00:00"
+},
+{
 "id": "57db85a035fa33df",
 "title": "Suspected cyberattack disrupts major Russian pharmacy chains",
 "link": "https://therecord.media/russia-pharmacies-cyberattack-outage",
@@ -13,6 +294,23 @@
 "sev": null,
 "themes": [],
 "first_seen": "2026-12-22T14:24:00+00:00"
+},
+{
+"id": "8e7a632bab597199",
+"title": "Centreon Web - CVE-2026-128844",
+"link": "https://esante.gouv.fr/produits-services/cybersecurite/cyberveille/alertes/centreon-web-cve-2026-128844-2026-12-22",
+"summary": "Il s'agit d'une vulnérabilité d'injection SQL stockée dans l'export du widget Host Monitoring de Centreon Web, u n utilisateur authentifié , même avec des privilèges faibles , peut li ...",
+"date": "2026-12-22T14:02:05+00:00",
+"source": "CERT Santé · Alertes",
+"kind": "alerte",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": "high",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-22T23:21:13+00:00"
 },
 {
 "id": "e65ed288ebf4c503",
@@ -183,6 +481,25 @@
 "first_seen": "2026-12-22T14:24:00+00:00"
 },
 {
+"id": "cf9436cdbd7c1766",
+"title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+"link": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+"summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-138442 ServiceNow AI Platform Unsafe Reflection Vulnerability CVE-2026-145459 Apple iOS and iPadOS SQL Injection Vulnerability These ty…",
+"date": "2026-12-22T12:00:00+00:00",
+"source": "CISA · Advisories",
+"kind": "avis",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia",
+"exploit",
+"vuln"
+],
+"first_seen": "2026-12-22T23:21:13+00:00"
+},
+{
 "id": "cfa918e76a2e362c",
 "title": "British tax agency rejects hack ‘cover-up’ claims after 8.5 million people’s data stolen",
 "link": "https://therecord.media/hmrc-denies-cover-up-amid-breach-criticism",
@@ -196,6 +513,21 @@
 "sev": null,
 "themes": [],
 "first_seen": "2026-12-22T14:24:00+00:00"
+},
+{
+"id": "dc204d6e32230b17",
+"title": "Sur la route des fêtes avec Android Auto : 4 réglages indispensables à activer avant le départ",
+"link": "https://www.zdnet.fr/pratique/sur-la-route-des-fetes-avec-android-auto-4-reglages-indispensables-a-activer-avant-le-depart-509649.htm#xtor=RSS-1",
+"summary": "Entre les centaines de kilomètres d'autoroute pour rejoindre la famille à Noël, la météo hivernale et l'excitation des enfants à l'arrière, la route des vacances demande toute votre attention. Avant de boucler les valises — ou en configurant le smartphone d'un proche avant son tr…",
+"date": "2026-12-22T11:12:39+00:00",
+"source": "ZDNet.fr",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-22T23:21:13+00:00"
 },
 {
 "id": "5c9dde347603a288",
@@ -248,6 +580,23 @@
 "vuln"
 ],
 "first_seen": "2026-12-22T14:24:00+00:00"
+},
+{
+"id": "4412ae2a6db2ea69",
+"title": "Contrôle de l’IA : les USA adoptent une loi à la sévérité inédite",
+"link": "https://www.lemagit.fr/actualites/366656193/Controle-de-lIA-les-USA-adoptent-une-loi-a-la-severite-inedite",
+"summary": "Pour mieux se protéger contre le détournement des technologies d’IA par la Chine, la loi Exports Controls Modernization Act interdit l’export de GPU aux adversaires, les équipe de mouchards pour savoir ce que les clients en font et sanctionne ceux qui s’inspirent des IA américain…",
+"date": "2026-12-22T09:23:00+00:00",
+"source": "LeMagIT",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-22T23:21:13+00:00"
 },
 {
 "id": "176dab75a0330437",
@@ -333,6 +682,21 @@
 "ransomware"
 ],
 "first_seen": "2026-12-22T14:24:00+00:00"
+},
+{
+"id": "bd111613aa7200e6",
+"title": "Nathalie Granier, Login Sécurité : Cybersécurité : protéger les systèmes ne suffit plus, il faut protéger ceux qui les défendent",
+"link": "https://www.zdnet.fr/tribune/nathalie-granier-login-securite-cybersecurite-proteger-les-systemes-ne-suffit-plus-il-faut-proteger-ceux-qui-les-defendent-509993.htm#xtor=RSS-1",
+"summary": "Tant que le sous-effectif des équipes de sécurité reste un simple sujet RH, il échappe aux grilles de risque cyber. Nathalie Granier, psychologue spécialisée en psychologie sociale et cognitive chez Login Sécurité (groupe Constellation), explique pourquoi la fatigue des défenseur…",
+"date": "2026-12-22T05:12:18+00:00",
+"source": "ZDNet.fr",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-22T23:21:13+00:00"
 },
 {
 "id": "3511bf5ff63e2247",
@@ -558,7 +922,7 @@
 },
 {
 "id": "7189ad1ce0ac66de",
-"title": "Attaques agentiques : l’une des meilleurs parades, la coupure",
+"title": "Attaques agentiques : l’une des meilleures parades, la coupure",
 "link": "https://www.zdnet.fr/actualites/attaques-agentiques-lune-des-meilleurs-parades-la-coupure-510762.htm#xtor=RSS-1",
 "summary": "Face aux cyberattaques dopées à l’IA comme Artex ou la faille NemesIIS, l’Anssi et le C4 recommandent désormais l’isolation sans délai d’internet.",
 "date": "2026-12-22T02:12:20+00:00",
@@ -608,6 +972,119 @@
 "sante"
 ],
 "first_seen": "2026-12-22T14:24:00+00:00"
+},
+{
+"id": "4cc719b5e6af1bc6",
+"title": "Vulnérabilité dans PingIdentity PingAM (22 décembre 2026)",
+"link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1747/",
+"summary": "Une vulnérabilité a été découverte dans PingIdentity PingAM. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
+"date": "2026-12-22T00:00:00+00:00",
+"source": "CERT-FR · Avis",
+"kind": "avis",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": null,
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-22T23:21:13+00:00"
+},
+{
+"id": "5dc8da2570902f72",
+"title": "Multiples vulnérabilités dans les produits Apple (22 décembre 2026)",
+"link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1748/",
+"summary": "De multiples vulnérabilités ont été découvertes dans les produits Apple. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance et une atteinte à la confidentialité des données.",
+"date": "2026-12-22T00:00:00+00:00",
+"source": "CERT-FR · Avis",
+"kind": "avis",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": "high",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-22T23:21:13+00:00"
+},
+{
+"id": "53df8a037f8e24ea",
+"title": "Vulnérabilité dans les produits Vitejs (22 décembre 2026)",
+"link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1749/",
+"summary": "Une vulnérabilité a été découverte dans les produits Vitejs. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
+"date": "2026-12-22T00:00:00+00:00",
+"source": "CERT-FR · Avis",
+"kind": "avis",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": "high",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-22T23:21:13+00:00"
+},
+{
+"id": "1ea800cec1cbd5d2",
+"title": "Vulnérabilité dans les produits Carel (22 décembre 2026)",
+"link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1750/",
+"summary": "Une vulnérabilité a été découverte dans les produits Carel. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
+"date": "2026-12-22T00:00:00+00:00",
+"source": "CERT-FR · Avis",
+"kind": "avis",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": null,
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-22T23:21:13+00:00"
+},
+{
+"id": "a2fca6306a2cc73f",
+"title": "CVE-2026-138442 — ServiceNow ServiceNow AI Platform : ServiceNow AI Platform Unsafe Reflection Vulnerability",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442",
+"summary": "ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary code on an affected instance.",
+"date": "2026-12-22T00:00:00+00:00",
+"source": "CISA · KEV (vulnérabilités exploitées)",
+"kind": "kev",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"extra": {
+"due": "2026-12-25",
+"ransomware": false
+},
+"sev": "high",
+"themes": [
+"ia",
+"vuln",
+"exploit"
+],
+"first_seen": "2026-12-22T23:21:13+00:00"
+},
+{
+"id": "0ff0dfd28c7928c0",
+"title": "CVE-2026-145459 — Apple iOS and iPadOS : Apple iOS and iPadOS SQL Injection Vulnerability",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145459",
+"summary": "Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execution.",
+"date": "2026-12-22T00:00:00+00:00",
+"source": "CISA · KEV (vulnérabilités exploitées)",
+"kind": "kev",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"extra": {
+"due": "2026-12-25",
+"ransomware": false
+},
+"sev": "high",
+"themes": [
+"vuln",
+"exploit"
+],
+"first_seen": "2026-12-22T23:21:13+00:00"
 },
 {
 "id": "3b27e6fce4fea946",
@@ -2394,6 +2871,23 @@
 "first_seen": "2026-12-18T22:13:04+00:00"
 },
 {
+"id": "815de9216eea6164",
+"title": "CVE-2026-155111",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155111",
+"summary": "A vulnerability in the Audio, Web and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker to execute pre-staged malicious content due to an insecure web server configuration. A successful exploit could allow the at…",
+"date": "2026-12-18T16:18:15.587000+00:00",
+"source": "NVD · CVE critiques",
+"kind": "cve",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": 9.8,
+"sev": "crit",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-22T23:21:13+00:00"
+},
+{
 "id": "06abf141283e1d31",
 "title": "Oracle Database Server - CVE-2026-127507",
 "link": "https://esante.gouv.fr/produits-services/cybersecurite/cyberveille/alertes/oracle-database-server-cve-2026-127507-2026-12-18-0",
@@ -2546,6 +3040,23 @@
 "first_seen": "2026-12-18T22:13:04+00:00"
 },
 {
+"id": "3b9021e642862488",
+"title": "CVE-2026-155680",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155680",
+"summary": "GuruxDLMS.c before 9.0.2608.1701 contains an out-of-bounds write vulnerability in apdu_parsePDU() that allows remote unauthenticated attackers to overflow the 8-byte sourceSystemTitle field via unciphered AARQ requests. Attackers can send a crafted AARQ with an oversized calling-…",
+"date": "2026-12-18T14:18:14.940000+00:00",
+"source": "NVD · CVE critiques",
+"kind": "cve",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": 9.1,
+"sev": "crit",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-22T23:21:13+00:00"
+},
+{
 "id": "311a97729d22a25e",
 "title": "L'Anap publie un guide sur la gestion des systèmes d'information dans le médico-social",
 "link": "https://www.ticsante.com/Story?Id=8578",
@@ -2576,6 +3087,23 @@
 "sev": null,
 "themes": [],
 "first_seen": "2026-12-18T22:13:04+00:00"
+},
+{
+"id": "f8e3537e13af10f7",
+"title": "CVE-2026-155597",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155597",
+"summary": "ZITADEL from 4.15.2 before 4.20.8 contains a privilege escalation vulnerability that allows organization administrators to impersonate users in other organizations by creating service users with a chosen existing user ID. Attackers can supply a victim's userId via the Management…",
+"date": "2026-12-18T13:18:00.193000+00:00",
+"source": "NVD · CVE critiques",
+"kind": "cve",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": 9.6,
+"sev": "crit",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-22T23:21:13+00:00"
 },
 {
 "id": "b3e22a3f5f81386e",
@@ -2716,6 +3244,23 @@
 "vuln"
 ],
 "first_seen": "2026-12-18T13:03:34+00:00"
+},
+{
+"id": "5dc4f5242bc4dff4",
+"title": "CVE-2026-155295",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155295",
+"summary": "A security vulnerability has been detected in TOTOLINK X6000R 9.4.0cu.1640_B20260528. Impacted is the function getVpnAccountCfg/setVpnAccountCfg/delVpnAccountCfg of the component shttpd. The manipulation leads to missing authentication. It is possible to initiate the attack remot…",
+"date": "2026-12-18T11:17:57.683000+00:00",
+"source": "NVD · CVE critiques",
+"kind": "cve",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": 10.0,
+"sev": "crit",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-22T23:21:13+00:00"
 },
 {
 "id": "69b00ae56f196a1f",
@@ -3141,6 +3686,23 @@
 "first_seen": "2026-12-18T22:13:04+00:00"
 },
 {
+"id": "534a0d8df1e1aa33",
+"title": "CVE-2026-155181",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155181",
+"summary": "A vulnerability was identified in DrayTek Vigor2960 1.5.1.6. Impacted is the function doAPMUpload of the file mainfunction.cgi of the component apmupload Handler. The manipulation leads to command injection. Remote exploitation of the attack is possible. The exploit is publicly a…",
+"date": "2026-12-18T01:17:50.880000+00:00",
+"source": "NVD · CVE critiques",
+"kind": "cve",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": 9.9,
+"sev": "crit",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-22T23:21:13+00:00"
+},
+{
 "id": "9573f03c572541f1",
 "title": "Vulnérabilité dans Sonicwall Secure Mobile Access 1000 (18 décembre 2026)",
 "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-024/",
@@ -3242,7 +3804,7 @@
 "id": "d432fb95e3a0fa74",
 "title": "CVE-2026-152070 — Acronis Acronis Backup : Acronis Backup Improper Authorization Vulnerability",
 "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152070",
-"summary": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collectioon that allows for local privilege escalation.",
+"summary": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collection that allows for local privilege escalation.",
 "date": "2026-12-18T00:00:00+00:00",
 "source": "CISA · KEV (vulnérabilités exploitées)",
 "kind": "kev",
@@ -3648,6 +4210,24 @@
 "first_seen": "2026-12-17T22:17:26+00:00"
 },
 {
+"id": "03da5e1a82be732c",
+"title": "CVE-2026-138442",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442",
+"summary": "ServiceNow has remediated a sandbox escape security issue that was identified in the ServiceNow AI Platform. This issue could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code on the affected instance. ServiceNow deployed an update to…",
+"date": "2026-12-17T20:18:10.357000+00:00",
+"source": "NVD · CVE critiques",
+"kind": "cve",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": 10.0,
+"sev": "crit",
+"themes": [
+"ia",
+"vuln"
+],
+"first_seen": "2026-12-22T23:21:13+00:00"
+},
+{
 "id": "abc6c2fe5d52cfc4",
 "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
 "link": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
@@ -3693,6 +4273,23 @@
 "sev": null,
 "themes": [],
 "first_seen": "2026-12-17T22:17:26+00:00"
+},
+{
+"id": "3b7e436e1f2a784a",
+"title": "CVE-2022-51036",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2022-51036",
+"summary": "Landray OA contains an unauthenticated remote code execution vulnerability in the /data/sys-common/treexml.tmpl endpoint. The endpoint accepts an s_bean parameter that selects a server-side bean without requiring authentication. When s_bean is set to ruleFormulaValidate, the scri…",
+"date": "2026-12-17T19:17:48.820000+00:00",
+"source": "NVD · CVE critiques",
+"kind": "cve",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": 9.8,
+"sev": "crit",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-22T23:21:13+00:00"
 },
 {
 "id": "dc804eb1f524e344",
@@ -3794,6 +4391,23 @@
 "first_seen": "2026-12-17T22:17:26+00:00"
 },
 {
+"id": "549ea2e5d4c9fd71",
+"title": "CVE-2026-133146",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146",
+"summary": "An improper validation vulnerability exists within default, unhardened self-hosted platform deployments of PingAM (including deployments where PingIDM is configured for user management, as well as ForgeOps deployments) when self-service registration journeys are exposed in the to…",
+"date": "2026-12-17T16:18:20.400000+00:00",
+"source": "NVD · CVE critiques",
+"kind": "cve",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": 9.8,
+"sev": "crit",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-22T23:21:13+00:00"
+},
+{
 "id": "8172d18743d387c4",
 "title": "Pare-feu Cisco : le CERT-FR alerte sur une vulnérabilité critique activement exploitée",
 "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/pare-feu-cisco-le-cert-fr-alerte-sur-une-vulnerabilite-critique-activement-exploitee",
@@ -3845,6 +4459,57 @@
 "ia"
 ],
 "first_seen": "2026-12-17T22:17:26+00:00"
+},
+{
+"id": "871c4177ca41f851",
+"title": "CVE-2026-154860",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-154860",
+"summary": "A vulnerability was found in BiJetSoft BIOS Report 6.1 B20240815/7.0 B20260212. Impacted is an unknown function of the file bios/platform/common/f/u.class of the component Authentication Remember-Me Cookie Handler. The manipulation results in use of hard-coded cryptographic key .…",
+"date": "2026-12-17T15:26:08.953000+00:00",
+"source": "NVD · CVE critiques",
+"kind": "cve",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": 10.0,
+"sev": "crit",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-22T23:21:13+00:00"
+},
+{
+"id": "da310e4a3b380614",
+"title": "CVE-2026-154827",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-154827",
+"summary": "Monoscope before 0.6.32 contains an SQL injection vulnerability in the unauthenticated GET /chart_data_shot endpoint that allows remote attackers to run arbitrary SQL via the query_sql parameter. Attackers can supply crafted SQL that executes unparameterized without project_id sc…",
+"date": "2026-12-17T15:26:04.833000+00:00",
+"source": "NVD · CVE critiques",
+"kind": "cve",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": 9.8,
+"sev": "crit",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-22T23:21:13+00:00"
+},
+{
+"id": "a53b35d62f061789",
+"title": "CVE-2026-154822",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-154822",
+"summary": "MintHCM before 4.3.6 contains a weak password recovery vulnerability in AuthController::resetForgetPassword() that allows unauthenticated attackers to reset any account password by supplying an unrelated valid token. Attackers can request a reset token for their own account, then…",
+"date": "2026-12-17T15:26:01.853000+00:00",
+"source": "NVD · CVE critiques",
+"kind": "cve",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": 9.8,
+"sev": "crit",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-22T23:21:13+00:00"
 },
 {
 "id": "7a113ba537040d14",
