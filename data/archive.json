@@ -1,5 +1,615 @@
 [
 {
+"id": "57db85a035fa33df",
+"title": "Suspected cyberattack disrupts major Russian pharmacy chains",
+"link": "https://therecord.media/russia-pharmacies-cyberattack-outage",
+"summary": "Four major Russian pharmacy chains have suspended operations following a suspected cyberattack, leaving customers in Moscow and St. Petersburg unable to purchase medications at affected stores or place orders online.",
+"date": "2026-12-22T14:15:00+00:00",
+"source": "The Record",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-22T14:24:00+00:00"
+},
+{
+"id": "e65ed288ebf4c503",
+"title": "L'entrepôt de données de santé de Vivalto autorisé par la Cnil",
+"link": "https://www.ticsante.com/Story?Id=8584",
+"summary": "Le groupe d'hospitalisation privée Vivalto Santé a reçu l'autorisation de la Commission nationale de l'informatique et des libertés (Cnil) de constituer un entrepôt de données de santé (EDS) fin octobre, a-t-il annoncé le 11 décembre.",
+"date": "2026-12-22T14:00:00+00:00",
+"source": "TICsanté",
+"kind": "media",
+"cote": "C",
+"group": "Santé numérique",
+"cvss": null,
+"sev": null,
+"themes": [
+"sante",
+"regl"
+],
+"first_seen": "2026-12-22T14:24:00+00:00"
+},
+{
+"id": "b17f2bcf883e8691",
+"title": "Android, l'IA s'invite dans les logiciels malveillants, selon Zscaler",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/android-l-ia-s-invite-dans-les-logiciels-malveillants-selon-zscaler",
+"summary": "L'IA intervient désormais à plusieurs étapes des attaques visant les smartphones Android, de la conception des malwares à leur exécution. Le rapport 2026 de ThreatLabz relève notamment une hausse de 176,5 % des activités liées aux logiciels malveillants de fraude financière, tand…",
+"date": "2026-12-22T13:55:30+00:00",
+"source": "Le Monde Informatique · Sécurité",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-22T14:24:00+00:00"
+},
+{
+"id": "0e0c2780f704892b",
+"title": "Apple iOS et iPadOS - CVE-2026-145459",
+"link": "https://esante.gouv.fr/produits-services/cybersecurite/cyberveille/alertes/apple-ios-et-ipados-cve-2026-145459-2026-12-22",
+"summary": "Il s'agit d'une vulnérabilité dans le composant MobileBackup d'iOS et d'iPadOS , qui traite les bases SQLite lors des sauvegardes. Le traitement d'une base SQLite spécialement conçue...",
+"date": "2026-12-22T13:45:16+00:00",
+"source": "CERT Santé · Alertes",
+"kind": "alerte",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": "high",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-22T14:24:00+00:00"
+},
+{
+"id": "d456bf07f5189870",
+"title": "Apache Roller - CVE-2026-134176",
+"link": "https://esante.gouv.fr/produits-services/cybersecurite/cyberveille/alertes/apache-roller-cve-2026-134176-2026-12-22",
+"summary": "Il s'agit d'une vulnérabilité d'injection de langage d'expression dans la page d'installation d'Apache Roller. Le titre de la page est pris dans la requête puis recherché comme...",
+"date": "2026-12-22T13:29:38+00:00",
+"source": "CERT Santé · Alertes",
+"kind": "alerte",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": "high",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-22T14:24:00+00:00"
+},
+{
+"id": "8ddaca1ad8b920ed",
+"title": "SafePay revendique le vol de schémas techniques et de rapports de bugs d'Apple",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/safepay-revendique-le-vol-de-schemas-techniques-et-de-rapports-de-bugs-d-apple",
+"summary": "Le groupe cybercriminel SafePay affirme détenir des documents relatifs à des produits Apple en cours de développement ainsi que plus de 5 000 enregistrements issus du système interne de suivi des anomalies du constructeur. Les éléments examinés par des chercheurs en cybersécurité…",
+"date": "2026-12-22T12:30:00+00:00",
+"source": "Le Monde Informatique · Sécurité",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-22T14:24:00+00:00"
+},
+{
+"id": "c13c539a86230e3a",
+"title": "AI agents used in hacking campaign targeting US, European defense industries",
+"link": "https://therecord.media/ai-agents-in-hacking-campaign-targeting-defense-companies",
+"summary": "In a report published Monday, cybersecurity firm Hunt.io said it had discovered evidence of an operation in which AI agents were used to identify potential victims, exploit security vulnerabilities, assess the success of attacks and determine their next steps, often without human…",
+"date": "2026-12-22T12:19:00+00:00",
+"source": "The Record",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia",
+"vuln"
+],
+"first_seen": "2026-12-22T14:24:00+00:00"
+},
+{
+"id": "34a0837d72dfcff9",
+"title": "Archetyp dark web marketplace admin gets nine years in prison",
+"link": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
+"summary": "The founder of Archetyp Market, the world's largest dark web drug marketplace before its shutdown in June 2025, was sentenced to nine years in prison in Germany on Thursday. [...]",
+"date": "2026-12-22T12:17:34+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-22T14:24:00+00:00"
+},
+{
+"id": "bafacb3262f92444",
+"title": "Apple publie iOS 27.3.1 contre une faille exploitée, les flottes MDM en alerte",
+"link": "https://www.zdnet.fr/actualites/apple-publie-ios-27-3-1-contre-une-faille-exploitee-les-flottes-mdm-en-alerte-510735.htm#xtor=RSS-1",
+"summary": "Apple a déployé en urgence iOS 27.3.1 et iPadOS 27.3.1 pour colmater la vulnérabilité CVE-2026-145459 dans MobileBackup, déjà exploitée dans une attaque ciblée. Problème pour les entreprises, les correctifs publiés pour iOS 18 et iPadOS 26 restent muets sur cette faille critique.",
+"date": "2026-12-22T12:12:07+00:00",
+"source": "ZDNet.fr",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": "crit",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-22T14:24:00+00:00"
+},
+{
+"id": "8823f98bd34d121b",
+"title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
+"link": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
+"summary": "Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its new frontier cybersecurity model. Anthropic, which unveiled Claude Opus 5.6 and Sonnet 5.6, said both models are major imp…",
+"date": "2026-12-22T12:01:04+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-22T14:24:00+00:00"
+},
+{
+"id": "1d74cd32766aafa2",
+"title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
+"link": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
+"summary": "Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview—a domain-specific large language model developed by its MopMonk AI research unit for offensive security, specifically…",
+"date": "2026-12-22T12:00:00+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-22T14:24:00+00:00"
+},
+{
+"id": "cfa918e76a2e362c",
+"title": "British tax agency rejects hack ‘cover-up’ claims after 8.5 million people’s data stolen",
+"link": "https://therecord.media/hmrc-denies-cover-up-amid-breach-criticism",
+"summary": "British lawmakers from three parties are criticizing the country’s tax agency, HM Revenue & Customs, over a 2023 hack that exposed 8.5 million people’s data and the agency’s subsequent decision not to tell them about the breach.",
+"date": "2026-12-22T11:55:00+00:00",
+"source": "The Record",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-22T14:24:00+00:00"
+},
+{
+"id": "5c9dde347603a288",
+"title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
+"link": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
+"summary": "Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region. [...]",
+"date": "2026-12-22T11:11:31+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-22T14:24:00+00:00"
+},
+{
+"id": "af0348ccfa7791f4",
+"title": "Cyberattaques agentiques : les entreprises invitées à se préparer à une déconnexion d'Internet",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-agentiques-les-entreprises-invitees-a-se-preparer-a-une-deconnexion-d-internet",
+"summary": "Face à la multiplication des compromissions de masse facilitées par l’IA agentique, les autorités françaises de cyberdéfense appellent les organisations à réduire immédiatement leur exposition à Internet. Elles préconisent également d’intégrer d’éventuelles coupures réseau aux pl…",
+"date": "2026-12-22T10:49:57+00:00",
+"source": "Le Monde Informatique · Sécurité",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-22T14:24:00+00:00"
+},
+{
+"id": "21bd7aa4c1f71130",
+"title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
+"link": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
+"summary": "Apple has released security updates to fix a high-severity zero-day flaw exploited in \"extremely sophisticated\" targeted attacks against iOS devices. [...]",
+"date": "2026-12-22T10:05:05+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": "crit",
+"themes": [
+"exploit",
+"vuln"
+],
+"first_seen": "2026-12-22T14:24:00+00:00"
+},
+{
+"id": "176dab75a0330437",
+"title": "CyberStrikeAI, le framework IA qui accélère les opérations des cybercriminels",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberstrikeai-le-framework-ia-qui-accelere-les-operations-des-cybercriminels",
+"summary": "Microsoft alerte sur l'utilisation malveillante de CyberStrikeAI, un outil de tests d'intrusion piloté par l'IA. Le framework aurait notamment été utilisé lors d'une attaque contre un fournisseur d'accès à Internet.",
+"date": "2026-12-22T09:14:46+00:00",
+"source": "Le Monde Informatique · Sécurité",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-22T14:24:00+00:00"
+},
+{
+"id": "374c35ce9eb04c1a",
+"title": "GPT-Ada : OpenAI promet un processeur et 72 % d'économie GPU... mais tout reste encore en simulation",
+"link": "https://www.zdnet.fr/actualites/openai-devoile-gpt-ada-une-ia-capable-de-concevoir-des-processeurs-510704.htm#xtor=RSS-1",
+"summary": "Avec son programme Voyager et son nouveau modèle GPT-Ada, OpenAI assure pouvoir concevoir un cœur de processeur RISC-V, sabrer la facture matérielle des GPU ou piloter 70 agents de code en deux jours. Des performances spectaculaires, mais qui reposent encore largement sur des sim…",
+"date": "2026-12-22T09:12:10+00:00",
+"source": "ZDNet.fr",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-22T14:24:00+00:00"
+},
+{
+"id": "d036d4c5678e5c39",
+"title": "US charges ShinyHunters members with operating BreachForums hacker forum",
+"link": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
+"summary": "The US Department of Justice announced charges against two French nationals for their involvement in the ShinyHunters extortion group and for operating the BreachForums cybercrime forum. [...]",
+"date": "2026-12-22T09:01:11+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ransomware"
+],
+"first_seen": "2026-12-22T14:24:00+00:00"
+},
+{
+"id": "6897a54dd161ef7d",
+"title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
+"link": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
+"summary": "OpenWrt released version 25.12.7 this week to fix a critical flaw that lets anyone able to reach a router's web interface run commands as root without logging in, the project said. The flaw is in uhttpd, the web server enabled by default alongside LuCI, the browser interface for…",
+"date": "2026-12-22T08:51:20+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": "crit",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-22T14:24:00+00:00"
+},
+{
+"id": "bc872b7ed5670ead",
+"title": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
+"link": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
+"summary": "The U.S. Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of the notorious ShinyHunters hacking and extortion group. The indictment, originally returned in December 2025, has charged Adel Zohair El Mainy (aka Yuro and YuroSH), 2…",
+"date": "2026-12-22T07:33:08+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ransomware"
+],
+"first_seen": "2026-12-22T14:24:00+00:00"
+},
+{
+"id": "3511bf5ff63e2247",
+"title": "Large Language Model Companion for Real-Time Transmission System Security Management",
+"link": "https://arxiv.org/abs/2612.31447",
+"summary": "arXiv:2612.31447v1 Announce Type: new Abstract: Transmission system operators receive a continuous flow of information about the system and must ensure its secure operation. In practice, they have access to many computational tools to address security questions. They must decide…",
+"date": "2026-12-22T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-22T14:24:00+00:00"
+},
+{
+"id": "32c1c0464f3c92fb",
+"title": "When Secrets Reveal Themselves: Vulnerabilities of Covariant Transformations in Private LLM Inference and a Low-rank Remedy",
+"link": "https://arxiv.org/abs/2612.31451",
+"summary": "arXiv:2612.31451v1 Announce Type: new Abstract: Covariant transformations provide an efficient approach to privacy-preserving large language model (LLM) inference by applying secret transformations to private inputs and intermediate representations for privacy protection, while c…",
+"date": "2026-12-22T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia",
+"vuln"
+],
+"first_seen": "2026-12-22T14:24:00+00:00"
+},
+{
+"id": "57a37b104e80be45",
+"title": "Holding the Ground: Context-Grounded, Closed-Loop LLM Orchestration of Endpoint Security Through AI-Free Agents",
+"link": "https://arxiv.org/abs/2612.31458",
+"summary": "arXiv:2612.31458v1 Announce Type: new Abstract: Attackers now use large language models (LLMs) to plan intrusions and to generate commands at run time; one model provider reported a campaign in which, by its estimate, the model performed most of the operational work. After landin…",
+"date": "2026-12-22T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-22T14:24:00+00:00"
+},
+{
+"id": "10ffa49ed226d06f",
+"title": "From Prompts to Payloads: The Evolution of LLM-Powered Offensive Cyber Operations",
+"link": "https://arxiv.org/abs/2612.31460",
+"summary": "arXiv:2612.31460v1 Announce Type: new Abstract: Large Language Models (LLMs) are increasingly being integrated into offensive cyber operations, shifting from offline productivity assistants to autonomous agents. While industry reports document isolated campaigns and academic rese…",
+"date": "2026-12-22T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-22T14:24:00+00:00"
+},
+{
+"id": "84b66c83dbcda5cd",
+"title": "PICLAlign: Safety Alignment for Parametric In-Context Learning",
+"link": "https://arxiv.org/abs/2612.31772",
+"summary": "arXiv:2612.31772v1 Announce Type: new Abstract: Parametric in-context learning (PICL) reduces the inference costs of in-context learning (ICL) by using a trained hypernetwork to convert document contexts into reusable LoRA adapters. Despite their promising results, across three P…",
+"date": "2026-12-22T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-22T14:24:00+00:00"
+},
+{
+"id": "102544e18e7ee533",
+"title": "LegoMark: Efficient and Traceable Black-Box Watermarks for Federated Fine-Tuning",
+"link": "https://arxiv.org/abs/2612.31984",
+"summary": "arXiv:2612.31984v1 Announce Type: new Abstract: Federated fine-tuning (FFT) enables clients to collaboratively adapt a large language model to downstream tasks without sharing their local data, but clients may redistribute the trained adapters without authorization. Existing trac…",
+"date": "2026-12-22T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-22T14:24:00+00:00"
+},
+{
+"id": "2135a2604b5f59bf",
+"title": "Delay, Detect, or Mislead? What Cyber Deception Does to Attacks by LLM Agents",
+"link": "https://arxiv.org/abs/2612.32096",
+"summary": "arXiv:2612.32096v1 Announce Type: new Abstract: Large language model (LLM) agents can now carry out cyber attacks autonomously. Cyber deception, which plants decoys on the target, has been proposed to delay, detect, and mislead them. Prior studies use decoys that are the same on…",
+"date": "2026-12-22T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-22T14:24:00+00:00"
+},
+{
+"id": "b515498cb9f2209c",
+"title": "Surrogate-Based Protection Against System Prompt Leakage in Third-Party LLM Services",
+"link": "https://arxiv.org/abs/2612.32338",
+"summary": "arXiv:2612.32338v1 Announce Type: new Abstract: System prompts play a critical role in guiding the behavior of large language models (LLMs), yet they remain highly vulnerable to prompt leakage attacks that attempt to extract hidden instructions. Existing defense methods, such as…",
+"date": "2026-12-22T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-22T14:24:00+00:00"
+},
+{
+"id": "5499258ad30c342a",
+"title": "Sniffing Large Language Models Over the Air",
+"link": "https://arxiv.org/abs/2612.32380",
+"summary": "arXiv:2612.32380v1 Announce Type: new Abstract: Recent works show that packet sizes and timing can reveal parts of a large language model (LLM) response or the topic of a conversation, even when the traffic is encrypted. Existing attacks operate on IP packets, on TLS records, or…",
+"date": "2026-12-22T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-22T14:24:00+00:00"
+},
+{
+"id": "4b826c088ffbffed",
+"title": "Verifiable Sampling for Large Language Models",
+"link": "https://arxiv.org/abs/2612.32467",
+"summary": "arXiv:2612.32467v1 Announce Type: new Abstract: We study how a third party can verify that an output of a large language model (LLM) was sampled without bias from the model and decoding settings to which it is attributed. This claim underlies benchmark scores, reinforcement-learn…",
+"date": "2026-12-22T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-22T14:24:00+00:00"
+},
+{
+"id": "faf1780da4d82ad2",
+"title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+"link": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+"summary": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts MobileBackup and could allow arbitrary code execution when p…",
+"date": "2026-12-22T02:39:40+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": 7.0,
+"sev": "high",
+"themes": [
+"exploit",
+"vuln"
+],
+"first_seen": "2026-12-22T14:24:00+00:00"
+},
+{
+"id": "abccb1d5f0ad87de",
+"title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
+"link": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+"summary": "Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants since December 19, 2026. The campaign is being tracked by the tech giant under the…",
+"date": "2026-12-22T02:28:11+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia",
+"identite"
+],
+"first_seen": "2026-12-22T14:24:00+00:00"
+},
+{
+"id": "42169fa881ffab7e",
+"title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
+"link": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
+"summary": "Marketing automation platform Click (formerly ClickDimensions) has taken its service offline amid reports of \"unauthorized abuse\" of customer application secrets. \"As a precautionary measure, we have temporarily taken our platform offline while our technical teams investigate and…",
+"date": "2026-12-22T02:26:28+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-22T14:24:00+00:00"
+},
+{
+"id": "7189ad1ce0ac66de",
+"title": "Attaques agentiques : l’une des meilleurs parades, la coupure",
+"link": "https://www.zdnet.fr/actualites/attaques-agentiques-lune-des-meilleurs-parades-la-coupure-510762.htm#xtor=RSS-1",
+"summary": "Face aux cyberattaques dopées à l’IA comme Artex ou la faille NemesIIS, l’Anssi et le C4 recommandent désormais l’isolation sans délai d’internet.",
+"date": "2026-12-22T02:12:20+00:00",
+"source": "ZDNet.fr",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia",
+"vuln",
+"regl"
+],
+"first_seen": "2026-12-22T14:24:00+00:00"
+},
+{
+"id": "9643fec95523c772",
+"title": "Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX",
+"link": "https://www.microsoft.com/en-us/security/blog/2026/12/21/meeting-the-pace-of-ai-powered-attacks-new-agentic-defenses-against-artex/",
+"summary": "Learn how Microsoft Perception and Defender help you counter agentic attacks like ARTEX, from web app pen testing to automated incident remediation. The post Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX appeared first on Microsoft Security Blog .",
+"date": "2026-12-22T02:00:00+00:00",
+"source": "Microsoft Security Blog",
+"kind": "cti",
+"cote": "B",
+"group": "Éditeurs",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-22T14:24:00+00:00"
+},
+{
+"id": "ca68fba213ad7b00",
+"title": "SI-Samu : 28 centres équipés, cap sur plus de 50 d'ici fin 2028",
+"link": "https://dsih.fr/articles/6518/si-samu-28-centres-equipes-cap-sur-plus-de-50-dici-fin-2028",
+"summary": "Avec le raccordement du CHU de Nice, le programme SI-Samu dépasse son objectif de déploiement pour 2026. À Nantes, Nice et au Mans, les récents chantiers illustrent les transformations engagées dans les centres de régulation médicale, entre renouvellement des infrastructures, mig…",
+"date": "2026-12-22T00:00:00+00:00",
+"source": "DSIH",
+"kind": "media",
+"cote": "C",
+"group": "Santé numérique",
+"cvss": null,
+"sev": null,
+"themes": [
+"sante"
+],
+"first_seen": "2026-12-22T14:24:00+00:00"
+},
+{
 "id": "3b27e6fce4fea946",
 "title": "Yazio data breach exposes personal data of 26.5 million users",
 "link": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
@@ -541,7 +1151,7 @@
 },
 {
 "id": "e28c0645ad000947",
-"title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+"title": "Over 9,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
 "link": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
 "summary": "Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today. The campaign is built to install an information stealer on Windows machines, and it pushed the site's rankings up b…",
 "date": "2026-12-21T12:29:54+00:00",
@@ -3235,6 +3845,23 @@
 "ia"
 ],
 "first_seen": "2026-12-17T22:17:26+00:00"
+},
+{
+"id": "7a113ba537040d14",
+"title": "CVE-2026-154719",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-154719",
+"summary": "@remix-run/data-table before 1.1.0 contains a sql injection vulnerability in the sql tagged-template helper that treats any object with text and values properties as a trusted SQL fragment. Unauthenticated attackers can send a crafted JSON request body that is interpolated into s…",
+"date": "2026-12-17T15:25:46.013000+00:00",
+"source": "NVD · CVE critiques",
+"kind": "cve",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": 9.8,
+"sev": "crit",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-22T14:24:00+00:00"
 },
 {
 "id": "0a2deefea7204723",
