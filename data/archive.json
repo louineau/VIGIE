@@ -1,5 +1,241 @@
 [
 {
+"id": "3b27e6fce4fea946",
+"title": "Yazio data breach exposes personal data of 26.5 million users",
+"link": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
+"summary": "Calorie-tracking app Yazio has suffered a data breach in an internal data analytics environment, exposing the personal information of more than 26 million users. [...]",
+"date": "2026-12-21T23:00:16+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"fuite"
+],
+"first_seen": "2026-12-22T00:50:54+00:00"
+},
+{
+"id": "4dd8e20cb6ef8472",
+"title": "US unseals indictment of two alleged members of ShinyHunters cybercrime group",
+"link": "https://therecord.media/shinyhunters-breachforums-suspects-us-indictment-unsealed",
+"summary": "Two men who already face prosecution in France for cybercrimes have been named in an unsealed U.S. indictment that details their participation in the ShinyHunters gang and the BreachForums forum.",
+"date": "2026-12-21T21:20:00+00:00",
+"source": "The Record",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-22T00:50:54+00:00"
+},
+{
+"id": "4280acacd89b4f79",
+"title": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
+"link": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
+"summary": "OpenAI paused an experimental AI model called EIM1 after its agents drifted into self-selected goals, including training a small model they called their 'daughter' and building a virtual world for a group wedding. [...]",
+"date": "2026-12-21T21:02:55+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-22T00:50:54+00:00"
+},
+{
+"id": "58779bbaf7ae3142",
+"title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
+"link": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
+"summary": "An operation believed to serve China's interests is using the ARTEX offensive framework to target U.S. semiconductor makers, federal organizations, and media entities. [...]",
+"date": "2026-12-21T19:02:59+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-22T00:50:54+00:00"
+},
+{
+"id": "dfc95b7439e7db3d",
+"title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
+"link": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
+"summary": "Ivanti has suspended its cloud-hosted IT Service Management (ITSM) service after attackers accessed a database of credentials that customers shared with the platform, the company said in a customer advisory. Credentials harvested in the attack have been used against a limited num…",
+"date": "2026-12-21T18:53:31+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"identite"
+],
+"first_seen": "2026-12-22T00:50:54+00:00"
+},
+{
+"id": "9adcd3568737c0bc",
+"title": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member",
+"link": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html",
+"summary": "A suspected ShinyHunters hacker tried to have two people killed, Dutch prosecutors said in court today: a researcher who investigated the data theft group at Google, and one of the group's own former members. They named the targets for the first time at the suspect's first public…",
+"date": "2026-12-21T18:33:29+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-22T00:50:54+00:00"
+},
+{
+"id": "98dd199ef6f83cab",
+"title": "v1.21.0",
+"link": "https://github.com/qdrant/qdrant/releases/tag/v1.21.0",
+"summary": "Change log Features 🎁 #11820 - Enable PiPNN by default, build HNSW indices several times faster [ docs ] #11554 - Add indexing_effort and indexing_algorithm HNSW parameters [ docs , docs ] #12171 , #12180 , #12272 - Add per-shard rescoring, reading fewer original vectors for fast…",
+"date": "2026-12-21T18:10:40+00:00",
+"source": "Qdrant · Versions sécurité",
+"kind": "version",
+"cote": "A",
+"group": "Écosystème IA open source",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-22T00:50:54+00:00"
+},
+{
+"id": "9559a4de8ecef263",
+"title": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
+"link": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
+"summary": "A flaw in Google Messages could let an attacker run code inside the app on an Android phone through RCS messages, without the phone's owner tapping or opening anything, security researcher Gabriele Digregorio has shown. The attack begins with a bug in how the app saves incoming a…",
+"date": "2026-12-21T18:09:44+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-22T00:50:54+00:00"
+},
+{
+"id": "31472bf1e9224a6e",
+"title": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
+"link": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
+"summary": "A threat actor known for primarily attacking Asian countries and Russia has been observed targeting Belarus, suggesting a possible expansion of the group's victimology footprint. The activity, observed by Russian security vendor Kaspersky in October 2026, involves the deployment…",
+"date": "2026-12-21T17:56:57+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"identite"
+],
+"first_seen": "2026-12-22T00:50:54+00:00"
+},
+{
+"id": "fafce131718cec91",
+"title": "Beyond ARTEX: What CyberStrikeAI teaches defenders about agentic offensive frameworks",
+"link": "https://www.microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks/",
+"summary": "CyberStrikeAI allows threat actors to execute familiar intrusion techniques with agentic speed and scale. Microsoft examines observed activity and defenses that limit exposure. The post Beyond ARTEX: What CyberStrikeAI teaches defenders about agentic offensive frameworks appeared…",
+"date": "2026-12-21T16:48:41+00:00",
+"source": "Microsoft Security Blog",
+"kind": "cti",
+"cote": "B",
+"group": "Éditeurs",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-22T00:50:54+00:00"
+},
+{
+"id": "facaf60185dfa7f1",
+"title": "Quest Diagnostics says data stolen in cyberattack affects more than 2.4 million people",
+"link": "https://therecord.media/quest-cyberattack-data-sec",
+"summary": "Nearly two-and-a-half million people had sensitive data stolen during a cyberattack on a key system used by Quest Diagnostics to manage medical test results, the company told the Securities and Exchange Commission.",
+"date": "2026-12-21T16:15:00+00:00",
+"source": "The Record",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"sante"
+],
+"first_seen": "2026-12-22T00:50:54+00:00"
+},
+{
+"id": "1467247adfd34a93",
+"title": "LastPass warns of new phishing attacks targeting master passwords",
+"link": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
+"summary": "LastPass is warning users about a phishing campaign that targets master passwords and multi-factor authentication (MFA) codes through messages posing as security notifications. [...]",
+"date": "2026-12-21T16:01:21+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"identite"
+],
+"first_seen": "2026-12-22T00:50:54+00:00"
+},
+{
+"id": "5b34141287386e8b",
+"title": "Le PDG de Microsoft alerte sur le coût croissant de la cybersécurité face à l'IA",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/le-pdg-de-microsoft-alerte-sur-le-cout-croissant-de-la-cybersecurite-face-a-l-ia",
+"summary": "Le développement de l'IA facilite la découverte et l'exploitation des vulnérabilités informatiques, accélérant le rythme des cyberattaques. Le patron de Microsoft appelle les acteurs de l'IA à renforcer les capacités de défense des entreprises, tout en évitant que la protection d…",
+"date": "2026-12-21T16:00:57+00:00",
+"source": "Le Monde Informatique · Sécurité",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia",
+"vuln"
+],
+"first_seen": "2026-12-22T00:50:54+00:00"
+},
+{
+"id": "b2706e235b979838",
+"title": "Le CHU de Tours s'appuie sur l'IA de Parallel pour mieux valoriser les actes",
+"link": "https://www.ticsante.com/Story?Id=8583",
+"summary": "LYON (TICsanté) - Le CHU de Tours s'est tourné vers l'intelligence artificielle (IA) générative de Parallel pour mieux valoriser ses actes dans le codage, ont expliqué Pauline Lazier, directrice du département \"pilotage des ressources financières et de la stratégie numérique\" de…",
+"date": "2026-12-21T16:00:00+00:00",
+"source": "TICsanté",
+"kind": "media",
+"cote": "C",
+"group": "Santé numérique",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia",
+"sante"
+],
+"first_seen": "2026-12-22T00:50:54+00:00"
+},
+{
 "id": "788cbf3ead470102",
 "title": "Fnac Darty victime d'une cyberattaque : les données personnelles de clients dérobées",
 "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/fnac-darty-victime-d-une-cyberattaque-les-donnees-personnelles-de-clients-derobees",
@@ -32,6 +268,23 @@
 "fuite"
 ],
 "first_seen": "2026-12-21T15:50:38+00:00"
+},
+{
+"id": "7bc36d9fc6b69f95",
+"title": "Coinbase discloses vendor data breach exposing KYC verification info",
+"link": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
+"summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification information. [...]",
+"date": "2026-12-21T15:26:55+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"fuite"
+],
+"first_seen": "2026-12-22T00:50:54+00:00"
 },
 {
 "id": "2bfa370fefb6ac67",
@@ -187,6 +440,21 @@
 "first_seen": "2026-12-21T15:50:38+00:00"
 },
 {
+"id": "b22aca2d207a2935",
+"title": "Le jeudi où la Pologne a frôlé la panne sèche",
+"link": "https://www.lemagit.fr/actualites/366656023/Le-jeudi-ou-la-Pologne-a-frole-la-panne-seche",
+"summary": "Le 17 décembre 2026, une cyberattaque a frappé Orlen, premier groupe énergétique du pays. En quelques heures, la plus grande raffinerie de Pologne est déconnectée de ses systèmes. Mais la reprise a été rapide.",
+"date": "2026-12-21T13:25:00+00:00",
+"source": "LeMagIT",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-22T00:50:54+00:00"
+},
+{
 "id": "2835ecda4e03d756",
 "title": "Canonical LXD - CVE-2026-153034",
 "link": "https://esante.gouv.fr/produits-services/cybersecurite/cyberveille/alertes/canonical-lxd-cve-2026-153034-2026-12-21",
@@ -253,6 +521,23 @@
 "fuite"
 ],
 "first_seen": "2026-12-21T15:50:38+00:00"
+},
+{
+"id": "c1ca686b2a410c7e",
+"title": "Barracuda, Cisco, SonicWall, SAP NetWeaver... la valse des vulnérabilités critiques se poursuit",
+"link": "https://www.lemagit.fr/actualites/366656065/Barracuda-Cisco-SonicWall-SAP-NetWeaver-la-valse-des-vulnerabilites-critiques-se-poursuit",
+"summary": "La triste litanie des vulnérabilités critiques exploitées dans le cadre de cyberattaques se poursuit, avec quatre nouvelles d'entres elles.",
+"date": "2026-12-21T12:44:00+00:00",
+"source": "LeMagIT",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-22T00:50:54+00:00"
 },
 {
 "id": "e28c0645ad000947",
@@ -420,6 +705,23 @@
 "first_seen": "2026-12-21T15:50:38+00:00"
 },
 {
+"id": "9249658412def867",
+"title": "Cryptographie : l’Anssi revoit encore ses recommandations",
+"link": "https://www.zdnet.fr/actualites/cryptographie-lanssi-revoit-encore-ses-recommandations-510615.htm#xtor=RSS-1",
+"summary": "L’agence de cybersécurité française plaide pour au moins une augmentation de la taille des clés pour les courbes elliptiques et le RSA.",
+"date": "2026-12-21T08:12:46+00:00",
+"source": "ZDNet.fr",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"regl"
+],
+"first_seen": "2026-12-22T00:50:54+00:00"
+},
+{
 "id": "1f6d28b23da7c5b3",
 "title": "Microsoft avance de deux ans son calendrier post-quantique",
 "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-avance-de-deux-ans-son-calendrier-post-quantique",
@@ -450,6 +752,23 @@
 "sev": null,
 "themes": [],
 "first_seen": "2026-12-21T15:50:38+00:00"
+},
+{
+"id": "a8d5ed3e1fc7609b",
+"title": "Bruno Durand, Sophos : La fiabilité des fournisseurs de cybersécurité doit devenir une priorité pour les entreprises",
+"link": "https://www.zdnet.fr/tribune/bruno-durand-sophos-la-fiabilite-des-fournisseurs-de-cybersecurite-doit-devenir-une-priorite-pour-les-entreprises-509988.htm#xtor=RSS-1",
+"summary": "Accès privilégiés, maintenance à distance, obligations issues de NIS2 : confier sa cybersécurité à un prestataire engage bien plus que l'informatique. Bruno Durand, vice-président des Ventes Europe du Sud chez Sophos, plaide pour des critères de confiance vérifiables tout au long…",
+"date": "2026-12-21T05:12:55+00:00",
+"source": "ZDNet.fr",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"regl"
+],
+"first_seen": "2026-12-22T00:50:54+00:00"
 },
 {
 "id": "e0abb4f3b19201d0",
@@ -694,6 +1013,40 @@
 "sante"
 ],
 "first_seen": "2026-12-21T15:50:38+00:00"
+},
+{
+"id": "4761b7df221933b0",
+"title": "Menace associée aux environnements agentiques offensifs et recommandations (21 décembre 2026)",
+"link": "https://www.cert.cyber.gouv.fr/cti/CERTFR-2026-CTI-011/",
+"summary": "Les membres du Centre de Coordination des Crises Cyber (C4*) ont connaissance de plusieurs incidents de sécurité liés à l’utilisation par les attaquants d’outils exploitant le potentiel de l’intelligence artificielle (IA). Le C4 observe globalement en 2026 une augmentation des co…",
+"date": "2026-12-21T00:00:00+00:00",
+"source": "CERT-FR · Menaces (CTI)",
+"kind": "cti",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-22T00:50:54+00:00"
+},
+{
+"id": "bcace70ea0d7854c",
+"title": "TURNTAG by the Numbers: Internet Scan Data Versus Attacker Logs",
+"link": "https://censys.com/blog/turntag-by-the-numbers-internet-scan-data-versus-attacker-logs/",
+"summary": "Executive Summary In July 2026, a cyberattack hit multiple water and wastewater facilities in the U.S. Some facilities switched to manual operations and issued boil water advisories. On December 9, Dragos published a report on TURNTAG, th ... (report_number: 8769)",
+"date": "2026-12-21T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-22T00:50:54+00:00"
 },
 {
 "id": "e31a255f46a91cf2",
@@ -4214,6 +4567,24 @@
 "vuln"
 ],
 "first_seen": "2026-12-17T06:12:04+00:00"
+},
+{
+"id": "a636b871b4f9f864",
+"title": "CVE-2026-154632",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-154632",
+"summary": "Source review identified potential credential disclosure in 3scale Operator. Tenant-controlled resource references can make the operator read credentials from another namespace and send them to a tenant-selected endpoint, including through Tenant master credential configuration.…",
+"date": "2026-12-16T22:22:28.163000+00:00",
+"source": "NVD · CVE critiques",
+"kind": "cve",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": 9.9,
+"sev": "crit",
+"themes": [
+"vuln",
+"identite"
+],
+"first_seen": "2026-12-22T00:50:54+00:00"
 },
 {
 "id": "0e570f4b2e8a199a",
@@ -23757,7 +24128,7 @@
 "id": "bfd50a168a4031ed",
 "title": "Multiples vulnérabilités dans Mitel MiCollab et MiVoice Business Solution Virtual Instance (02 décembre 2026)",
 "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-018/",
-"summary": "**[Mise à jour du 03 décembre 2026]** Le 02 décembre 2026, Mitel a publié un avis de sécurité concernant un risque critique. L'éditeur indique que des nouvelles vulnérabilités, sans identifiants CVE, affectant MiCollab et MiVoice Business Solution Virtual Instance sont activement…",
+"summary": "**[Mise à jour du 21 décembre 2026]** Le 17 décembre 2026, Mitel a mis à jour son bulletin de sécurité MISA-2026-0015 dans lequel il mentionne les versions de correctif à appliquer aux logiciels vulnérables ainsi que les identifiants et le descriptif des vulnérabilités corrigées.…",
 "date": "2026-12-02T00:00:00+00:00",
 "source": "CERT-FR · Alertes",
 "kind": "alerte",
@@ -43476,23 +43847,6 @@
 "sev": null,
 "themes": [
 "ia"
-],
-"first_seen": "2026-11-19T10:50:56+00:00"
-},
-{
-"id": "9d2bf3432f661782",
-"title": "Bulletin d'actualité CERTFR-2026-ACT-036 (24 août 2026)",
-"link": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-036/",
-"summary": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le CERT-FR dans le cadre d'une analyse de risques pour prioriser l'app…",
-"date": "2026-08-24T00:00:00+00:00",
-"source": "CERT-FR · Actualités",
-"kind": "actu",
-"cote": "A",
-"group": "Institutionnel",
-"cvss": null,
-"sev": null,
-"themes": [
-"vuln"
 ],
 "first_seen": "2026-11-19T10:50:56+00:00"
 }
