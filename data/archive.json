@@ -1,5 +1,271 @@
 [
 {
+"id": "e263af44fc59dc67",
+"title": "La clinique Bizet à Paris victime d'une cyberattaque avec demande de rançon",
+"link": "https://www.ticsante.com/Story?Id=8587",
+"summary": "La clinique Bizet, qui fait partie du groupe Hexagone Santé Paris, a été victime d'une cyberattaque dans la nuit du 6 au 7 décembre, assortie d'une demande de rançon, a révélé France Inter le 7 décembre.",
+"date": "2026-12-23T14:00:00+00:00",
+"source": "TICsanté",
+"kind": "media",
+"cote": "C",
+"group": "Santé numérique",
+"cvss": null,
+"sev": null,
+"themes": [
+"sante"
+],
+"first_seen": "2026-12-23T14:05:10+00:00"
+},
+{
+"id": "b818d4dd1419e292",
+"title": "Game marketplace itch.io discloses data breach affecting early users",
+"link": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
+"summary": "Indie game marketplace itch.io disclosed a data breach after hackers stole information on accounts registered before April 2015 and website source code from an older server. [...]",
+"date": "2026-12-23T13:54:39+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"fuite"
+],
+"first_seen": "2026-12-23T14:05:10+00:00"
+},
+{
+"id": "09d44830e4662a34",
+"title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
+"link": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
+"summary": "A flaw in DNSSEC validation allowed three widely used DNS resolvers, BIND, Knot Resolver, and PowerDNS Recursor, to return forged addresses for nonexistent names and mark the answers as authenticated. An attacker needed only a DNSSEC-signed domain of their own to make a vulnerabl…",
+"date": "2026-12-23T12:56:04+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-23T14:05:10+00:00"
+},
+{
+"id": "56c3806de4bc408e",
+"title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
+"link": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
+"summary": "The Linux kernel project announced 548 CVEs in a single day yesterday, 71% more than in the previous two weeks combined. Among them is a 14-year-old flaw in the TUN network driver that allows an unprivileged local user to read kernel memory on systems that allow that user to crea…",
+"date": "2026-12-23T12:16:48+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-23T14:05:10+00:00"
+},
+{
+"id": "f8548b41fbc0b125",
+"title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
+"link": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
+"summary": "Credentials exposed in last week's breach of Redis's development systems have been used to gain unauthorized access, the company said yesterday. It has restricted the access it found, is still seeing attempts to use the exposed credentials, and has identified no additional affect…",
+"date": "2026-12-23T12:09:21+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"identite"
+],
+"first_seen": "2026-12-23T14:05:10+00:00"
+},
+{
+"id": "08dce0da6b43158e",
+"title": "Why Helpdesk Verification Has to Work Both Ways",
+"link": "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html",
+"summary": "A Teams message arrives from \"IT Service Desk.\" Teams marks the sender as external, but the request sounds routine. There's a problem with the employee's mailbox, and IT needs a quick remote session to fix it. Could they open Quick Assist and enter the code IT is about to send? A…",
+"date": "2026-12-23T11:43:04+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-23T14:05:10+00:00"
+},
+{
+"id": "519f96845a143a8e",
+"title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
+"link": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
+"summary": "A cluster of nine news sites in the U.A.E., Turkey, Argentina, Venezuela, Nigeria, and Georgia has been observed serving the Coruna and DarkSword exploit chains. This includes the website of Khaleej Times (\"khaleejtimes[.]com\"), one of the Gulf's largest English-language newspape…",
+"date": "2026-12-23T11:41:17+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-23T14:05:10+00:00"
+},
+{
+"id": "067adfbfc20cd5bd",
+"title": "v4.104.0",
+"link": "https://github.com/langfuse/langfuse/releases/tag/v4.104.0",
+"summary": "What's Changed Features feat(ai-gateway): add OpenCode MCP setup and model discovery by @wochinge in #22828 feat(evals): test code evaluators on a session by @marliessophie in #22812 feat(ui): filter dashboards and traces for missing values by @nkabardin in #22720 feat(ai-gateway…",
+"date": "2026-12-23T11:17:06+00:00",
+"source": "Langfuse · Versions sécurité",
+"kind": "version",
+"cote": "A",
+"group": "Écosystème IA open source",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-23T14:05:10+00:00"
+},
+{
+"id": "6a2f2ad436db6b45",
+"title": "Financial services giant Voya discloses data breach affecting advisors",
+"link": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
+"summary": "American financial services company Voya Financial disclosed a data breach after attackers breached its online portals and stole the personal information of thousands of financial advisors. [...]",
+"date": "2026-12-23T10:40:05+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"fuite"
+],
+"first_seen": "2026-12-23T14:05:10+00:00"
+},
+{
+"id": "d5d901429624510d",
+"title": "ZDNET Morning 23/12/2026 : SAP prêt à racheter la licorne française Pigment, ElevenLabs s'attaque au marché des assistants vocaux, Véhicules électriques : BYD et Tesla mettent la pression,...",
+"link": "https://www.zdnet.fr/actualites/zdnet-morning-23-12-2026-sap-pret-racheter-la-licorne-francaise-pigment-elevenlabs-sattaque-au-marche-des-assistants-vocaux-vehicules-electriques-byd-et-tesla-mettent-la-pression-510832.htm#xtor=RSS-1",
+"summary": "Le brief de l'actu tech pour les pros tous les matins à 9h00. Transformation numérique, IA, matériel, logiciels,... ne passez pas à côté de ce qui fait la Une du secteur.",
+"date": "2026-12-23T10:12:41+00:00",
+"source": "ZDNet.fr",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-23T14:05:10+00:00"
+},
+{
+"id": "a6a7ee3ff325e2cd",
+"title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
+"link": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
+"summary": "The attacker who broke into Scylla Cloud last week got back in on Saturday, using stolen credentials that ScyllaDB had already deleted from its Jenkins build server, according to NebuSec, the incident response firm the database company hired to investigate. The services that had…",
+"date": "2026-12-23T10:00:46+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"identite"
+],
+"first_seen": "2026-12-23T14:05:10+00:00"
+},
+{
+"id": "d4b7e7c996affb42",
+"title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+"link": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+"summary": "ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. [...]",
+"date": "2026-12-23T09:34:17+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": "crit",
+"themes": [
+"ia",
+"exploit",
+"vuln"
+],
+"first_seen": "2026-12-23T14:05:10+00:00"
+},
+{
+"id": "3645aa37409d9f14",
+"title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
+"link": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
+"summary": "A dual Israeli-Russian citizen has pleaded guilty to laundering nearly $3 million he stole in August 2022 in the Nomad Bridge cryptocurrency heist, one of the largest hacks in DeFi (decentralized finance) history. [...]",
+"date": "2026-12-23T08:30:49+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-23T14:05:10+00:00"
+},
+{
+"id": "e5428efaa32ff5ab",
+"title": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats",
+"link": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
+"summary": "WhatsApp has begun rolling out hybrid post-quantum protection for the end-to-end encryption of one-on-one chats on mobile and the web, parent company Meta said on Monday. The upgrade pairs the existing encryption with newer methods designed to withstand future quantum computers.…",
+"date": "2026-12-23T08:21:46+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-23T14:05:10+00:00"
+},
+{
+"id": "b7290aed196adc0a",
+"title": "ZD Tech : Google et OpenAI perdent leurs experts sécurité, devez-vous vous inquiéter ?",
+"link": "https://www.zdnet.fr/actualites/zd-tech-google-et-openai-perdent-leurs-experts-securite-devez-vous-vous-inquieter-510786.htm#xtor=RSS-1",
+"summary": "Après les départs de David Robinson et Caitlin Kalinowski chez OpenAI, Google perd Neel Nanda, responsable de l'interprétabilité. Entre modèles opaques et contrats avec le Pentagone, les DSI et CTO doivent désormais imposer des garde-fous à leurs fournisseurs d'IA.",
+"date": "2026-12-23T08:12:34+00:00",
+"source": "ZDNet.fr",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-23T14:05:10+00:00"
+},
+{
+"id": "d99de70972303389",
+"title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
+"link": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
+"summary": "Attackers who gained access to customers' Microsoft environments using credentials stolen from Ivanti's cloud service desk created their own secrets for other applications there and signed in with them, Microsoft said. That means replacing the stolen credentials alone can leave t…",
+"date": "2026-12-23T08:06:55+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"identite"
+],
+"first_seen": "2026-12-23T14:05:10+00:00"
+},
+{
 "id": "f168dc3dd81f6411",
 "title": "Machine-Checked Security and Correctness Verification of the pKVM Hypervisor",
 "link": "https://arxiv.org/abs/2612.35739",
@@ -170,6 +436,38 @@
 "ia"
 ],
 "first_seen": "2026-12-23T06:18:00+00:00"
+},
+{
+"id": "fffccf50e477c77e",
+"title": "OUTSCALE sur la marketplace AWS : les points de vigilance juridique pour les DSI",
+"link": "https://www.lemagit.fr/conseil/OUTSCALE-sur-la-marketplace-AWS-les-points-de-vigilance-juridique-pour-les-DSI",
+"summary": "Acheter du cloud OUTSCALE via la marketplace d’AWS ne pose pas de problème de principe au regard du CLOUD Act, estime l’avocat Marc Schuler (Taylor Wessing). Mais les données de facturation et la dépendance au compte AWS méritent l’attention des DSI.",
+"date": "2026-12-23T03:57:00+00:00",
+"source": "LeMagIT",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-23T14:05:10+00:00"
+},
+{
+"id": "9a35b8d8d09e3bea",
+"title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
+"link": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
+"summary": "Storm-3429 used valid Ivanti-linked app secrets to sign in to Microsoft Entra tenants and search mailboxes. Learn how to investigate, contain, and recover. The post Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox acce…",
+"date": "2026-12-23T03:35:12+00:00",
+"source": "Microsoft Security Blog",
+"kind": "cti",
+"cote": "B",
+"group": "Éditeurs",
+"cvss": null,
+"sev": null,
+"themes": [
+"identite"
+],
+"first_seen": "2026-12-23T14:05:10+00:00"
 },
 {
 "id": "85955e3491444df4",
@@ -420,7 +718,7 @@
 "id": "7633dadf49bd0560",
 "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
 "link": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
-"summary": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. According to reports from Aikido, Endor Labs, JFrog, SafeDep, Socket, and StepSecurity, version 3.0.6 of the PyPI p…",
+"summary": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. According to reports from Aikido, Endor Labs, JFrog, OX Security, SafeDep, Socket, and StepSecurity, version 3.0.6…",
 "date": "2026-12-22T14:53:38+00:00",
 "source": "The Hacker News",
 "kind": "media",
