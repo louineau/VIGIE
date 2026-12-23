@@ -1,5 +1,194 @@
 [
 {
+"id": "f168dc3dd81f6411",
+"title": "Machine-Checked Security and Correctness Verification of the pKVM Hypervisor",
+"link": "https://arxiv.org/abs/2612.35739",
+"summary": "arXiv:2612.35739v1 Announce Type: new Abstract: The protected KVM (pKVM) hypervisor in the Android Linux kernel protects security-critical workloads from a compromised host. Its guarantees rest on a lowvisor deployed on millions of devices but assured to date only through code re…",
+"date": "2026-12-23T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-23T06:18:00+00:00"
+},
+{
+"id": "d0800c565bcc07f2",
+"title": "HoneyAgent: When Do Deception Tripwires Reveal Hijacked LLM Agents?",
+"link": "https://arxiv.org/abs/2612.36015",
+"summary": "arXiv:2612.36015v1 Announce Type: new Abstract: LLM agents read emails, files, and web pages that an attacker can write, and a hidden instruction can make the agent act for the attacker without any runtime signal of compromise. Deception promises such a signal: a decoy that no le…",
+"date": "2026-12-23T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-23T06:18:00+00:00"
+},
+{
+"id": "81179cc862200d03",
+"title": "Self-Persisting Prompt Injection and Suffix-Cache Staleness in Context Language Models",
+"link": "https://arxiv.org/abs/2612.36131",
+"summary": "arXiv:2612.36131v1 Announce Type: new Abstract: Modern AI agents save compute by editing or deleting parts of their own prompt mid-task. Context Language Models (CLMs) pair those live edits with Suffix Cache Reuse, which keeps GPU key-value memory for surviving text and shifts it…",
+"date": "2026-12-23T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-23T06:18:00+00:00"
+},
+{
+"id": "19a3c6ca3886ad9a",
+"title": "DeFusion: Decompiling Large Neural Networks from Optimized x86 Binaries",
+"link": "https://arxiv.org/abs/2612.36199",
+"summary": "arXiv:2612.36199v1 Announce Type: new Abstract: Deployed neural networks are often distributed solely as optimized, stripped binaries. Compilation obscures high-level model information, including operator types, computation graph topology, tensor shapes, operator attributes, and…",
+"date": "2026-12-23T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-23T06:18:00+00:00"
+},
+{
+"id": "16613a136d2ff12c",
+"title": "DepthGate: Depth-Aware Gated Steering for Instruction-Data Separation in LLMs",
+"link": "https://arxiv.org/abs/2612.36208",
+"summary": "arXiv:2612.36208v1 Announce Type: new Abstract: Large language models often process trusted instructions that specify the task and untrusted data that supply task-relevant content within the same context. Prompt injection arises when adversarial instructions embedded in untrusted…",
+"date": "2026-12-23T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-23T06:18:00+00:00"
+},
+{
+"id": "e4aa886ebdd61912",
+"title": "Entropy Signatures of Adversarial Suffixes for Indirect Prompt Injection in Tool-Using LLM Agents",
+"link": "https://arxiv.org/abs/2612.36512",
+"summary": "arXiv:2612.36512v1 Announce Type: new Abstract: Tool-using large language model (LLM) agents are vulnerable to indirect prompt injection: an adversarial instruction hidden in a tool observation. We study defended cases where the bare injection fails but a fluent, optimization-bas…",
+"date": "2026-12-23T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-23T06:18:00+00:00"
+},
+{
+"id": "8dedd535286350f6",
+"title": "AGENTGUARD: Authenticated Delegation and Just-in-Time Policy Synthesis for Securing LLM Agents",
+"link": "https://arxiv.org/abs/2612.36688",
+"summary": "arXiv:2612.36688v1 Announce Type: new Abstract: Large language model (LLM) agents increasingly act on users' behalf through external tools and services, exposing a gap between authentication and task-level authorization. Today an agent acts under a bearer credential that imperson…",
+"date": "2026-12-23T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia",
+"identite"
+],
+"first_seen": "2026-12-23T06:18:00+00:00"
+},
+{
+"id": "fd99d55ca1560272",
+"title": "InsightLeak: Shared Reasoning Traces Reveal Private Tasks in Multi-Agent Federation",
+"link": "https://arxiv.org/abs/2612.36803",
+"summary": "arXiv:2612.36803v1 Announce Type: new Abstract: Sharing reasoning traces lets large language model (LLM) agents transfer experience, but can reveal the private tasks behind them. We present InsightLeak, a study of insight leakage in Federation over Text (FoT), where a server dist…",
+"date": "2026-12-23T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-23T06:18:00+00:00"
+},
+{
+"id": "e2633cc0566cd1a7",
+"title": "S3C2 Summit 2026-02: Industry Secure Supply Chain Summit",
+"link": "https://arxiv.org/abs/2612.37007",
+"summary": "arXiv:2612.37007v1 Announce Type: new Abstract: The software supply chain enables practitioners to engineer scalable software systems, yet it also presents attack vectors. The recent rise of Artificial Intelligence (AI) and Large Language Models (LLMs) has brought benefits for se…",
+"date": "2026-12-23T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia",
+"supply"
+],
+"first_seen": "2026-12-23T06:18:00+00:00"
+},
+{
+"id": "7c4472652a3e4e67",
+"title": "From Detection to Fixing: A Root-Cause-Driven Agentic Repair Framework for RTL Power Side-Channel Leakage",
+"link": "https://arxiv.org/abs/2612.37414",
+"summary": "arXiv:2612.37414v1 Announce Type: new Abstract: RTL power side-channel (PSC) leakage assessment can detect leakage weaknesses in chip design, but automated repair from these observations remains limited: leakage observations do not reveal the leakage root cause; large language mo…",
+"date": "2026-12-23T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-23T06:18:00+00:00"
+},
+{
+"id": "85955e3491444df4",
+"title": "Defending against a critical JSON.parse vulnerability in Node.js",
+"link": "https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/",
+"summary": "CVE-2026-143945 lets unauthenticated attackers crash Node.js apps and, under specific conditions, run code. Learn how to find, patch, and protect affected apps. The post Defending against a critical JSON.parse vulnerability in Node.js appeared first on Microsoft Security Blog .",
+"date": "2026-12-23T02:43:08+00:00",
+"source": "Microsoft Security Blog",
+"kind": "cti",
+"cote": "B",
+"group": "Éditeurs",
+"cvss": null,
+"sev": "high",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-23T06:18:00+00:00"
+},
+{
 "id": "51f151ad4a65d35d",
 "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
 "link": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
