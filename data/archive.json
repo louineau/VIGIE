@@ -1,5 +1,391 @@
 [
 {
+"id": "3c227952aeebfb16",
+"title": "Amendes.gouv.fr : un pirate revendique la fuite de 2,7 millions d'amendes et de données bancaires",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/amendes-gouv-fr-un-pirate-revendique-la-fuite-de-2-7-millions-d-amendes-et-de-donnees-bancaires",
+"summary": "Plus de 21 ans de contraventions et des données de cartes bancaires, partiellement masquées, circuleraient sur un forum cybercriminel. Un pirate affirme les avoir extraites du portail de paiement des amendes de l'État. Ni la DGFiP ni l'ANTAI n'ont confirmé la fuite.",
+"date": "2026-12-24T18:19:58+00:00",
+"source": "Le Monde Informatique · Sécurité",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-24T18:59:18+00:00"
+},
+{
+"id": "a018d43595d0544c",
+"title": "Coup d'envoi du groupe de travail sur le \"cloud de confiance\" pour la santé",
+"link": "https://www.ticsante.com/Story?Id=8591",
+"summary": "PARIS (TICsanté) - Le groupe de travail \"services numériques en santé et cloud de confiance\", réunissant entreprises et institutions, a tenu sa première réunion le 30 novembre, ont fait savoir les ministères de la santé et de l'intelligence artificielle (IA) et du numérique par c…",
+"date": "2026-12-24T17:00:00+00:00",
+"source": "TICsanté",
+"kind": "media",
+"cote": "C",
+"group": "Santé numérique",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia",
+"sante"
+],
+"first_seen": "2026-12-24T18:59:18+00:00"
+},
+{
+"id": "c56c5ab286a00876",
+"title": "PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers",
+"link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+"summary": "PaperCut has issued an advance warning that threat actors are using artificial intelligence (AI) tools to devise sophisticated attacks against internet-exposed PaperCut NG/MF servers. The software company said it has been made aware of \"complex AI-generated multi-step attacks\" th…",
+"date": "2026-12-24T16:02:30+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-24T18:59:18+00:00"
+},
+{
+"id": "54468cc51f163739",
+"title": "BNP Paribas Factor suspend son portail après la détection d'opérations inhabituelles",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/bnp-paribas-factor-suspend-son-portail-apres-la-detection-d-operations-inhabituelles",
+"summary": "La filiale de BNP Paribas spécialisée dans l'affacturage a suspendu l'accès à son portail de gestion des opérations par mesure de précaution. En décembre, deux autres entités du groupe, BGL BNP Paribas au Luxembourg et Floa en France, ont également été touchées par des incidents.",
+"date": "2026-12-24T15:21:41+00:00",
+"source": "Le Monde Informatique · Sécurité",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-24T18:59:18+00:00"
+},
+{
+"id": "ebb75d44fa760a2f",
+"title": "Pentagon turns to private sector to bolster offensive cyber capabilities",
+"link": "https://therecord.media/pentagon-turns-to-private-sector-offensive-hacking",
+"summary": "The move marks another significant shift by the Trump administration from the more restrained approach practiced by previous ones for fear of geopolitical blowback or online escalation between nation-states.",
+"date": "2026-12-24T15:00:00+00:00",
+"source": "The Record",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"etat"
+],
+"first_seen": "2026-12-24T18:59:18+00:00"
+},
+{
+"id": "ba03be6bc88146b8",
+"title": "L'Anap met en ligne une \"boîte à outils\" pour déployer de l'IA dans les établissements",
+"link": "https://www.ticsante.com/Story?Id=8590",
+"summary": "PARIS (TICsanté) - L'Agence nationale de la performance sanitaire et médico-sociale (Anap) a mis en ligne une \"boîte à outils\" pour répondre aux principales questions qui se posent lors du déploiement d'une technologie d'intelligence artificielle (IA) dans une organisation de san…",
+"date": "2026-12-24T15:00:00+00:00",
+"source": "TICsanté",
+"kind": "media",
+"cote": "C",
+"group": "Santé numérique",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia",
+"sante"
+],
+"first_seen": "2026-12-24T18:59:18+00:00"
+},
+{
+"id": "36b882b9de62b4d6",
+"title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
+"link": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+"summary": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 payment pages in eight countries. Guardio Labs, which shared its findings with Th…",
+"date": "2026-12-24T14:09:37+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-24T18:59:18+00:00"
+},
+{
+"id": "85146fb91c0115b9",
+"title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
+"link": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
+"summary": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office hours, too. For several weeks, researchers were able to get a…",
+"date": "2026-12-24T14:06:20+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-24T18:59:18+00:00"
+},
+{
+"id": "0bdc250ceaea2aed",
+"title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+"link": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+"summary": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]",
+"date": "2026-12-24T14:00:43+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"fuite"
+],
+"first_seen": "2026-12-24T18:59:18+00:00"
+},
+{
+"id": "a6c398fd22381bf2",
+"title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+"link": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+"summary": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]",
+"date": "2026-12-24T13:02:50+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": "crit",
+"themes": [
+"ia",
+"exploit",
+"vuln"
+],
+"first_seen": "2026-12-24T18:59:18+00:00"
+},
+{
+"id": "c5d150161cd11a67",
+"title": "DataEnclave : VAST Data met l’informatique confidentielle au service des fournisseurs de LLM",
+"link": "https://www.lemagit.fr/actualites/366656118/DataEnclave-VAST-met-linformatique-confidentielle-au-service-des-fournisseurs-de-LLM",
+"summary": "Le spécialiste du stockage à large échelle propose une solution d’informatique confidentielle censée avant tout rassurer les fournisseurs de LLM souhaitant héberger leurs modèles chez les neoclouds. Les clients finaux, eux, devront être attentif aux mécanismes en place.",
+"date": "2026-12-24T11:20:00+00:00",
+"source": "LeMagIT",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-24T18:59:18+00:00"
+},
+{
+"id": "537bdb56ebea4586",
+"title": "Ces piratages de 2026 dont on se souviendra",
+"link": "https://www.zdnet.fr/actualites/ces-piratages-de-2026-dont-on-se-souviendra-510873.htm#xtor=RSS-1",
+"summary": "Cette année, le traditionnel bilan des attaques informatiques a un goût de changement d’époque.",
+"date": "2026-12-24T11:12:01+00:00",
+"source": "ZDNet.fr",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-24T18:59:18+00:00"
+},
+{
+"id": "d46863fba7acdc6d",
+"title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+"link": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+"summary": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. [...]",
+"date": "2026-12-24T10:50:25+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"vuln",
+"identite"
+],
+"first_seen": "2026-12-24T18:59:18+00:00"
+},
+{
+"id": "b4873d901f332e7e",
+"title": "SecNumCloud et C5 sont un « pis-aller » qui fragmente l’Europe, dit le Cigref",
+"link": "https://www.zdnet.fr/actualites/appel-de-paris-secnumcloud-et-c5-sont-un-pis-aller-qui-fragmente-leurope-dit-le-cigref-510920.htm#xtor=RSS-1",
+"summary": "L’association désigne l’IA appliquée à la cyberdéfense comme première priorité d’achat commun, mais refuse de jouer le rôle de centrale d’achat et appelle à remplacer les qualifications cloud nationales par un schéma européen unique.",
+"date": "2026-12-24T10:12:37+00:00",
+"source": "ZDNet.fr",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-24T18:59:18+00:00"
+},
+{
+"id": "3ada5c27e2f28925",
+"title": "IA responsable : l'agence Lucie certifiera les projets vertueux dès 2027",
+"link": "https://www.lemagit.fr/actualites/366656196/IA-responsable-lagence-Lucie-certifiera-les-projets-dIA-vertueux-des-2027",
+"summary": "L'agence experte en labellisation RSE lancera en janvier une certification qui distinguera les projets d'IA non pas pour ce qu’ils consomment, mais pour les progrès qu’ils permettent de réaliser dans les domaines sociétaux et environnementaux.",
+"date": "2026-12-24T10:09:00+00:00",
+"source": "LeMagIT",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-24T18:59:18+00:00"
+},
+{
+"id": "880d98c082a89ff7",
+"title": "MongoDB warns of critical flaw enabling admin password resets",
+"link": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+"summary": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]",
+"date": "2026-12-24T09:49:51+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": "crit",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-24T18:59:18+00:00"
+},
+{
+"id": "f9723d4f526d4075",
+"title": "SpaceX confirms it imposed speed limit that cut off Ukrainian drones, two months after Musk pointed to Washington",
+"link": "https://therecord.media/spacex-confirms-it-imposed-ukraine-starlink-limits",
+"summary": "SpaceX said Wednesday that it was behind the restrictions that cut satellite internet connections to fast-moving Ukrainian military drones in October, two months after its founder, Elon Musk, said such decisions rested with the U.S. government.",
+"date": "2026-12-24T09:30:00+00:00",
+"source": "The Record",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-24T18:59:18+00:00"
+},
+{
+"id": "5d6d007f96a13f71",
+"title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+"link": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+"summary": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure. According to JFrog, the campaign involves more than 40 systematically named repo…",
+"date": "2026-12-24T09:24:19+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-24T18:59:18+00:00"
+},
+{
+"id": "d888781c5acce011",
+"title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+"link": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+"summary": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned. The three critical-severity security flaws are listed below - CVE-2026-107101 (CVSS score: 9.2) - An authentication bypass via host…",
+"date": "2026-12-24T09:24:16+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": 10.0,
+"sev": "crit",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-24T18:59:18+00:00"
+},
+{
+"id": "3d6942c3264864a0",
+"title": "ZD Tech : Avec OpenAI GPT 6.3 Astra, vos documents déchiquetés ne sont plus en sécurité",
+"link": "https://www.zdnet.fr/actualites/zd-tech-avec-openai-gpt-6-3-astra-vos-documents-dechiquetes-ne-sont-plus-en-securite-510791.htm#xtor=RSS-1",
+"summary": "En 20 minutes, un étudiant de Stanford a reconstitué 90 % de documents déchiquetés de l'affaire Epstein grâce à GPT 6.3 Astra d'OpenAI. Si la détection de codes PIN par vidéo reste contestée par The Verge, les entreprises doivent déjà durcir leur gouvernance.",
+"date": "2026-12-24T08:12:46+00:00",
+"source": "ZDNet.fr",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-24T18:59:18+00:00"
+},
+{
+"id": "276ba8048c9cd2f9",
+"title": "Comment les cybercriminels délèguent leurs attaques à des agents IA",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/comment-les-cybercriminels-deleguent-leurs-attaques-a-des-agents-ia",
+"summary": "En cinq jours, un attaquant a sollicité plus de 17 000 fois deux modèles de langage pour cibler des établissements financiers. Microsoft estime ses dépenses d'inférence à 30 dollars. Des conversations retrouvées sur des serveurs mal configurés révèlent comment les agents se répar…",
+"date": "2026-12-24T08:00:00+00:00",
+"source": "Le Monde Informatique · Sécurité",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-24T18:59:18+00:00"
+},
+{
+"id": "96b19c07d96ca43b",
+"title": "2027 : la SaaSpocalypse s’éloigne pour les éditeurs",
+"link": "https://www.lemagit.fr/actualites/366656010/2027-la-SaaSpocalypse-seloigne-pour-les-editeurs-francais",
+"summary": "Selon le dernier Observatoire de conjoncture de Numeum et Xerfi, le ciel s'éclaircit pour les éditeurs français qui se sentent moins menacés par les agents IA, dont certains analystes pensaient qu’ils pouvaient les remplacer. Les gains de productivité qu’ils attendent de l’IA son…",
+"date": "2026-12-24T06:33:00+00:00",
+"source": "LeMagIT",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-24T18:59:18+00:00"
+},
+{
+"id": "380b317eaf5559ca",
+"title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+"link": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+"summary": "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday. An attacker who can intercept a session signed with the AES-GMAC algorithm could forge session…",
+"date": "2026-12-24T06:32:03+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-24T18:59:18+00:00"
+},
+{
 "id": "c3b19866b4e38964",
 "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
 "link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
@@ -188,6 +574,41 @@
 "ia"
 ],
 "first_seen": "2026-12-24T06:26:25+00:00"
+},
+{
+"id": "e0e3921e467ff565",
+"title": "Multiples vulnérabilités dans les produits Papercut (24 décembre 2026)",
+"link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-025/",
+"summary": "Le 24 décembre 2026, l'éditeur PaperCut a publié une annonce anticipée d'une mise à jour de sécurité importante des produits PaperCut NG et MF, planifiée le 29 décembre 2026. Les identifiants CVE ainsi que les détails techniques des vulnérabilités correspondantes seront publiés a…",
+"date": "2026-12-24T00:00:00+00:00",
+"source": "CERT-FR · Alertes",
+"kind": "alerte",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": "high",
+"themes": [
+"vuln",
+"identite"
+],
+"first_seen": "2026-12-24T18:59:18+00:00"
+},
+{
+"id": "782ac8561958f918",
+"title": "Vulnérabilité dans Apache Tomcat (24 décembre 2026)",
+"link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1753/",
+"summary": "Une vulnérabilité a été découverte dans Apache Tomcat. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
+"date": "2026-12-24T00:00:00+00:00",
+"source": "CERT-FR · Avis",
+"kind": "avis",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": null,
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-24T18:59:18+00:00"
 },
 {
 "id": "a6dd26e2925d3123",
@@ -1651,6 +2072,40 @@
 "first_seen": "2026-12-22T14:24:00+00:00"
 },
 {
+"id": "df308866f3a405e7",
+"title": "CVE-2026-156354",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156354",
+"summary": "A flaw has been found in D-Link DCS-933L 1.14.11. This affects the function landap_change_idpassword of the component lanconfig. This manipulation causes os command injection. The attack can be initiated remotely. The exploit has been published and may be used.",
+"date": "2026-12-22T13:19:22.483000+00:00",
+"source": "NVD · CVE critiques",
+"kind": "cve",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": 10.0,
+"sev": "crit",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-24T18:59:18+00:00"
+},
+{
+"id": "484a5e8a021847df",
+"title": "CVE-2026-156339",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156339",
+"summary": "A vulnerability was found in TOTOLINK A950RG 4.1.2cu.5268_B20221104. This impacts the function setIPv6LanCfg.set_DhcpSParam in the library /lib/cste_modules/ipv6.so. Performing a manipulation of the argument interfacenameds results in stack-based buffer overflow. The attack can b…",
+"date": "2026-12-22T13:19:21.017000+00:00",
+"source": "NVD · CVE critiques",
+"kind": "cve",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": 9.1,
+"sev": "crit",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-24T18:59:18+00:00"
+},
+{
 "id": "8ddaca1ad8b920ed",
 "title": "SafePay revendique le vol de schémas techniques et de rapports de bugs d'Apple",
 "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/safepay-revendique-le-vol-de-schemas-techniques-et-de-rapports-de-bugs-d-apple",
@@ -2590,6 +3045,57 @@
 "sante"
 ],
 "first_seen": "2026-12-22T00:50:54+00:00"
+},
+{
+"id": "2f1f464c01aab8d6",
+"title": "CVE-2026-156530",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156530",
+"summary": "OpenPanel before 3.38.0 contains a sandbox escape vulnerability in the webhook JavaScript template validator that allows project members with write access to execute host-realm code. Attackers can shadow globalThis and Reflect via callback parameters and rebind built-ins under al…",
+"date": "2026-12-21T15:38:29.290000+00:00",
+"source": "NVD · CVE critiques",
+"kind": "cve",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": 9.9,
+"sev": "crit",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-24T18:59:18+00:00"
+},
+{
+"id": "7aecf585eb679703",
+"title": "CVE-2026-156347",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156347",
+"summary": "A vulnerability has been found in TOTOLINK A950RG 4.1.2cu.5268_B20221104. The affected element is the function parse_upgserver_info of the file /bin/cloudupdate_check of the component cloudupdate_check. The manipulation of the argument magicid/url leads to os command injection. I…",
+"date": "2026-12-21T15:38:22.393000+00:00",
+"source": "NVD · CVE critiques",
+"kind": "cve",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": 9.6,
+"sev": "crit",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-24T18:59:18+00:00"
+},
+{
+"id": "f3a35e90179d7162",
+"title": "CVE-2026-156338",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156338",
+"summary": "A vulnerability has been found in TOTOLINK A950RG 4.1.2cu.5268_B20221104. This affects the function setPortForwardRules in the library /lib/cste_modules/firewall.so of the component Firewall. Such manipulation of the argument Comment leads to stack-based buffer overflow. It is po…",
+"date": "2026-12-21T15:38:15.760000+00:00",
+"source": "NVD · CVE critiques",
+"kind": "cve",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": 9.1,
+"sev": "crit",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-24T18:59:18+00:00"
 },
 {
 "id": "4ba7d0510485f7be",
