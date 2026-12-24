@@ -1,5 +1,212 @@
 [
 {
+"id": "c3b19866b4e38964",
+"title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+"link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+"summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are…",
+"date": "2026-12-24T05:48:28+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": "crit",
+"themes": [
+"exploit",
+"vuln"
+],
+"first_seen": "2026-12-24T06:26:25+00:00"
+},
+{
+"id": "7e98065778d5919d",
+"title": "Safety and KV Compression Do Not Couple: Harmfulness-Refusal-Guided Token Deletion against Jailbreaks",
+"link": "https://arxiv.org/abs/2612.37759",
+"summary": "arXiv:2612.37759v1 Announce Type: new Abstract: KV-cache compression has recently been repurposed as a training-free, input-level jailbreak defense, on the assumption that attention-importance rankings (RobustKV) and key-space geometry (AnchorKV) can contribute to a safety decisi…",
+"date": "2026-12-24T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-24T06:26:25+00:00"
+},
+{
+"id": "6b74bdb18b1881de",
+"title": "Putting Words in the Model's Mouth: Checking LLM Transcripts",
+"link": "https://arxiv.org/abs/2612.37918",
+"summary": "arXiv:2612.37918v1 Announce Type: new Abstract: Chat transcripts are used as evidence of what an AI model said, but anyone can edit them. We ask what a verifier can check with the deployed open-weight model, the conversation and the declared sampler settings, without any signatur…",
+"date": "2026-12-24T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-24T06:26:25+00:00"
+},
+{
+"id": "fe023f36f79f912f",
+"title": "Beyond a Single Agent: Information-Flow Control Against Prompt Infection in Multi-Agent LLM Systems",
+"link": "https://arxiv.org/abs/2612.37946",
+"summary": "arXiv:2612.37946v1 Announce Type: new Abstract: In LLM-based multi-agent systems, the well-studied problem of prompt injection escalates since a single injected payload can propagate through routine inter-agent messages. This phenomenon is known as prompt infection. By exploiting…",
+"date": "2026-12-24T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-24T06:26:25+00:00"
+},
+{
+"id": "e99da5d7430a9bb7",
+"title": "AgentBridged Sandbox: Multi-Agent Isolation for Secure AI Workflows",
+"link": "https://arxiv.org/abs/2612.38059",
+"summary": "arXiv:2612.38059v1 Announce Type: new Abstract: Containerization constrains where an AI agent executes but does not, by itself, prevent misuse of files, credentials, or network access legitimately available within its environment. Recent reporting on coordinated AI-agent activity…",
+"date": "2026-12-24T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia",
+"identite"
+],
+"first_seen": "2026-12-24T06:26:25+00:00"
+},
+{
+"id": "ce9f8908177fe3fd",
+"title": "SkillSpector: A Pre-Publication Security Control for Agent Skills",
+"link": "https://arxiv.org/abs/2612.38115",
+"summary": "arXiv:2612.38115v1 Announce Type: new Abstract: Agent skills package procedural knowledge for large language model (LLM) agents in a form that can be discovered and loaded at inference time. They let agents acquire domain-specific workflows without retraining, but they also creat…",
+"date": "2026-12-24T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-24T06:26:25+00:00"
+},
+{
+"id": "6de728b945e05329",
+"title": "Cross-provider Refusal of AI Agents: Lessons from Revocation in the Web PKI",
+"link": "https://arxiv.org/abs/2612.38116",
+"summary": "arXiv:2612.38116v1 Announce Type: new Abstract: Agent identity standards are currently being written, adopting lessons from the certificate system of the web's public key infrastructure (PKI). When a certificate on the web must be revoked, the safeguards in the web's PKI are set…",
+"date": "2026-12-24T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-24T06:26:25+00:00"
+},
+{
+"id": "119f16fea59b5c6d",
+"title": "Verifiable Disclosure Necessity for Tool-Using Agents via Zero-Knowledge Proofs",
+"link": "https://arxiv.org/abs/2612.38128",
+"summary": "arXiv:2612.38128v1 Announce Type: new Abstract: Large language model (LLM) agents decide which of a user's private attributes flow to which tool and for what purpose. When an agent over-requests because of reasoning errors, hallucinated dependencies, or adversarial tool metadata,…",
+"date": "2026-12-24T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-24T06:26:25+00:00"
+},
+{
+"id": "575230097ba49a84",
+"title": "TopicGate: Data Minimization through Knowledge Delegation for Remote LLM Inference",
+"link": "https://arxiv.org/abs/2612.38175",
+"summary": "arXiv:2612.38175v1 Announce Type: new Abstract: Remote large language models (LLMs) help users answer questions and make decisions given the local context, such as medical histories and internal business records. However, sending the context directly to a remote model exposes it…",
+"date": "2026-12-24T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia",
+"sante"
+],
+"first_seen": "2026-12-24T06:26:25+00:00"
+},
+{
+"id": "a78d207713b564e8",
+"title": "What Verifiers Miss and What They Must Tolerate in Sharded LLM Inference",
+"link": "https://arxiv.org/abs/2612.38215",
+"summary": "arXiv:2612.38215v1 Announce Type: new Abstract: In pipeline-sharded LLM inference, a verifier can replay an untrusted provider's segment, but even honest devices rarely produce identical activations, so the verifier must tolerate numerical differences. We identify two places wher…",
+"date": "2026-12-24T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-24T06:26:25+00:00"
+},
+{
+"id": "37c92dde036005a9",
+"title": "Resource Cloaking: Injecting Content to Trigger Safeguards and Deny Agentic Auditing",
+"link": "https://arxiv.org/abs/2612.39062",
+"summary": "arXiv:2612.39062v1 Announce Type: new Abstract: Recently, inference-time safeguards for frontier large language models have become more limiting, with providers noting that they can sometimes even interrupt otherwise benign work. This comes at the same time as agents are being gi…",
+"date": "2026-12-24T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-24T06:26:25+00:00"
+},
+{
+"id": "a6dd26e2925d3123",
+"title": "Behind the prompts: What agentic attackers’ own conversations reveal",
+"link": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
+"summary": "AI-powered attacks are getting cheaper, but they're not always going according to plan. Recovered conversations between attackers and their AI agents reveal what happens behind the scenes. The post Behind the prompts: What agentic attackers’ own conversations reveal appeared firs…",
+"date": "2026-12-23T22:22:29+00:00",
+"source": "Microsoft Security Blog",
+"kind": "cti",
+"cote": "B",
+"group": "Éditeurs",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-24T06:26:25+00:00"
+},
+{
 "id": "bbafc4e6bd923696",
 "title": "MoneyGram agrees to $5 million settlement after 2024 cyberattack",
 "link": "https://therecord.media/moneygram-new-york-state-5-million-settlement",
@@ -116,6 +323,40 @@
 "first_seen": "2026-12-23T23:17:47+00:00"
 },
 {
+"id": "0a9f235d3238ef0b",
+"title": "Samba - CVE-2026-125632",
+"link": "https://esante.gouv.fr/produits-services/cybersecurite/cyberveille/alertes/samba-cve-2026-125632-2026-12-23",
+"summary": "Il s'agit d'une vulnérabilité de divulgation de mémoire dans le service RPC svcctl de Samba . Samba est une suite logicielle open source permettant le partage de fichiers et d...",
+"date": "2026-12-23T17:33:42+00:00",
+"source": "CERT Santé · Alertes",
+"kind": "alerte",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": "high",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-24T06:26:25+00:00"
+},
+{
+"id": "8dfe421d0bc4ff69",
+"title": "OpenSSL - CVE-2026-120664",
+"link": "https://esante.gouv.fr/produits-services/cybersecurite/cyberveille/alertes/openssl-cve-2026-120664-2026-12-23",
+"summary": "Il s'agit d'une vulnérabilité de complexité algorithmique excessive dans le mécanisme de validation des chaînes de certificats X.509 d' OpenSSL . OpenSSL est une bibliothèque...",
+"date": "2026-12-23T17:18:15+00:00",
+"source": "CERT Santé · Alertes",
+"kind": "alerte",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": "high",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-24T06:26:25+00:00"
+},
+{
 "id": "78c332dcf655c68e",
 "title": "v2026.12",
 "link": "https://github.com/mitre-atlas/atlas-data/releases/tag/v2026.12",
@@ -133,6 +374,23 @@
 "first_seen": "2026-12-23T23:17:47+00:00"
 },
 {
+"id": "ac957adc375cf4ea",
+"title": "Apache Syncope - CVE-2026-152139",
+"link": "https://esante.gouv.fr/produits-services/cybersecurite/cyberveille/alertes/apache-syncope-cve-2026-152139-2026-12-23",
+"summary": "Il s'agit d'une vulnérabilité de vérification incorrecte des jetons d'authentification dans le composant MSEntraJWTSSOProvider d' Apache Syncope . Apache Syncope est une plateforme...",
+"date": "2026-12-23T17:04:42+00:00",
+"source": "CERT Santé · Alertes",
+"kind": "alerte",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": "high",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-24T06:26:25+00:00"
+},
+{
 "id": "8c199f247f37ffec",
 "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
 "link": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
@@ -146,6 +404,23 @@
 "sev": null,
 "themes": [],
 "first_seen": "2026-12-23T23:17:47+00:00"
+},
+{
+"id": "655d3ae68fee53b5",
+"title": "Evidian WAM - CVE-2026-146670",
+"link": "https://esante.gouv.fr/produits-services/cybersecurite/cyberveille/alertes/evidian-wam-cve-2026-146670-2026-12-23",
+"summary": "Il s'agit d'une vulnérabilité d' absence d'authentification dans l'API RES T WebAu-thn/FIDO2 d'Evidian Web Access Manager. Evidian Web Access Manager (WAM) est une solution de gestion...",
+"date": "2026-12-23T16:47:40+00:00",
+"source": "CERT Santé · Alertes",
+"kind": "alerte",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": "high",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-24T06:26:25+00:00"
 },
 {
 "id": "e893e1ee6018eb1c",
