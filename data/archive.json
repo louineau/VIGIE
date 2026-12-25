@@ -1,5 +1,169 @@
 [
 {
+"id": "e24ba72ff7ed0afa",
+"title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+"link": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+"summary": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites. \"The addresses 103.69.197[.]43 and 103.69.197[.]44 belong to a…",
+"date": "2026-12-25T18:28:52+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-25T18:51:51+00:00"
+},
+{
+"id": "89c144aa7398d08f",
+"title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+"link": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+"summary": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss \"a small amount\" of corporate cash and said the bug has been patched, that there was no access to its systems or accounts, and t…",
+"date": "2026-12-25T17:19:21+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-25T18:51:51+00:00"
+},
+{
+"id": "e0673355fb327aed",
+"title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+"link": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+"summary": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool's PostgreSQL connection code. Its maintainer rates the flaw 9.8 out of 10 i…",
+"date": "2026-12-25T15:53:47+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": "crit",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-25T18:51:51+00:00"
+},
+{
+"id": "179c2b692d23d073",
+"title": "Cyberattaques en série à Noël, de la place Beauvau à Suez et TotalEnergies",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-en-serie-a-noel-de-la-place-beauvau-a-suez-et-totalenergies",
+"summary": "Deux enquêtes judiciaires ouvertes après des attaques contre un système du ministère de l'Intérieur et le télépaiement des amendes, au moins 24 portails clients suspendus chez Suez, des données personnelles touchées à Lyon, à Dijon et à l'aéroport de Nice. Parmi les incidents rév…",
+"date": "2026-12-25T15:27:38+00:00",
+"source": "Le Monde Informatique · Sécurité",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-25T18:51:51+00:00"
+},
+{
+"id": "4a3ad37d1c0fc8ac",
+"title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+"link": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+"summary": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]",
+"date": "2026-12-25T15:21:32+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-25T18:51:51+00:00"
+},
+{
+"id": "75e94c9f0abb3c0b",
+"title": "v0.36.0",
+"link": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
+"summary": "v0.36.0 Highlights This release features 1,055 commits from 427 contributors (107 new)! New models & multimodal support : Qwen4 MoE across NVIDIA, AMD ROCm, and Intel XPU with RedHat NVFP4 and DGX Spark recipes ( #71659 , #71866 , #60650 , #74366 ); Amazon-FMR Ergo on NVIDIA and…",
+"date": "2026-12-25T10:21:27+00:00",
+"source": "vLLM · Versions sécurité",
+"kind": "version",
+"cote": "A",
+"group": "Écosystème IA open source",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-25T18:51:51+00:00"
+},
+{
+"id": "ae09608f5ff70189",
+"title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+"link": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+"summary": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026. \"It keeps the command set and response formats of earlie…",
+"date": "2026-12-25T10:01:01+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"etat"
+],
+"first_seen": "2026-12-25T18:51:51+00:00"
+},
+{
+"id": "97f72a19083b70a4",
+"title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+"link": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+"summary": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result, disclosed this week by security researcher Abhinav Agarwal, is one of three way…",
+"date": "2026-12-25T09:15:38+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-25T18:51:51+00:00"
+},
+{
+"id": "dd7aa5eda1ecfd0c",
+"title": "ZD Tech : Vos guirlandes de Noël connectées Govee peuvent-elles exposer votre entreprise ?",
+"link": "https://www.zdnet.fr/actualites/zd-tech-vos-guirlandes-de-noel-connectees-govee-peuvent-elles-exposer-votre-entreprise-510792.htm#xtor=RSS-1",
+"summary": "Le chercheur Sammy Azdoufal a démontré qu'une faille dans l'application GoveeHome permettait de pirater 37 millions de guirlandes de Noël et d'objets Govee. L'incident révèle la présence d'équipements connectés jusque chez SpaceX et Disney World, un sérieux avertissement pour les…",
+"date": "2026-12-25T08:12:01+00:00",
+"source": "ZDNet.fr",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-25T18:51:51+00:00"
+},
+{
+"id": "7c882282404a7b93",
+"title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+"link": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+"summary": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday. Apple fixed the flaw, tracked as CVE-2026-114015, on Monday i…",
+"date": "2026-12-25T06:53:34+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-25T18:51:51+00:00"
+},
+{
 "id": "352d4106f9cba2b6",
 "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
 "link": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
@@ -203,6 +367,38 @@
 "ia"
 ],
 "first_seen": "2026-12-25T06:32:46+00:00"
+},
+{
+"id": "87194862eb34cdd6",
+"title": "iPhone ou iPad de vos proches sous iOS 27 : activez cette fonction anti-arnaques cachée avant de repartir des fêtes",
+"link": "https://www.zdnet.fr/pratique/iphone-ou-ipad-de-vos-proches-sous-ios-27-activez-cette-fonction-anti-arnaques-cachee-avant-de-repartir-des-fetes-509650.htm#xtor=RSS-1",
+"summary": "Entre les faux SMS de livraison de colis de Noël, les arnaques au faux conseiller bancaire et les tentatives de piratage qui explosent pendant les fêtes de fin d'année, les smartphones de vos parents ou grands-parents sont en première ligne. Si vous profitez de votre passage en f…",
+"date": "2026-12-25T02:12:36+00:00",
+"source": "ZDNet.fr",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-25T18:51:51+00:00"
+},
+{
+"id": "696cb3bbdef53a08",
+"title": "Sécurité pratique : utilisateurs des clés de sécurité YubiKey, vérifiez un point précis !",
+"link": "https://www.zdnet.fr/pratique/securite-pratique-utilisateurs-des-cles-de-securite-yubikey-verifiez-un-point-precis-510980.htm#xtor=RSS-1",
+"summary": "Les produits de cette marque sont une excellente solution de protection contre le phishing. Mais saviez-vous que leur micrologiciel ne peut pas être mis à jour ? Si votre modèle date et que vous vous en servez pour accéder à beaucoup de sites, vous risquez d’être limité.",
+"date": "2026-12-25T01:12:07+00:00",
+"source": "ZDNet.fr",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"identite"
+],
+"first_seen": "2026-12-25T18:51:51+00:00"
 },
 {
 "id": "ffab61f442dd4d1c",
@@ -1998,6 +2194,57 @@
 "first_seen": "2026-12-22T23:21:13+00:00"
 },
 {
+"id": "8a1aa2336c32e4c1",
+"title": "CVE-2026-156340",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156340",
+"summary": "A vulnerability was determined in TOTOLINK A950RG up to 4.1.2cu.5268_B20221104. Affected is the function setWiFiWdsAddConfig of the file wireless.so. Executing a manipulation of the argument wdsList can lead to stack-based buffer overflow. The attack can be launched remotely. The…",
+"date": "2026-12-22T19:18:39.960000+00:00",
+"source": "NVD · CVE critiques",
+"kind": "cve",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": 9.1,
+"sev": "crit",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-25T18:51:51+00:00"
+},
+{
+"id": "cbf5903845d89682",
+"title": "CVE-2026-156337",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156337",
+"summary": "A flaw has been found in TOTOLINK A950RG 4.1.2cu.5268_B20221104. The impacted element is the function setWiFiRepeaterConfig in the library /lib/cste_modules/wireless.so. This manipulation of the argument apcliKey causes stack-based buffer overflow. It is possible to initiate the…",
+"date": "2026-12-22T19:18:39.697000+00:00",
+"source": "NVD · CVE critiques",
+"kind": "cve",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": 9.1,
+"sev": "crit",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-25T18:51:51+00:00"
+},
+{
+"id": "56339bf1cd24bf83",
+"title": "CVE-2026-156255",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156255",
+"summary": "A security vulnerability has been detected in Linksys Velop LN1100 1.0.9.216616. This impacts an unknown function of the file /cgi-bin/container.cgi?CMD=install of the component Web Interface CGI Handler. Such manipulation of the argument c_name leads to path traversal. It is pos…",
+"date": "2026-12-22T19:18:38.630000+00:00",
+"source": "NVD · CVE critiques",
+"kind": "cve",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": 9.9,
+"sev": "crit",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-25T18:51:51+00:00"
+},
+{
 "id": "8f586e49341d874e",
 "title": "Guitar Center says 4.3 million had payment card info stolen during Black Friday breach",
 "link": "https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach",
@@ -2110,6 +2357,24 @@
 "identite"
 ],
 "first_seen": "2026-12-22T23:21:13+00:00"
+},
+{
+"id": "c7e4fb8ebb26937f",
+"title": "CVE-2026-157933",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-157933",
+"summary": "Hanko before 3.1.0 contains an improper authentication vulnerability in LinkAccount() that skips the email verification check for Flow API OAuth/OIDC logins. Unauthenticated attackers can sign in at a configured provider with an unverified victim email to link the identity and re…",
+"date": "2026-12-22T16:24:22.477000+00:00",
+"source": "NVD · CVE critiques",
+"kind": "cve",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": 9.3,
+"sev": "crit",
+"themes": [
+"vuln",
+"identite"
+],
+"first_seen": "2026-12-25T18:51:51+00:00"
 },
 {
 "id": "8ca50ee49a0eedd7",
