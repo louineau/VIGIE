@@ -1,5 +1,229 @@
 [
 {
+"id": "352d4106f9cba2b6",
+"title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+"link": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+"summary": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four minutes yesterday.The altered listing carried fresh signatures…",
+"date": "2026-12-25T06:09:38+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"fuite"
+],
+"first_seen": "2026-12-25T06:32:46+00:00"
+},
+{
+"id": "ed64ef5091a010d5",
+"title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+"link": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+"summary": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The modification, which originally occurred in December 2025, affects versions 2.3-46 through 2.3-53, Google…",
+"date": "2026-12-25T05:46:28+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-25T06:32:46+00:00"
+},
+{
+"id": "bbb329ca47bf79f0",
+"title": "Vulnerabilities in LLM Judges for Cross-Organization Multi-Agent Systems",
+"link": "https://arxiv.org/abs/2612.39883",
+"summary": "arXiv:2612.39883v1 Announce Type: new Abstract: Organizations increasingly let AI agents act for them and negotiate with agents of other organizations, and they guard actions such as refunds with an LLM judge that checks them against their policy and records. Unlike the targets o…",
+"date": "2026-12-25T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia",
+"vuln"
+],
+"first_seen": "2026-12-25T06:32:46+00:00"
+},
+{
+"id": "837f1b4242b3ce63",
+"title": "Grounding Intelligence: Neurosymbolic AI for Pre-Silicon SoC Security Verification",
+"link": "https://arxiv.org/abs/2612.39932",
+"summary": "arXiv:2612.39932v1 Announce Type: new Abstract: Systems-on-chip (SoCs) combine many functions on one chip and offer high performance at low power and area. Design and verification effort is directed mainly at these goals, and security is often treated as an afterthought. Verifyin…",
+"date": "2026-12-25T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-25T06:32:46+00:00"
+},
+{
+"id": "60dbd8c713740b5e",
+"title": "Multimodal Agentic AI for Unified Attack Identification in ISAC Systems",
+"link": "https://arxiv.org/abs/2612.39982",
+"summary": "arXiv:2612.39982v1 Announce Type: new Abstract: Integrated sensing and communication (ISAC) enables simultaneous data transmission and environmental sensing by exploiting shared wireless resources, including spectrum, waveforms, and hardware. However, this integration also create…",
+"date": "2026-12-25T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-25T06:32:46+00:00"
+},
+{
+"id": "7071e8ddc7a6d4b0",
+"title": "Robust Calibration of Interactive Verification Systems for LLM Agents",
+"link": "https://arxiv.org/abs/2612.40035",
+"summary": "arXiv:2612.40035v1 Announce Type: new Abstract: Large language model (LLM) agents often generate their responses based on external content, such as retrieved passages and tool outputs, which an attacker can poison. We study an interactive protocol in which an uncertified verifier…",
+"date": "2026-12-25T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-25T06:32:46+00:00"
+},
+{
+"id": "d9c2717a095153e7",
+"title": "LLM-Assisted Resource-Aware Online AutoML for IoT Intrusion Detection",
+"link": "https://arxiv.org/abs/2612.40143",
+"summary": "arXiv:2612.40143v1 Announce Type: new Abstract: IoT intrusion detection systems (IDS) must detect evolving attacks in real time while operating under strict latency and memory constraints at edge nodes and gateways. Online learning supports incremental model updating for streamin…",
+"date": "2026-12-25T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-25T06:32:46+00:00"
+},
+{
+"id": "4ee0b1db190d8ec6",
+"title": "Let Agents Fix It: Autonomous Safety Repair for Fine-Tuned LLMs",
+"link": "https://arxiv.org/abs/2612.40244",
+"summary": "arXiv:2612.40244v1 Announce Type: new Abstract: Fine-tuning large language models (LLMs) on entirely benign data can inadvertently compromise their safety alignment. Existing post-hoc repair methods typically rely on human-designed diagnostic and weight-editing strategies. We inv…",
+"date": "2026-12-25T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-25T06:32:46+00:00"
+},
+{
+"id": "eba88428e9d994b8",
+"title": "Don't Trust, Certify: Neuro-Symbolic Triage of Quantum-Vulnerable Cryptography",
+"link": "https://arxiv.org/abs/2612.40263",
+"summary": "arXiv:2612.40263v1 Announce Type: new Abstract: Fault-tolerant quantum computers running Shor's algorithm threaten widely deployed RSA and elliptic-curve cryptography. Migrating affected software to post-quantum cryptography requires identifying which source occurrences need modi…",
+"date": "2026-12-25T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-25T06:32:46+00:00"
+},
+{
+"id": "fb7e6ea631fb272b",
+"title": "Compare the Effects, Not the Run: Typed-Effect Metamorphic Testing for LLM-Agent Prompt Injection",
+"link": "https://arxiv.org/abs/2612.40396",
+"summary": "arXiv:2612.40396v1 Announce Type: new Abstract: LLM agents act through tools, making them targets for indirect prompt injection: an attacker hides an instruction in content the agent reads, and the agent runs it. Measuring robustness faces a test-oracle problem: no automatic crit…",
+"date": "2026-12-25T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-25T06:32:46+00:00"
+},
+{
+"id": "71ad35a7968d691d",
+"title": "TriageGuard: Evidence-Cited Memory Forensics and Cryptographic Malware Triage with an Injection-Resistant LLM Report",
+"link": "https://arxiv.org/abs/2612.40402",
+"summary": "arXiv:2612.40402v1 Announce Type: new Abstract: Ransomware and credential-stealing malware leave their most useful evidence in RAM: injected code, the ciphers they load, live keys and session tokens. Existing tools each answer one part of the question, and large language models (…",
+"date": "2026-12-25T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia",
+"ransomware",
+"identite"
+],
+"first_seen": "2026-12-25T06:32:46+00:00"
+},
+{
+"id": "445e2f29112e93a1",
+"title": "Auth2State: Benchmarking Personalized Privacy in LLM Agent Memory",
+"link": "https://arxiv.org/abs/2612.40465",
+"summary": "arXiv:2612.40465v1 Announce Type: new Abstract: Memory benchmarks for LLM agents test whether an assistant can remember what a user said, but rarely whether it may, and for how long. This authorization is personal and changes over time: users stop categories, delete facts and nar…",
+"date": "2026-12-25T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-25T06:32:46+00:00"
+},
+{
+"id": "ffab61f442dd4d1c",
+"title": "Singapore healthcare data breach impacts 1.1 million people",
+"link": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+"summary": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
+"date": "2026-12-24T20:35:45+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia",
+"sante",
+"fuite"
+],
+"first_seen": "2026-12-25T06:32:46+00:00"
+},
+{
 "id": "3c227952aeebfb16",
 "title": "Amendes.gouv.fr : un pirate revendique la fuite de 2,7 millions d'amendes et de données bancaires",
 "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/amendes-gouv-fr-un-pirate-revendique-la-fuite-de-2-7-millions-d-amendes-et-de-donnees-bancaires",
@@ -34,18 +258,20 @@
 },
 {
 "id": "c56c5ab286a00876",
-"title": "PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers",
+"title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
 "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
-"summary": "PaperCut has issued an advance warning that threat actors are using artificial intelligence (AI) tools to devise sophisticated attacks against internet-exposed PaperCut NG/MF servers. The software company said it has been made aware of \"complex AI-generated multi-step attacks\" th…",
+"summary": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks. The software company said…",
 "date": "2026-12-24T16:02:30+00:00",
 "source": "The Hacker News",
 "kind": "media",
 "cote": "C",
 "group": "Médias",
 "cvss": null,
-"sev": null,
+"sev": "crit",
 "themes": [
-"ia"
+"ia",
+"exploit",
+"vuln"
 ],
 "first_seen": "2026-12-24T18:59:18+00:00"
 },
@@ -168,6 +394,24 @@
 "first_seen": "2026-12-24T18:59:18+00:00"
 },
 {
+"id": "e26009a6eb933a16",
+"title": "Red Hat OpenShift AI - CVE-2026-11599",
+"link": "https://esante.gouv.fr/produits-services/cybersecurite/cyberveille/alertes/red-hat-openshift-ai-cve-2026-11599-2026-12-24",
+"summary": "Il s'agit d'une vulnérabilité de type Server-Side Request Forgery (SSRF) dans le composant odh-model-controller de Red Hat OpenShift AI . Red Hat OpenShift AI est une plateforme...",
+"date": "2026-12-24T12:51:17+00:00",
+"source": "CERT Santé · Alertes",
+"kind": "alerte",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": "high",
+"themes": [
+"ia",
+"vuln"
+],
+"first_seen": "2026-12-25T06:32:46+00:00"
+},
+{
 "id": "c5d150161cd11a67",
 "title": "DataEnclave : VAST Data met l’informatique confidentielle au service des fournisseurs de LLM",
 "link": "https://www.lemagit.fr/actualites/366656118/DataEnclave-VAST-met-linformatique-confidentielle-au-service-des-fournisseurs-de-LLM",
@@ -200,6 +444,23 @@
 "first_seen": "2026-12-24T18:59:18+00:00"
 },
 {
+"id": "eaa82b275db063a5",
+"title": "Grafana - CVE-2026-142621",
+"link": "https://esante.gouv.fr/produits-services/cybersecurite/cyberveille/alertes/grafana-cve-2026-142621-2026-12-24",
+"summary": "Il s'agit d'une vulnérabilité de type condition de concurrence (race condition, CWE-362) dans la fonctionnalité SQL Expressions de Grafana . Grafana est une plateforme de supervision ...",
+"date": "2026-12-24T10:57:38+00:00",
+"source": "CERT Santé · Alertes",
+"kind": "alerte",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": "high",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-25T06:32:46+00:00"
+},
+{
 "id": "d46863fba7acdc6d",
 "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
 "link": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
@@ -216,6 +477,23 @@
 "identite"
 ],
 "first_seen": "2026-12-24T18:59:18+00:00"
+},
+{
+"id": "bd5ec63313d0c2a9",
+"title": "Maxun - CVE-2026-156298",
+"link": "https://esante.gouv.fr/produits-services/cybersecurite/cyberveille/alertes/maxun-cve-2026-156298-2026-12-24",
+"summary": "Il s'agit d'une vulnérabilité d'absence d'authentification dans le service de navigateur de Maxun , implémenté dans le fichier browser/server.ts . Maxun est une plateforme open source ...",
+"date": "2026-12-24T10:34:51+00:00",
+"source": "CERT Santé · Alertes",
+"kind": "alerte",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": "high",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-25T06:32:46+00:00"
 },
 {
 "id": "b4873d901f332e7e",
@@ -1834,6 +2112,40 @@
 "first_seen": "2026-12-22T23:21:13+00:00"
 },
 {
+"id": "8ca50ee49a0eedd7",
+"title": "CVE-2026-157897",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-157897",
+"summary": "SeaDoc sdoc-server through 3.0.11 contains a prototype pollution vulnerability in applyOperations() that allows authenticated users or edit-enabled share link holders to write Object.prototype keys via crafted slate operations. Attackers can send set_node and insert_node operatio…",
+"date": "2026-12-22T16:24:08.600000+00:00",
+"source": "NVD · CVE critiques",
+"kind": "cve",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": 9.9,
+"sev": "crit",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-25T06:32:46+00:00"
+},
+{
+"id": "d29def01fcf40dd4",
+"title": "CVE-2026-156911",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156911",
+"summary": "A vulnerability was found in Edimax BR-6428nS 1.16. This impacts the function formUpload of the file /bin/webs of the component Web Server. The manipulation of the argument binary results in improper verification of cryptographic signature. The attack may be launched remotely. Th…",
+"date": "2026-12-22T16:23:36.777000+00:00",
+"source": "NVD · CVE critiques",
+"kind": "cve",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": 10.0,
+"sev": "crit",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-25T06:32:46+00:00"
+},
+{
 "id": "dfc21351ab94020f",
 "title": "UK PM tells ministers to move faster on cyber defense as AI risk accelerates",
 "link": "https://therecord.media/uk-prime-minister-urges-faster-ai-cyberdefense-development",
@@ -1969,6 +2281,23 @@
 "vuln"
 ],
 "first_seen": "2026-12-22T23:21:13+00:00"
+},
+{
+"id": "7b1daaedd30d63c0",
+"title": "CVE-2026-156254",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156254",
+"summary": "A weakness has been identified in Linksys Velop LN1100 1.0.9.216616. This affects the function ExecSysCommand of the component JNAP Diagnostics. This manipulation of the argument cmd/param causes os command injection. It is possible to initiate the attack remotely. The exploit ha…",
+"date": "2026-12-22T14:20:02.710000+00:00",
+"source": "NVD · CVE critiques",
+"kind": "cve",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": 9.1,
+"sev": "crit",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-25T06:32:46+00:00"
 },
 {
 "id": "57db85a035fa33df",
@@ -46941,23 +47270,6 @@
 "summary": "Breaking Claude Code Opus 5 Auto Mode Anthropic are putting a great deal of faith in Claude Code's auto mode for protecting their coding agent users against prompt injection attacks. They recently made that the default and have made bold claims about its effectiveness. Johann Reh…",
 "date": "2026-08-27T22:50:25+00:00",
 "source": "Simon Willison · Prompt injection",
-"kind": "recherche",
-"cote": "B",
-"group": "Sécurité de l'IA",
-"cvss": null,
-"sev": null,
-"themes": [
-"ia"
-],
-"first_seen": "2026-11-19T10:50:56+00:00"
-},
-{
-"id": "e4fb3a34de495bf6",
-"title": "Breaking Claude Code Opus 5 Auto Mode",
-"link": "https://embracethered.com/blog/posts/2026/breaking-claude-code-opus-5-and-automode/",
-"summary": "In this post, we explore how a simple website summary request hijacks Claude Code Opus 5 in Auto Mode and achieves code execution with 60-80% attack success rate using a small sample size. This is interesting because a third-party evaluation commissioned by Anthropic showed a 0.0…",
-"date": "2026-08-27T04:00:00+00:00",
-"source": "Embrace The Red",
 "kind": "recherche",
 "cote": "B",
 "group": "Sécurité de l'IA",
