@@ -1,5 +1,55 @@
 [
 {
+"id": "ada30f1d438aafba",
+"title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+"link": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+"summary": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]",
+"date": "2026-12-26T16:49:38+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia",
+"sante"
+],
+"first_seen": "2026-12-26T22:07:19+00:00"
+},
+{
+"id": "17a9de14ad22c338",
+"title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+"link": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+"summary": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals. [...]",
+"date": "2026-12-26T15:32:34+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-26T22:07:19+00:00"
+},
+{
+"id": "a4d4eb3922960949",
+"title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+"link": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+"summary": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches. [...]",
+"date": "2026-12-26T14:31:40+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-26T22:07:19+00:00"
+},
+{
 "id": "b9394972bca77a48",
 "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
 "link": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
@@ -28,6 +78,21 @@
 "sev": null,
 "themes": [],
 "first_seen": "2026-12-26T13:28:58+00:00"
+},
+{
+"id": "285ebfe2b790930e",
+"title": "Sécurité, autonomie, performances : 5 fonctions natives de Samsung One UI à activer sur vos Galaxy",
+"link": "https://www.zdnet.fr/pratique/securite-autonomie-performances-5-fonctions-natives-de-samsung-one-ui-a-activer-sur-vos-galaxy-510913.htm#xtor=RSS-1",
+"summary": "Cinq réglages gratuits cachés dans Maintenance de l’appareil (One UI) permettent d’améliorer l’autonomie, les performances et la sécurité de votre Samsung Galaxy en moins d’une minute chacun.",
+"date": "2026-12-26T03:12:42+00:00",
+"source": "ZDNet.fr",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-26T22:07:19+00:00"
 },
 {
 "id": "c160a64b505c7ac1",
