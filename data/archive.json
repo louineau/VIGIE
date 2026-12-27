@@ -1,5 +1,39 @@
 [
 {
+"id": "7159ae83f9f0dffc",
+"title": "Vodafone data breach exposes banking details of some UK customers",
+"link": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+"summary": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. [...]",
+"date": "2026-12-27T16:40:59+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"fuite"
+],
+"first_seen": "2026-12-27T22:29:28+00:00"
+},
+{
+"id": "5b681e89c940f687",
+"title": "Rogers warns of data breach impacting internet and TV customers",
+"link": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+"summary": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information. [...]",
+"date": "2026-12-27T15:37:46+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"fuite"
+],
+"first_seen": "2026-12-27T22:29:28+00:00"
+},
+{
 "id": "6447f401444b60f6",
 "title": "v4.106.0",
 "link": "https://github.com/langfuse/langfuse/releases/tag/v4.106.0",
@@ -15,6 +49,446 @@
 "ia"
 ],
 "first_seen": "2026-12-27T13:41:35+00:00"
+},
+{
+"id": "a8edc4eb1d9c4a58",
+"title": "Nouvel iPhone sous le sapin : activez le DNS privé en 2 minutes pour blinder la sécurité de vos proches",
+"link": "https://www.zdnet.fr/pratique/nouvel-iphone-sous-le-sapin-activez-le-dns-prive-en-2-minutes-pour-blinder-la-securite-de-vos-proches-509654.htm#xtor=RSS-1",
+"summary": "Entre un nouvel iPhone tout juste déballé au pied du sapin et les connexions sur les réseaux Wi-Fi publics des gares, des aéroports ou des hôtels pendant les vacances de fin d'année, les smartphones de la famille sont particulièrement exposés. Avant de laisser vos proches navigue…",
+"date": "2026-12-27T07:12:24+00:00",
+"source": "ZDNet.fr",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-27T22:29:28+00:00"
+},
+{
+"id": "34e3fce02182e64b",
+"title": "Kinatico response to cyber incident",
+"link": "https://announcements.asx.com.au/asxpdf/20261127/pdf/0774zl1023pfpc.pdf",
+"summary": "Leading Australian “Know Your People” RegTech company, Kinatico Limited (ASX:KYP) advises that it is investigating a cyber incident relating to limited external AI agent driven activity within one of Kinatico’s legacy solutions, Cited™. As ... (https://incidentdatabase.ai/cite/19…",
+"date": "2026-12-27T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-27T22:29:28+00:00"
+},
+{
+"id": "2f2c01797aa5126b",
+"title": "Kinatico Cyber Incident: Personal Information of 320 Individuals Accessed After AI-Agent Activity",
+"link": "https://www.threatintel.co.nz/kinatico-cyber-incident-personal-information-of-320-individuals-accessed-after-ai-agent-activity/",
+"summary": "An Australian technology company with operations across Australia and New Zealand is investigating a cybersecurity incident involving unauthorised access to personal information held within one of its legacy software platforms. Kinatico Li ... (https://incidentdatabase.ai/cite/19…",
+"date": "2026-12-27T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-27T22:29:28+00:00"
+},
+{
+"id": "bc3a112ff2299138",
+"title": "Kinatico closes investigation into cyber incident",
+"link": "https://announcements.asx.com.au/asxpdf/20261202/pdf/077d1y0h51fk4p.pdf",
+"summary": "Leading Australian “Know Your People” RegTech company, Kinatico Limited (ASX:KYP) is pleased to advise that it has closed its internal investigation into the cyber incident that last week impacted one of its legacy solutions, Cited™. Cited ... (https://incidentdatabase.ai/cite/19…",
+"date": "2026-12-27T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-27T22:29:28+00:00"
+},
+{
+"id": "99494148ea9f806e",
+"title": "Kinatico Closes Its Cyber Probe and Brings Cited Back Online",
+"link": "https://stockwirex.com/asx-stock-news/tech-ai/kyp-kinatico-cyber-incident-investigation-december-2026/",
+"summary": "Key Takeaways Kinatico has closed its investigation into the cyber incident that hit Cited, with no extra impacts found since the 27 November announcement. Cited is back online, and no other Kinatico solutions were affected. No scanned i ... (https://incidentdatabase.ai/cite/1916…",
+"date": "2026-12-27T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-27T22:29:28+00:00"
+},
+{
+"id": "ccfd1d17b4d2f817",
+"title": "Australian companies grapple with cyber breaches in 2026",
+"link": "https://www.reuters.com/legal/litigation/australian-cyber-breaches-mount-2026-2026-12-18/",
+"summary": "December 24 - Australia's Praemium (PPS.AX) said on Thursday a cybersecurity incident had affected a secondary data environment of its wealth management platform Powerwrap, potentially exposing personal information. The breach is the lates ... (https://incidentdatabase.ai/cite/19…",
+"date": "2026-12-27T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-27T22:29:28+00:00"
+},
+{
+"id": "b61af73e61f158a2",
+"title": "KI-Stimme-Betrug: Schwyzer Unternehmer verliert Millionen",
+"link": "https://www.srf.ch/news/schweiz/mittels-ki-zu-millionenbetrug-ki-stimme-betrug-schwyzer-unternehmer-verliert-millionen",
+"summary": "Ein Geschäftsinhaber aus dem Kanton Schwyz ist Opfer eines sogenannten CEO-Fraud-Versuchs geworden. Eine unbekannte Täterschaft hat zur Täuschung künstliche Intelligenz eingesetzt und so mehrere Millionen Franken erbeutet. Die Überweisung ... (https://incidentdatabase.ai/cite/191…",
+"date": "2026-12-27T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-27T22:29:28+00:00"
+},
+{
+"id": "94eece656a0b067b",
+"title": "Svitto, azienda perde milioni a causa di truffatori telefonici",
+"link": "https://www.rsi.ch/info/svizzera/Svitto-azienda-perde-milioni-a-causa-di-truffatori-telefonici--3438249.html",
+"summary": "Dei truffatori hanno ingannato telefonicamente un imprenditore del Cantone di Svitto e sottratto alla sua azienda diversi milioni di franchi. Per perpetrare la truffa hanno anche utilizzato l’intelligenza artificiale. I criminali hanno pre ... (https://incidentdatabase.ai/cite/19…",
+"date": "2026-12-27T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-27T22:29:28+00:00"
+},
+{
+"id": "cf0ca0938b17df18",
+"title": "Deepfake voice fraud dupes Swiss businessman into transferring millions",
+"link": "https://www.biometricupdate.com/202601/deepfake-voice-fraud-dupes-swiss-businessman-into-transferring-millions",
+"summary": "CEO fraud enabled by voice deepfake technology has claimed another victim, this time in Switzerland. Deploying audio manipulated to sound like a trusted business partner, fraudsters bamboozled an entrepreneur from the canton of Schwyz into ... (https://incidentdatabase.ai/cite/19…",
+"date": "2026-12-27T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-27T22:29:28+00:00"
+},
+{
+"id": "9ae96425d4d6637f",
+"title": "Week 4: \"Urgent money transfer\" – CEO fraud remains a persistent threat to SMEs",
+"link": "https://www.bacs.admin.ch/en/26w4-en",
+"summary": "In the fast pace of daily business, emails from superiors often set priorities. When senior management issues an instruction, it is usually carried out quickly and without question. This reflex is deliberately exploited in CEO fraud. Attack ... (https://incidentdatabase.ai/cite/1…",
+"date": "2026-12-27T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-27T22:29:28+00:00"
+},
+{
+"id": "8506264684332e51",
+"title": "L'arnaque au président se perfectionne",
+"link": "https://entrepriseromande.ch/web/er/w/l-arnaque-au-pr%C3%A9sident-se-perfectionne",
+"summary": "Un haut dirigeant de l'entreprise appelle un responsable des finances pour lui demander de réaliser un virement en urgence à un fournisseur étranger. Pas de doute, c'est bien lui. Sa voix est facilement reconnaissable, avec son accent typiq ... (https://incidentdatabase.ai/cite/1…",
+"date": "2026-12-27T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-27T22:29:28+00:00"
+},
+{
+"id": "e60437b01824b72b",
+"title": "Bescheid 2026-0.396.500",
+"link": "https://ris.bka.gv.at/Dokumente/Dsk/DSBT_20260722_2026_0_396_500_00/DSBT_20260722_2026_0_396_500_00.html",
+"summary": "\\[Anmerkung Bearbeiter/in: Namen und Firmen, Rechtsformen und Produktbezeichnungen, Adressen (inkl. URLs, IP- und E-Mail-Adressen), Aktenzahlen (und dergleichen), statistische Angaben etc., sowie deren Initialen und Abkürzungen können aus P ... (https://incidentdatabase.ai/cite/1…",
+"date": "2026-12-27T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-27T22:29:28+00:00"
+},
+{
+"id": "6dd9174896b146f2",
+"title": "Keine Rechtsgrundlage, kein Problem? Polizei kämpft um ihre Gesichtserkennung",
+"link": "https://epicenter.works/content/keine-rechtsgrundlage-kein-problem-polizei-kaempft-um-ihre-gesichtserkennung",
+"summary": "Im März 2023 fotografierte die Polizei bei einer Klimademo in Wien einen Teilnehmer und ließ das Bild automatisiert durch ihre Gesichtsdatenbank mit mehr als einer halben Million Gesichtern laufen. Wir haben dagegen Beschwerde eingebracht, ... (https://incidentdatabase.ai/cite/19…",
+"date": "2026-12-27T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-27T22:29:28+00:00"
+},
+{
+"id": "1036d57ecb5933d2",
+"title": "Kritik an Gesichtserkennung bei Demos",
+"link": "https://wien.orf.at/stories/3310896/",
+"summary": "Rund 140 Personen wurden rund um die Demonstration gegen die Gaskonferenz von 27. bis 29. März 2023 in Wien festgenommen. Die Protestierenden warfen der Polizei vor, besonders rigoros vorgegangen zu sein, es sei bei dem Einsatz zu überschie ... (https://incidentdatabase.ai/cite/1…",
+"date": "2026-12-27T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-27T22:29:28+00:00"
+},
+{
+"id": "5472e4a6085e110c",
+"title": "DSB erklärt Einsatz von Gesichtserkennung durch Polizei für rechtswidrig",
+"link": "https://epicenter.works/content/dsb-erklaert-einsatz-von-gesichtserkennung-durch-polizei-fuer-rechtswidrig",
+"summary": "Update: Die LPD Wien hat Bescheidbeschwerde eingelegt und die Thematik vor Gericht geholt. Wir waren bei der öffentlichen Verhandlung und warten jetzt aufs Urteil. Mehr dazu hier. Im März 2023 nahm ein Mann an einer Klimademo in Wien teil. ... (https://incidentdatabase.ai/cite/19…",
+"date": "2026-12-27T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-27T22:29:28+00:00"
+},
+{
+"id": "01f25bd30a3c087e",
+"title": "Kommentar: Wenn ein Gesicht zum Verdacht wird",
+"link": "https://www.amnesty.at/aus-dem-magazin/kommentar-wenn-ein-gesicht-zum-verdacht-wird/",
+"summary": "Wien, Ende März 2023. Bei Protesten gegen die Europäische Gaskonferenz nahe Stadtpark löst die Polizei eine Demonstration gewaltsam auf. Rund 140 Menschen werden festgenommen und ins Polizeianhaltezentrum Roßauer Lände gebracht. Einige verw ... (https://incidentdatabase.ai/cite/1…",
+"date": "2026-12-27T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-27T22:29:28+00:00"
+},
+{
+"id": "bc41d98f46e95bee",
+"title": "Experts of the Human Rights Committee Praise Austria’s Efforts to Identify Victims of Trafficking, Raise Questions on Dealing with Extreme Heat and the High Proportion of Women in Part-Time Work",
+"link": "https://www.ungeneva.org/en/news-media/meeting-summary/2026/10/experts-human-rights-committee-praise-austrias-efforts-identify",
+"summary": "The Human Rights Committee today concluded its consideration of the sixth periodic report of Austria on how the State implements the provisions of the International Covenant on Civil and Political Rights. Committee Experts praised Austria’s ... (https://incidentdatabase.ai/cite/1…",
+"date": "2026-12-27T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-27T22:29:28+00:00"
+},
+{
+"id": "e1f542a02d25414f",
+"title": "Kampf um Entschädigung nach Fehler der Gesichtserkennung",
+"link": "https://www.derstandard.at/story/3000000215580/kampf-um-entschaedigung-nach-fehler-der-gesichtserkennung",
+"summary": "Seit vier Jahren setzt die heimische Polizei zur Aufklärung von Verbrechen auch die digitale Gesichtserkennung ein. Das Bundeskriminalamt, die Landeskriminalämter und der Verfassungsschutz dürfen Bilder, die zum Beispiel von Überwachungskam ... (https://incidentdatabase.ai/cite/1…",
+"date": "2026-12-27T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-27T22:29:28+00:00"
+},
+{
+"id": "4d6d0c91706b7c2d",
+"title": "KI-Fehler: Das Tagebuch aus dem Horror-Knast",
+"link": "https://www.krone.at/3235486",
+"summary": "David P.s Drama sorgt für Aufregung. Wie am Sonntag von der „Krone“ in einer ausführlichen Reportage berichtet, war der junge Wiener im Frühjahr 2023 von einem polizeilichen KI-Gesichtsfelderkennungsprogramm fälschlicherweise als der gesuch ... (https://incidentdatabase.ai/cite/1…",
+"date": "2026-12-27T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-27T22:29:28+00:00"
+},
+{
+"id": "81e8548ad51036c4",
+"title": "Falsche Beschuldigung aufgrund fehlerhafter Gesichtserkennung (17798/J)",
+"link": "https://www.parlament.gv.at/dokument/XXVII/J/17798/fnameorig_1609765.html",
+"summary": "Am 4.2.2023 wurde in der Krone ein Bericht veröffentlicht, in welchem geschildert wird, dass sich ein unbeteiligter Bürger aufgrund fehlerhafter Gesichtserkennungssoftware plötzlich im Gefängnis wiederfindet. Die Geschichte beginnt am 23.05 ... (https://incidentdatabase.ai/cite/1…",
+"date": "2026-12-27T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-27T22:29:28+00:00"
+},
+{
+"id": "7fec75e9c2f65623",
+"title": "Falsche Beschuldigung aufgrund fehlerhafter Gesichtserkennung (17229/AB)",
+"link": "https://www.parlament.gv.at/dokument/XXVII/AB/17229/imfname_1621805.pdf",
+"summary": "Der Abgeordnete zum Nationalrat Dr. Nikolaus Scherak, MA, Kolleginnen und Kollegen haben am 9. Februar 2024 unter der Nr. 17797/J an mich eine schriftliche parlamentarische Anfrage betreffend „Falsche Beschuldigung aufgrund fehlerhafter Ges ... (https://incidentdatabase.ai/cite/1…",
+"date": "2026-12-27T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-27T22:29:28+00:00"
+},
+{
+"id": "9a90bc7fcc1277ab",
+"title": "Falsche Beschuldigung aufgrund fehlerhafter Gesichtserkennung (17230/AB)",
+"link": "https://www.parlament.gv.at/dokument/XXVII/AB/17230/imfname_1621813.pdf",
+"summary": "die Abgeordneten zum Nationalrat Dr. Nikolaus Scherak, MA, Kolleginnen und Kollegen haben am 9. Februar 2024 unter der Nr. 17798/J-NR/2024 an mich eine schriftliche parlamentarische Anfrage betreffend „Falsche Beschuldigung aufgrund fehlerh ... (https://incidentdatabase.ai/cite/1…",
+"date": "2026-12-27T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-27T22:29:28+00:00"
+},
+{
+"id": "a377aaa0c06b8ae1",
+"title": "Folgeanfrage: Falsche Beschuldigung aufgrund fehlerhafter Gesichtserkennung (18380/AB)",
+"link": "https://www.parlament.gv.at/dokument/XXVII/AB/18380/imfname_1652923.pdf",
+"summary": "Der Abgeordnete zum Nationalrat Dr. Nikolaus Scherak, MA, Kolleginnen und Kollegen haben am 27. Juni 2024 unter der Nr. 18981/J an mich eine schriftliche parlamentarische Anfrage betreffend „Folgeanfrage: Falsche Beschuldigung aufgrund fehl ... (https://incidentdatabase.ai/cite/1…",
+"date": "2026-12-27T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-27T22:29:28+00:00"
+},
+{
+"id": "78b40469c547c77b",
+"title": "Folgeanfrage: Falsche Beschuldigung aufgrund fehlerhafter Gesichtserkennung (18378/AB)",
+"link": "https://www.parlament.gv.at/dokument/XXVII/AB/18378/imfname_1652916.pdf",
+"summary": "die Abgeordneten zum Nationalrat Dr. Nikolaus Scherak, MA, Kolleginnen und Kollegen haben am 27. Juni 2024 unter der Nr. 18982/J-NR/2024 an mich eine schriftliche parlamentarische Anfrage betreffend „Folgeanfrage: Falsche Beschuldigung aufg ... (https://incidentdatabase.ai/cite/1…",
+"date": "2026-12-27T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-27T22:29:28+00:00"
+},
+{
+"id": "05cd8764f496ddbc",
+"title": "Wenn eine KI unsere Gesichter scannt",
+"link": "https://oe1.orf.at/programm/20250919/807463/Wenn-eine-KI-unsere-Gesichter-scannt",
+"summary": "An der ungarisch-serbischen Grenze wird David P. im Oktober 2023 festgenommen. Gegen ihn liegt ein internationaler Haftbefehl vor, ausgestellt von der Staatsanwaltschaft Graz. Das Video einer Supermarktüberwachungskamera belastete ihn. Der ... (https://incidentdatabase.ai/cite/19…",
+"date": "2026-12-27T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-27T22:29:28+00:00"
+},
+{
+"id": "f89c289de78b1e65",
+"title": "El TSJ de Canarias multa a un abogado por citar hasta 48 sentencias falsas sugeridas por IA",
+"link": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Canarias/Oficina-de-Comunicacion/Notas-de-prensa/El-TSJ-de-Canarias-multa-a-un-abogado-por-citar-hasta-48-sentencias-falsas-sugeridas-por-IA",
+"summary": "La Sala de lo Penal del Tribunal Superior de Justicia de Canarias (TSJC) ha impuesto una multa de 420 euros a un abogado como autor de una actuación contraria al deber de veracidad y a las reglas de la buena fe con abuso del servicio públic ... (https://incidentdatabase.ai/cite/1…",
+"date": "2026-12-27T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-27T22:29:28+00:00"
 },
 {
 "id": "ada30f1d438aafba",
