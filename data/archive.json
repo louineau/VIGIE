@@ -1,5 +1,22 @@
 [
 {
+"id": "6447f401444b60f6",
+"title": "v4.106.0",
+"link": "https://github.com/langfuse/langfuse/releases/tag/v4.106.0",
+"summary": "What's Changed refactor(datasets): decouple web router and tests from dataset service strategy flags by @marliessophie in #22892 feat(worker): match session rules and buffer session activity at ingestion by @marliessophie in #22404 test(mcp): cover missing-scope and cross-project…",
+"date": "2026-12-27T07:14:49+00:00",
+"source": "Langfuse · Versions sécurité",
+"kind": "version",
+"cote": "A",
+"group": "Écosystème IA open source",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-27T13:41:35+00:00"
+},
+{
 "id": "ada30f1d438aafba",
 "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
 "link": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
