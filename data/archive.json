@@ -1,5 +1,502 @@
 [
 {
+"id": "4d67993bdc1e92e4",
+"title": "Blackboard confirms security breach behind global LMS outage",
+"link": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+"summary": "Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer environments. [...]",
+"date": "2026-12-28T21:37:41+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-28T22:45:58+00:00"
+},
+{
+"id": "769f87ec4ab5fc0c",
+"title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+"link": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+"summary": "Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available. [...]",
+"date": "2026-12-28T19:59:35+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": "crit",
+"themes": [
+"exploit",
+"vuln"
+],
+"first_seen": "2026-12-28T22:45:58+00:00"
+},
+{
+"id": "8fc898b2f53af73a",
+"title": "University of Arizona delays classes after cyberattack",
+"link": "https://therecord.media/arizona-cyberattack-university-ai",
+"summary": "A cyberattack forced the University of Arizona to shut down most campus systems and delay winter classes.",
+"date": "2026-12-28T19:15:00+00:00",
+"source": "The Record",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-28T22:45:58+00:00"
+},
+{
+"id": "1565bc6018991a56",
+"title": "Cyberattack disrupts access to hundreds of scientific journals",
+"link": "https://therecord.media/cyberattack-disrupts-access-to-science-journals",
+"summary": "Springer Nature, which reportedly hosts more than 13 percent of the world’s scientific papers, said in a Sunday press release that there is no evidence that research records have been affected by the breach.",
+"date": "2026-12-28T18:59:00+00:00",
+"source": "The Record",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-28T22:45:58+00:00"
+},
+{
+"id": "cc794371447fc8ba",
+"title": "Cyberattack targets Hamburg hacker conference, sends fake security warnings to attendees",
+"link": "https://therecord.media/cyberattack-targets-hamburg-hacker-conference",
+"summary": "The fraudulent emails, sent in German and English, claimed there was a security threat to the 40th Chaos Communication Congress (40C3) and its attendees.",
+"date": "2026-12-28T17:15:00+00:00",
+"source": "The Record",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-28T22:45:58+00:00"
+},
+{
+"id": "7eaa7eb58abd465f",
+"title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+"link": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+"summary": "Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the code on web pages? Or that a break-in that reached customers'…",
+"date": "2026-12-28T17:00:39+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": "crit",
+"themes": [
+"ia",
+"exploit"
+],
+"first_seen": "2026-12-28T22:45:58+00:00"
+},
+{
+"id": "d9a283849d38af84",
+"title": "Coinbase confirms security incident after $84 million stolen on Christmas Day",
+"link": "https://therecord.media/coinbase-crypto-theft-cyberattack",
+"summary": "Coinbase suffered a security incident on Christmas that involved the theft of more than $80 million worth of cryptocurrency.",
+"date": "2026-12-28T16:45:00+00:00",
+"source": "The Record",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-28T22:45:58+00:00"
+},
+{
+"id": "9a1e48027e237cad",
+"title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+"link": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+"summary": "Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting to target artificial intelligence (AI) infrastructure with an aim to steal credentials and compromise cloud accounts. The activity, detailed…",
+"date": "2026-12-28T16:27:40+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia",
+"identite"
+],
+"first_seen": "2026-12-28T22:45:58+00:00"
+},
+{
+"id": "9b7b9b9f1b1d426c",
+"title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+"link": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+"summary": "Unknown threat actors managed to push nine malicious versions of a Python library named adalflow over a span of two hours to push a credential stealer, according to findings from StepSecurity. The incident, which took place on December 24, 2026, involved backdoored versions 1.1.5…",
+"date": "2026-12-28T16:09:24+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"identite",
+"supply"
+],
+"first_seen": "2026-12-28T22:45:58+00:00"
+},
+{
+"id": "79314947bbb597b2",
+"title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
+"link": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
+"summary": "Cybersecurity researchers have disclosed details of a sophisticated malware campaign dubbed CryRaster that employs three seemingly harmless npm packages to distribute a Windows remote access trojan (RAT). The malware kit, according to SafeDep, is split across the three packages s…",
+"date": "2026-12-28T16:04:50+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"supply"
+],
+"first_seen": "2026-12-28T22:45:58+00:00"
+},
+{
+"id": "ad1bedd6907be9f3",
+"title": "Le décret sur la prise en charge des logiciels d'aide à la prescription espéré début 2027",
+"link": "https://www.ticsante.com/Story?Id=8593",
+"summary": "PARIS (TICsanté) - Le président de France Biotech, Frédéric Girard, a signalé le 9 décembre avoir reçu le projet de décret sur la prise en charge des logiciels d'aide à la prescription, lui permettant d'\"espérer\" une publication et une mise en œuvre \"début 2027\".",
+"date": "2026-12-28T16:00:00+00:00",
+"source": "TICsanté",
+"kind": "media",
+"cote": "C",
+"group": "Santé numérique",
+"cvss": null,
+"sev": null,
+"themes": [
+"sante"
+],
+"first_seen": "2026-12-28T22:45:58+00:00"
+},
+{
+"id": "ef7a1a5b4d10f7c2",
+"title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
+"link": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
+"summary": "Google on Sunday said it has started rolling out safeguards into its latest Gemini artificial intelligence (AI) models to prevent them from being used to crack widely-used cryptographic schemes, following similar moves by Anthropic and OpenAI. To that end, the company has updated…",
+"date": "2026-12-28T15:47:05+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-28T22:45:58+00:00"
+},
+{
+"id": "9f189192657b580a",
+"title": "Mistral AI discloses breach, asks users to rotate credentials",
+"link": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+"summary": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November. [...]",
+"date": "2026-12-28T15:45:22+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia",
+"identite"
+],
+"first_seen": "2026-12-28T22:45:58+00:00"
+},
+{
+"id": "439cb23eaac40af2",
+"title": "Apache MINA SSHD",
+"link": "https://esante.gouv.fr/produits-services/cybersecurite/cyberveille/alertes/apache-mina-sshd-2026-12-28",
+"summary": "Il s'agit d'une vulnérabilité de contournement d'authentification dans le composant sshd-core d' Apache MINA SSHD . Apache MINA SSHD est une bibliothèque Java permettant d'intégrer...",
+"date": "2026-12-28T15:40:31+00:00",
+"source": "CERT Santé · Alertes",
+"kind": "alerte",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": "high",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-28T22:45:58+00:00"
+},
+{
+"id": "90f9ffd6b6044ea2",
+"title": "Anthropic removes Claude app system scanner after privacy backlash",
+"link": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+"summary": "Anthropic has disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered an extensive data-collection module called Umber Finch. [...]",
+"date": "2026-12-28T15:23:54+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-28T22:45:58+00:00"
+},
+{
+"id": "e838a3a2a8de77dd",
+"title": "Papercut SMTP",
+"link": "https://esante.gouv.fr/produits-services/cybersecurite/cyberveille/alertes/papercut-smtp-2026-12-28",
+"summary": "Il s'agit d'une vulnérabilité d' absence d'authentification dans l'API de gestion des règles de Papercut SMTP. Papercut SMTP est un serveur SMTP destiné principalement aux...",
+"date": "2026-12-28T15:20:50+00:00",
+"source": "CERT Santé · Alertes",
+"kind": "alerte",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": "high",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-28T22:45:58+00:00"
+},
+{
+"id": "18cd40e8e78e5a93",
+"title": "XEFI visé par le groupe de hackers WASP, qui menace de publier des données",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/xefi-vise-par-le-groupe-de-hackers-wasp-qui-menace-de-publier-des-donnees",
+"summary": "Le prestataire informatique français XEFI fait l'objet d'une revendication de cyberattaque par un nouveau groupe cybercriminel baptisé WASP. La société XEFI Grand Lyon SAS figure sur son site de divulgation de données, avec un compte à rebours avant une éventuelle publication.",
+"date": "2026-12-28T15:18:04+00:00",
+"source": "Le Monde Informatique · Sécurité",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-28T22:45:58+00:00"
+},
+{
+"id": "99ad0bd912de268b",
+"title": "JetBrains Hub",
+"link": "https://esante.gouv.fr/produits-services/cybersecurite/cyberveille/alertes/jetbrains-hub-2026-12-28",
+"summary": "Il s'agit d'une vulnérabilité d' élévation de privilèges dans le mécanisme de synchronisation des groupes Google Workspace de JetBrains Hub . JetBrains Hub est une plateforme de gesti ...",
+"date": "2026-12-28T15:01:19+00:00",
+"source": "CERT Santé · Alertes",
+"kind": "alerte",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": "high",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-28T22:45:58+00:00"
+},
+{
+"id": "777d214dbed78fac",
+"title": "French law firm whose clients include Telegram’s Durov confirms cyberattack",
+"link": "https://therecord.media/france-cyberattack-ransomware-anubis",
+"summary": "A prominent French law firm whose clients have included Telegram founder Pavel Durov and former French President Nicolas Sarkozy confirmed over the weekend that it was hit by a cyberattack after a ransomware group claimed responsibility for the incident.",
+"date": "2026-12-28T14:45:00+00:00",
+"source": "The Record",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ransomware"
+],
+"first_seen": "2026-12-28T22:45:58+00:00"
+},
+{
+"id": "f6608a40dea35568",
+"title": "Microsoft to disable Exchange Online basic auth by default in January",
+"link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
+"summary": "Microsoft warned customers that it will start turning off SMTP basic authentication for Exchange Online by default in late January 2027. [...]",
+"date": "2026-12-28T14:39:18+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-28T22:45:58+00:00"
+},
+{
+"id": "7c62afa378b2b495",
+"title": "PaperCut NG et MF : des attaques assistées par IA exploitent plusieurs failles",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/papercut-ng-et-mf-des-attaques-assistees-par-ia-exploitent-plusieurs-failles",
+"summary": "Des attaquants exploitent en chaîne plusieurs vulnérabilités des serveurs de gestion d'impression PaperCut NG et MF avec l'aide de l'IA, selon l'éditeur. Celui-ci indique avoir été alerté par des spécialistes du renseignement sur les menaces et par des chercheurs d'Anthropic. En…",
+"date": "2026-12-28T14:32:02+00:00",
+"source": "Le Monde Informatique · Sécurité",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia",
+"vuln"
+],
+"first_seen": "2026-12-28T22:45:58+00:00"
+},
+{
+"id": "bb96711a6c9ce14f",
+"title": "WhatsApp renforce son chiffrement avec une protection contre les futures attaques quantiques",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/whatsapp-renforce-son-chiffrement-avec-une-protection-contre-les-futures-attaques-quantiques",
+"summary": "L'objectif est de protéger les échanges contre les futures capacités de déchiffrement des ordinateurs quantiques, mais aussi contre les attaques dites « collecter maintenant, déchiffrer plus tard ».",
+"date": "2026-12-28T14:27:14+00:00",
+"source": "Le Monde Informatique · Sécurité",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-28T22:45:58+00:00"
+},
+{
+"id": "3163490981bee373",
+"title": "Cyberattaques de Noël : les accès aux SI et les prestataires en première ligne",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-de-noel-les-acces-aux-si-et-les-prestataires-en-premiere-ligne",
+"summary": "Intrusion dans des environnements cloud de Mistral AI, données clients exposées chez les prestataires de La Poste Mobile et Nexity : les cyberattaques révélées autour de Noël, en France et à l'étranger, soulignent les risques liés à l'interconnexion des SI. En Suisse, la Vaudoise…",
+"date": "2026-12-28T14:12:00+00:00",
+"source": "Le Monde Informatique · Sécurité",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-28T22:45:58+00:00"
+},
+{
+"id": "0d2f4f2df407215a",
+"title": "La médecine du travail autorisée par décret à accéder au dossier médical partagé",
+"link": "https://www.ticsante.com/Story?Id=8592",
+"summary": "PARIS (TICsanté) - Un décret publié le 10 décembre au Journal officiel (JO) autorise la médecine du travail à accéder au dossier médical partagé (DMP) sous réserve que le titulaire ou son représentant légal donne son consentement explicite.",
+"date": "2026-12-28T14:00:00+00:00",
+"source": "TICsanté",
+"kind": "media",
+"cote": "C",
+"group": "Santé numérique",
+"cvss": null,
+"sev": null,
+"themes": [
+"sante"
+],
+"first_seen": "2026-12-28T22:45:58+00:00"
+},
+{
+"id": "3f75a46227254573",
+"title": "Microsoft Teams now lets admins block custom file extensions",
+"link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
+"summary": "Microsoft Teams now lets administrators modify the list of file extensions commonly associated with security threats to meet their company's security requirements. [...]",
+"date": "2026-12-28T13:28:56+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-28T22:45:58+00:00"
+},
+{
+"id": "c16969f7c5b6dd55",
+"title": "Academic publishing giant Springer Nature hit by cyberattack",
+"link": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
+"summary": "Academic publishing giant Springer Nature has taken some systems and digital platforms offline while investigating a cyberattack detected on Christmas Eve. [...]",
+"date": "2026-12-28T12:23:41+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-28T22:45:58+00:00"
+},
+{
+"id": "a6985804ab22f3e1",
+"title": "2026, l'année des véritables débuts de l'inférence locale",
+"link": "https://www.lemagit.fr/tribune/2026-lannee-des-veritables-debuts-de-linference-locale",
+"summary": "L'IA générative pour tous, sur le terminal, sans Cloud ? Depuis le printemps, ce n'est plus un rêve lointain réservé aux bourses les mieux remplies. Et le phénomène ne fait que s'accélérer.",
+"date": "2026-12-28T12:17:00+00:00",
+"source": "LeMagIT",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-28T22:45:58+00:00"
+},
+{
+"id": "538006770148f75b",
+"title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+"link": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+"summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-139968 Six Apart Movable Type Code Injection Vulnerability CVE-2026-152654 SonicWall SMA1000 Appliances Authentication Bypass Using a…",
+"date": "2026-12-28T12:00:00+00:00",
+"source": "CISA · Advisories",
+"kind": "avis",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": null,
+"themes": [
+"exploit",
+"vuln"
+],
+"first_seen": "2026-12-28T22:45:58+00:00"
+},
+{
+"id": "c334b1d174f28a7e",
+"title": "Semi-conducteurs : Donald Trump s'apprête à renforcer les restrictions américaines sur les exportations de puces vers la Chine",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/semi-conducteurs-donald-trump-s-apprete-a-renforcer-les-restrictions-americaines-sur-les-exportations-de-puces-vers-la-chine",
+"summary": "Le président américain Donald Trump a annoncé son intention de promulguer une nouvelle législation visant à limiter l'accès de la Chine aux semi-conducteurs les plus avancés dédiés à l'intelligence artificielle.",
+"date": "2026-12-28T10:33:47+00:00",
+"source": "Le Monde Informatique · Sécurité",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-28T22:45:58+00:00"
+},
+{
+"id": "ceb31865df5c2ba3",
+"title": "SecNumCloud : France 2030 met 75 million€ pour développer les services d’IA « de confiance »",
+"link": "https://www.lemagit.fr/actualites/366656165/SecNumCloud-France-2030-met-75-millions-pour-developper-les-services-dIA",
+"summary": "OVHcloud, Cloud Temple et Scaleway sont les trois lauréats de l’appel à projets qui doit renforcer l’offre souveraine « de confiance » dans l’analytique, le Big Data, l’IAM, la cybersécurité et bien sûr l’IA.",
+"date": "2026-12-28T08:55:00+00:00",
+"source": "LeMagIT",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-28T22:45:58+00:00"
+},
+{
 "id": "750a2b0442a8aff5",
 "title": "Cyberattaque chez Mistral AI : ce que l’on sait de la faille dans les sandbox de Vibe",
 "link": "https://www.zdnet.fr/actualites/mistral-pirate-les-utilisateurs-de-vibe-invites-a-changer-leurs-cles-510998.htm#xtor=RSS-1",
@@ -99,6 +596,159 @@
 "vuln"
 ],
 "first_seen": "2026-12-28T07:00:53+00:00"
+},
+{
+"id": "e321cf0405ea02d4",
+"title": "Sécurité : Apple vient de corriger une faille zero-day liée à des attaques ciblées",
+"link": "https://www.zdnet.fr/actualites/securite-apple-vient-de-corriger-une-faille-zero-day-liee-a-des-attaques-ciblees-511026.htm#xtor=RSS-1",
+"summary": "Tous les utilisateurs des appareils de la marque à la pomme devraient installer la dernière mise à jour afin de corriger une vulnérabilité grave. Voici pourquoi.",
+"date": "2026-12-28T01:12:05+00:00",
+"source": "ZDNet.fr",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": "crit",
+"themes": [
+"exploit",
+"vuln"
+],
+"first_seen": "2026-12-28T22:45:58+00:00"
+},
+{
+"id": "927b4cfd262a1cfa",
+"title": "Vulnérabilité dans Forgejo (28 décembre 2026)",
+"link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1754/",
+"summary": "Une vulnérabilité a été découverte dans Forgejo. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
+"date": "2026-12-28T00:00:00+00:00",
+"source": "CERT-FR · Avis",
+"kind": "avis",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": "high",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-28T22:45:58+00:00"
+},
+{
+"id": "3f407ee79372df09",
+"title": "Vulnérabilité dans HestiaCP (28 décembre 2026)",
+"link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1755/",
+"summary": "Une vulnérabilité a été découverte dans HestiaCP. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
+"date": "2026-12-28T00:00:00+00:00",
+"source": "CERT-FR · Avis",
+"kind": "avis",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": "high",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-28T22:45:58+00:00"
+},
+{
+"id": "1b1bfd8b2cda326c",
+"title": "Multiples vulnérabilités dans easypanel (28 décembre 2026)",
+"link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1756/",
+"summary": "De multiples vulnérabilités ont été découvertes dans easypanel. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance et un contournement de la politique de sécurité.",
+"date": "2026-12-28T00:00:00+00:00",
+"source": "CERT-FR · Avis",
+"kind": "avis",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": "high",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-28T22:45:58+00:00"
+},
+{
+"id": "f39fbc89ed8d9dca",
+"title": "Bilan CYBER de l'année 2026",
+"link": "https://dsih.fr/articles/6519/bilan-cyber-de-lannee-2026",
+"summary": "Il s'en est passé des choses en 2026, et pas seulement sur la planète IA. Petite revue sans prétention, en espérant que fin 2027 l'IA ne nous ait pas tous croqués.",
+"date": "2026-12-28T00:00:00+00:00",
+"source": "DSIH",
+"kind": "media",
+"cote": "C",
+"group": "Santé numérique",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia",
+"sante"
+],
+"first_seen": "2026-12-28T22:45:58+00:00"
+},
+{
+"id": "88d0a402e4e66ee4",
+"title": "CVE-2026-152654 — SonicWall SMA1000 Appliances : SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152654",
+"summary": "SonicWall SMA1000 Appliances contain an authentication bypass using an alternate path or channel in the management console REST API vulnerability. A remote unauthenticated attacker with access to the management interface can read appliance configuration and modify security-releva…",
+"date": "2026-12-28T00:00:00+00:00",
+"source": "CISA · KEV (vulnérabilités exploitées)",
+"kind": "kev",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"extra": {
+"due": "2026-12-31",
+"ransomware": false
+},
+"sev": "high",
+"themes": [
+"vuln",
+"exploit"
+],
+"first_seen": "2026-12-28T22:45:58+00:00"
+},
+{
+"id": "c61d7b094b278df7",
+"title": "CVE-2026-139968 — Six Apart Movable Type : Six Apart Movable Type Code Injection Vulnerability",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-139968",
+"summary": "Six Apart Movable Type contains a code injection vulnerability that may allow a remote unauthenticated attacker to execute arbitrary Perl code.",
+"date": "2026-12-28T00:00:00+00:00",
+"source": "CISA · KEV (vulnérabilités exploitées)",
+"kind": "kev",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"extra": {
+"due": "2026-12-31",
+"ransomware": false
+},
+"sev": "high",
+"themes": [
+"vuln",
+"exploit"
+],
+"first_seen": "2026-12-28T22:45:58+00:00"
+},
+{
+"id": "f9a2a48fe0803d3d",
+"title": "CVE-2026-155261 — Rocket Software Rocket Terminal Emulator : Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155261",
+"summary": "Rocket Software Rocket Terminal Emulator Web Edition (RTE Web) contains a missing authentication for critical function vulnerability that could allow a remote, unauthenticated attacker to use the vulnerable application as a proxy to establish TCP connections via WebSocket to any…",
+"date": "2026-12-28T00:00:00+00:00",
+"source": "CISA · KEV (vulnérabilités exploitées)",
+"kind": "kev",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"extra": {
+"due": "2026-12-31",
+"ransomware": false
+},
+"sev": "high",
+"themes": [
+"vuln",
+"exploit"
+],
+"first_seen": "2026-12-28T22:45:58+00:00"
 },
 {
 "id": "7159ae83f9f0dffc",
@@ -640,6 +1290,23 @@
 "sev": null,
 "themes": [],
 "first_seen": "2026-12-26T22:07:19+00:00"
+},
+{
+"id": "613e174d73363a9f",
+"title": "CVE-2026-160189",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160189",
+"summary": "Improper verification of cryptographic signature vulnerability in PruvaSoft Apinizer API GW allows Authentication Bypass. This issue affects Apinizer API GW: before 2027.01.02.",
+"date": "2026-12-26T12:18:30.337000+00:00",
+"source": "NVD · CVE critiques",
+"kind": "cve",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": 9.1,
+"sev": "crit",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-28T22:45:58+00:00"
 },
 {
 "id": "b9394972bca77a48",
@@ -1905,6 +2572,23 @@
 "first_seen": "2026-12-23T23:17:47+00:00"
 },
 {
+"id": "ecf5bce196e88d10",
+"title": "CVE-2026-158545",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-158545",
+"summary": "A vulnerability was identified in TOTOLINK A950RG up to 4.1.2cu.5268_B20221104. This affects the function parse_upgserver_info of the file /bin/cloudupdate_check of the component Cloud Updater. The manipulation of the argument magicid/url leads to os command injection. Remote exp…",
+"date": "2026-12-23T18:19:24.157000+00:00",
+"source": "NVD · CVE critiques",
+"kind": "cve",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": 9.6,
+"sev": "crit",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-28T22:45:58+00:00"
+},
+{
 "id": "eddce57f8f85b865",
 "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
 "link": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
@@ -1935,6 +2619,40 @@
 "vuln"
 ],
 "first_seen": "2026-12-24T06:26:25+00:00"
+},
+{
+"id": "4c9e396c2bc6547e",
+"title": "CVE-2026-158540",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-158540",
+"summary": "A vulnerability was found in Tenda AC8 02.03.01.90_multi. Affected is an unknown function of the file /goform/setWizard. Performing a manipulation of the argument wifiSSID/wifiPwd results in stack-based buffer overflow. Remote exploitation of the attack is possible. The exploit h…",
+"date": "2026-12-23T17:18:16.250000+00:00",
+"source": "NVD · CVE critiques",
+"kind": "cve",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": 10.0,
+"sev": "crit",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-28T22:45:58+00:00"
+},
+{
+"id": "17a8ac58152b96bf",
+"title": "CVE-2026-158539",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-158539",
+"summary": "A vulnerability has been found in D-Link DIR-823X 250416. This impacts an unknown function of the file /usr/sbin/goahead. Such manipulation of the argument sessionid leads to missing authentication. The attack may be launched remotely. The exploit has been disclosed to the public…",
+"date": "2026-12-23T17:18:15.987000+00:00",
+"source": "NVD · CVE critiques",
+"kind": "cve",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": 10.0,
+"sev": "crit",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-28T22:45:58+00:00"
 },
 {
 "id": "8dfe421d0bc4ff69",
@@ -2035,6 +2753,23 @@
 "fuite"
 ],
 "first_seen": "2026-12-23T23:17:47+00:00"
+},
+{
+"id": "6999dec468b150e3",
+"title": "CVE-2026-13261",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-13261",
+"summary": "IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify Identity Access 11.0 through 11.0.3.2 Interim Fix 001 in certain configurations may provide weaker than expected cryptographic validation of user supplied data.",
+"date": "2026-12-23T16:19:45.103000+00:00",
+"source": "NVD · CVE critiques",
+"kind": "cve",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": 9.1,
+"sev": "crit",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-28T22:45:58+00:00"
 },
 {
 "id": "280c9be8135b12c9",
@@ -2220,6 +2955,23 @@
 "ia"
 ],
 "first_seen": "2026-12-23T23:17:47+00:00"
+},
+{
+"id": "e10893869add5e13",
+"title": "CVE-2026-158533",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-158533",
+"summary": "A vulnerability was identified in TOTOLINK N350RT 9.3.5u.6466_B20250825. This vulnerability affects the function setPasswordCfg of the file cstecgi.cgi. Such manipulation of the argument admpass leads to stack-based buffer overflow. The attack may be performed from remote. The ex…",
+"date": "2026-12-23T13:18:23.120000+00:00",
+"source": "NVD · CVE critiques",
+"kind": "cve",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": 9.9,
+"sev": "crit",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-28T22:45:58+00:00"
 },
 {
 "id": "09d44830e4662a34",
