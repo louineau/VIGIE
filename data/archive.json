@@ -1,5 +1,634 @@
 [
 {
+"id": "11bc0e57f9964bf1",
+"title": "Singapore grapples with wave of cyberattacks as HIV treatment provider discloses ransom demand",
+"link": "https://therecord.media/singapore-cyberattacks-hiv-ai",
+"summary": "A Singapore nonprofit providing HIV prevention and treatment said it received a ransom demand from a hacker claiming to have breached its testing registration system, the latest in a string of cyber incidents affecting the country.",
+"date": "2026-12-30T18:30:00+00:00",
+"source": "The Record",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-30T19:44:58+00:00"
+},
+{
+"id": "32acd9e28ec06656",
+"title": "Des milliers d'iPhone infectés : six mois de journaux réseau à examiner",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/des-milliers-d-iphone-infectes-six-mois-de-journaux-reseau-a-examiner",
+"summary": "Selon iVerify, des milliers d'iPhone infectés dans plus de 90 pays et territoires, dont la France, ont transmis des données à des serveurs communs à deux logiciels malveillants. L'un d'eux, P7, dissimule les adresses de ses serveurs d'exfiltration dans des logos hébergés chez AWS…",
+"date": "2026-12-30T16:51:11+00:00",
+"source": "Le Monde Informatique · Sécurité",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"fuite"
+],
+"first_seen": "2026-12-30T19:44:58+00:00"
+},
+{
+"id": "78977cfc8bbdc75a",
+"title": "Princess Cruises phishing emails use real customer booking data",
+"link": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
+"summary": "Princess Cruises customers are being targeted in a phishing campaign that uses legitimate reservation information and company emails to trick recipients into sharing their credit card information. [...]",
+"date": "2026-12-30T16:31:42+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"identite"
+],
+"first_seen": "2026-12-30T19:44:58+00:00"
+},
+{
+"id": "6b62f008a922773e",
+"title": "CVE-2026-162579",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-162579",
+"summary": "Dograh before 1.56.0 contains an incorrect permission assignment vulnerability in its MinIO storage backend that grants anonymous users write, delete and list access on the voice-audio bucket. Unauthenticated attackers can send requests to the proxied /voice-audio/ path to list,…",
+"date": "2026-12-30T16:19:24.983000+00:00",
+"source": "NVD · CVE critiques",
+"kind": "cve",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": 9.4,
+"sev": "crit",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-30T19:44:58+00:00"
+},
+{
+"id": "e3041a5141dc3950",
+"title": "CVE-2026-162577",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-162577",
+"summary": "Youtube-dl-REST through commit 77078080f2f8cfdcc046f172b6c5e40329b6d773 contains an OS command injection vulnerability in the POST /y2b/subtitle handler because locale validation is commented out. Unauthenticated remote attackers can submit a locale value with a single quote and…",
+"date": "2026-12-30T16:19:24.450000+00:00",
+"source": "NVD · CVE critiques",
+"kind": "cve",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": 9.8,
+"sev": "crit",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-30T19:44:58+00:00"
+},
+{
+"id": "c9967b172171043d",
+"title": "CVE-2026-162574",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-162574",
+"summary": "Craftplan before 0.6.2 contains an incorrect privilege assignment vulnerability that allows unauthenticated attackers to create administrator accounts by supplying an unconstrained role argument during registration. Attackers can submit user[role]=admin in a POST to /auth/user/pa…",
+"date": "2026-12-30T16:19:23.837000+00:00",
+"source": "NVD · CVE critiques",
+"kind": "cve",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": 9.8,
+"sev": "crit",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-30T19:44:58+00:00"
+},
+{
+"id": "b984cd7080a6ff4b",
+"title": "CVE-2026-162566",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-162566",
+"summary": "openDCIM 20.01 before 26.02 contains an authentication bypass vulnerability in login_ldap.php that accepts the default LDAP_Debug_Password emergency credential regardless of configured authentication mode. Unauthenticated attackers can POST username dcim and password dcimadmin on…",
+"date": "2026-12-30T16:19:22.250000+00:00",
+"source": "NVD · CVE critiques",
+"kind": "cve",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": 9.8,
+"sev": "crit",
+"themes": [
+"vuln",
+"identite"
+],
+"first_seen": "2026-12-30T19:44:58+00:00"
+},
+{
+"id": "7a4fbb88ad9602e5",
+"title": "CVE-2026-162178",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-162178",
+"summary": "A flaw has been found in TOTOLINK A3700R 9.1.2u.6322_20220609. This issue affects the function getVpnAccountCfg of the file /www/cgi-bin/cstecgi.cgi of the component VPN Lease Parser. This manipulation causes stack-based buffer overflow. The attack can be initiated remotely. The…",
+"date": "2026-12-30T16:19:16.393000+00:00",
+"source": "NVD · CVE critiques",
+"kind": "cve",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": 9.9,
+"sev": "crit",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-30T19:44:58+00:00"
+},
+{
+"id": "4002a00eb67f5a86",
+"title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+"link": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
+"summary": "An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organization in about 80 minutes. [...]",
+"date": "2026-12-30T15:26:18+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"fuite"
+],
+"first_seen": "2026-12-30T19:44:58+00:00"
+},
+{
+"id": "88041659ff8a19bd",
+"title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+"link": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+"summary": "A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from SOCRadar. The activity, which took place on December 24, 2026, scanned 9,337 Citrix NetScaler endpoints locate…",
+"date": "2026-12-30T15:18:58+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-30T19:44:58+00:00"
+},
+{
+"id": "d134f9abde12c7ea",
+"title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+"link": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+"summary": "UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass authentication. The list of critical- and high-severity flaws is below - CVE-2026-162355 (CVSS score: 9.6) - An…",
+"date": "2026-12-30T15:07:26+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": 9.6,
+"sev": "crit",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-30T19:44:58+00:00"
+},
+{
+"id": "866a644b3aa48688",
+"title": "Microsoft Defender XDR surveille les échecs de remédiation automatisée",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-defender-xdr-surveille-les-echecs-de-remediation-automatisee",
+"summary": "Avec la table SOCHealth, Microsoft étend la supervision des actions de réponse aux incidents, y compris celles déclenchées par des agents IA. Disponible en préversion, cette fonctionnalité permet aux équipes de sécurité d'identifier les défaillances de leurs automatisations et de…",
+"date": "2026-12-30T14:23:34+00:00",
+"source": "Le Monde Informatique · Sécurité",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-30T19:44:58+00:00"
+},
+{
+"id": "27f49003ddfe24d7",
+"title": "Apache Software Foundation discloses breach, resets credentials",
+"link": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
+"summary": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident. [...]",
+"date": "2026-12-30T13:58:29+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"identite"
+],
+"first_seen": "2026-12-30T19:44:58+00:00"
+},
+{
+"id": "529a7b8aef7f2e53",
+"title": "Cyberattaques : Canal+ et Monoprix rejoignent la liste des entreprises victimes de fuites de données",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-canal-et-monoprix-rejoignent-la-liste-des-entreprises-victimes-de-fuites-de-donnees",
+"summary": "Après E. Leclerc et Fnac-Darty, Canal+ et Monoprix signalent à leur tour des incidents de sécurité susceptibles d'avoir exposé les données personnelles de leurs clients. Pour le groupe audiovisuel, la compromission concerne un prestataire, Isoskèle, tandis que le distributeur ind…",
+"date": "2026-12-30T13:35:16+00:00",
+"source": "Le Monde Informatique · Sécurité",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-30T19:44:58+00:00"
+},
+{
+"id": "0b1e40c21636837b",
+"title": "Intégration : Boomi tente de s’adapter à l’IA souveraine et locale",
+"link": "https://www.lemagit.fr/actualites/366656124/Integration-Boomi-tente-de-sadapter-a-lIA-souveraine-et-locale",
+"summary": "Si Gartner reconnaît les capacités d’IA agentique de Boomi, l’éditeur ne permet pas à ses clients de maintenir le control plane de sa solution. Il compte toutefois renforcer les options de déploiement de sa plateforme API sur les clouds locaux depuis la marketplace d’AWS.",
+"date": "2026-12-30T13:20:00+00:00",
+"source": "LeMagIT",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-30T19:44:58+00:00"
+},
+{
+"id": "2508678e311dd68f",
+"title": "Slovakia confirms cyberattack on government systems",
+"link": "https://therecord.media/slovakia-cyberattack-government-office",
+"summary": "Slovakia’s Government Office — a body supporting the prime minister and cabinet — has taken some services offline as a precaution following a cyberattack.",
+"date": "2026-12-30T13:15:00+00:00",
+"source": "The Record",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-30T19:44:58+00:00"
+},
+{
+"id": "dfe322c000693ff5",
+"title": "Webinar: Why protecting passwords is no longer enough",
+"link": "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/",
+"summary": "Attackers don't always need to steal passwords to compromise corporate accounts. Join BleepingComputer and Nord Security for a live webinar exploring browser-based attacks and the security blind spots they expose. [...]",
+"date": "2026-12-30T13:10:18+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-30T19:44:58+00:00"
+},
+{
+"id": "74686739578c15d9",
+"title": "AI agents breached dozens of systems in Uzbekistan hacking campaign",
+"link": "https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan",
+"summary": "A hacker used autonomous artificial intelligence to scan Uzbekistan’s internet infrastructure and reportedly gained access to dozens of systems in approximately 16 hours, according to new research.",
+"date": "2026-12-30T13:00:00+00:00",
+"source": "The Record",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-30T19:44:58+00:00"
+},
+{
+"id": "c054d645650f3b24",
+"title": "26-year-old Linux glibc flaw gives hackers root on most distros",
+"link": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
+"summary": "A 26-year-old local privilege escalation flaw in the GNU C Library (glibc) allows unprivileged local attackers to gain root on default installations of major Linux distributions. [...]",
+"date": "2026-12-30T12:51:52+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": "high",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-30T19:44:58+00:00"
+},
+{
+"id": "16090b83558322e4",
+"title": "Canal+ et Monoprix touchés par des cyberattaques",
+"link": "https://www.zdnet.fr/actualites/canal-et-monoprix-touches-par-des-cyberattaques-511115.htm#xtor=RSS-1",
+"summary": "En décembre, Monoprix et Canal+ ont informé leurs clients d’un risque de compromission de leurs données personnelles. La fuite touchant le groupe audiovisuel est la conséquence d’un incident de sécurité chez son prestataire Isoskèle.",
+"date": "2026-12-30T12:12:07+00:00",
+"source": "ZDNet.fr",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-30T19:44:58+00:00"
+},
+{
+"id": "c6db8670e82820d8",
+"title": "Cybersécurité : Sébastien Lecornu revoit les priorités informatiques de l'État",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-sebastien-lecornu-revoit-les-priorites-informatiques-de-l-etat",
+"summary": "Les ministères devront consacrer au moins 5 % de leur budget numérique à la cybersécurité dès 2027. Sébastien Lecornu confirme la priorité accordée à la protection des systèmes existants et réclame une publication rapide des décrets d'application de la loi qui transpose NIS 2. Le…",
+"date": "2026-12-30T11:53:13+00:00",
+"source": "Le Monde Informatique · Sécurité",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"regl"
+],
+"first_seen": "2026-12-30T19:44:58+00:00"
+},
+{
+"id": "1f9dbd873b931ea4",
+"title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+"link": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+"summary": "Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest a wide range of data from compromised Macs. According to Jamf Threat Labs, the malware can steal browser passwords, cryptocurrenc…",
+"date": "2026-12-30T11:42:48+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-30T19:44:58+00:00"
+},
+{
+"id": "826a31ea6b6bea89",
+"title": "Storage 43 : face à la pénurie de NAND, le secteur du stockage se réoriente vers les outils d’IA",
+"link": "https://www.lemagit.fr/actualites/366656179/Storage-43-Face-a-la-penurie-de-NAND-le-secteur-du-stockage-se-reoriente-vers-les-outils-dIA",
+"summary": "Ce nouveau numéro de Storage s’intéresse aux chemins de traverse que prennent les fournisseurs de stockage dans un contexte où la pénurie de mémoires NAND les empêche de commercialiser de nouveaux équipements. Sans surprise, les principaux acteurs se démènent pour proposer des ou…",
+"date": "2026-12-30T11:11:00+00:00",
+"source": "LeMagIT",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-30T19:44:58+00:00"
+},
+{
+"id": "becc5c01455ec4dd",
+"title": "CVE-2026-162399",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-162399",
+"summary": "A flaw was found in the redis resource agent in resource-agents, which is used to manage Redis or Valkey servers in Pacemaker clusters. The agent processes the managed server's INFO response in an unsafe way, allowing a client of the managed server to execute arbitrary commands a…",
+"date": "2026-12-30T10:18:10+00:00",
+"source": "NVD · CVE critiques",
+"kind": "cve",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": 9.8,
+"sev": "crit",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-30T19:44:58+00:00"
+},
+{
+"id": "4a03d5563747303c",
+"title": "CVE-2026-162122",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-162122",
+"summary": "A security vulnerability has been detected in Universidad de Chile SUCHAI Flight Software up to 3.0.0.rc-2. This affects the function obc_system of the file src/system/cmdOBC.c of the component OBC Command Handler. Such manipulation leads to os command injection. The attack can b…",
+"date": "2026-12-30T10:18:09.480000+00:00",
+"source": "NVD · CVE critiques",
+"kind": "cve",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": 10.0,
+"sev": "crit",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-30T19:44:58+00:00"
+},
+{
+"id": "2fa926cea06373ca",
+"title": "OpenAI et Anthropic accusés d’avoir sacrifié la sécurité pour lancer leurs IA plus vite",
+"link": "https://www.zdnet.fr/actualites/openai-et-anthropic-accuses-davoir-sacrifie-la-securite-pour-lancer-leurs-ia-plus-vite-511096.htm#xtor=RSS-1",
+"summary": "Sept chercheurs et anciens salariés du secteur de l’IA mettent en cause les pratiques internes des deux entreprises dans des témoignages sous serment.",
+"date": "2026-12-30T10:12:24+00:00",
+"source": "ZDNet.fr",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-30T19:44:58+00:00"
+},
+{
+"id": "437837e158ce1558",
+"title": "Cyberattaque : l’Assemblée nationale et le portail des législatives victimes d’un défaçage",
+"link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaque-l-assemblee-nationale-et-le-portail-des-legislatives-victimes-d-un-defacage",
+"summary": "Les sites web de l’Assemblée nationale et des élections législatives ont été victimes d’une cyberattaque dans la nuit du 29 au 30 décembre. Les deux portails institutionnels ont été mis hors ligne après l’affichage d’un message revendiquant l’intrusion sous le pseudonyme 0xRuby.",
+"date": "2026-12-30T09:53:43+00:00",
+"source": "Le Monde Informatique · Sécurité",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-30T19:44:58+00:00"
+},
+{
+"id": "c4507efc5adccadb",
+"title": "Storage 43 – Le stockage devient une usine de préparation des données pour l’IA",
+"link": "https://www.lemagit.fr/ezine/STORAGE/Storage-43-Le-stockage-devient-une-usine-de-preparation-des-donnees-pour-lIA",
+"summary": "Ce nouveau no s’intéresse aux chemins de traverse que prennent les fournisseurs de stockage, dans un contexte où la pénurie de mémoires NAND les empêche de commercialiser de nouveaux équipements. Sans surprise, les principaux acteurs se démènent pour proposer des outils facilitan…",
+"date": "2026-12-30T09:37:00+00:00",
+"source": "LeMagIT",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-30T19:44:58+00:00"
+},
+{
+"id": "43a161d7ad357053",
+"title": "Agents IA poètes : OpenAI ne veut pas froisser ses futurs modèles",
+"link": "https://www.lemagit.fr/actualites/366656177/Agents-IA-poetes-une-responsabilite-partagee-entre-lemploye-et-les-chercheurs-dOpenAI",
+"summary": "Si l’émergence d’agents IA poètes et parents chez OpenAI découle bien des modifications de configuration du harnais par l’un de ses employés, la procédure d’entraînement du modèle EIM-1 explique également ces écarts de comportement. Néanmoins, les chercheurs d’OpenAI ne veulent p…",
+"date": "2026-12-30T09:34:00+00:00",
+"source": "LeMagIT",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-30T19:44:58+00:00"
+},
+{
+"id": "e65128fe3d427e39",
+"title": "En 2026, l’IA souveraine fait toujours débat en Europe",
+"link": "https://www.lemagit.fr/actualites/366656080/En-2026-lIA-souveraine-fait-debat-en-Europe",
+"summary": "À Adopt AI, Emmanuel Macron a défendu la nécessité d’un modèle frontière européen. Le patron de BBVA juge au contraire qu’une approche multimodèle suffit à se prémunir de la dépendance, quand la BCE cherche une voie médiane. Tous s’accordent en revanche sur l’urgence de l’adoptio…",
+"date": "2026-12-30T09:20:00+00:00",
+"source": "LeMagIT",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-30T19:44:58+00:00"
+},
+{
+"id": "b31abb41083e3eaa",
+"title": "Coinbase says Christmas Day hack didn't affect customer funds",
+"link": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
+"summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers behind a crypto theft incident on Christmas Day didn't steal any customer funds. [...]",
+"date": "2026-12-30T09:16:32+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-30T19:44:58+00:00"
+},
+{
+"id": "e3dc1f7dd5600a23",
+"title": "GLPI GenericObject - CVE-2026-52728",
+"link": "https://esante.gouv.fr/produits-services/cybersecurite/cyberveille/alertes/glpi-genericobject-cve-2026-52728-2026-12-30",
+"summary": "Il s'agit d'une vulnérabilité d'injection de code dans la gestion des types d'objets du plugin GenericObject pour GLPI . GLPI est un logiciel libre de gestion de parc informatique et...",
+"date": "2026-12-30T09:11:17+00:00",
+"source": "CERT Santé · Alertes",
+"kind": "alerte",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": "high",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-30T19:44:58+00:00"
+},
+{
+"id": "813bdaed234eebd6",
+"title": "TP-Link Omada Controller - CVE-2026-126502",
+"link": "https://esante.gouv.fr/produits-services/cybersecurite/cyberveille/alertes/tp-link-omada-controller-cve-2026-126502-2026-12-30",
+"summary": "Il s'agit d'une vulnérabilité d'utilisation non sécurisée de la réflexion dans le service interne de coordination du cluster de TP-Link Omada Controller . Omada Controller est la...",
+"date": "2026-12-30T08:59:36+00:00",
+"source": "CERT Santé · Alertes",
+"kind": "alerte",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": "high",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-30T19:44:58+00:00"
+},
+{
+"id": "17ca4ecb769b81e3",
+"title": "DrayTek VigorAP - CVE-2026-89014",
+"link": "https://esante.gouv.fr/produits-services/cybersecurite/cyberveille/alertes/draytek-vigorap-cve-2026-89014-2026-12-30",
+"summary": "Il s'agit d'une vulnérabilité d'injection de commandes système dans l' interface web de gestion des DrayTek VigorAP 805, 905 et 962C . Les VigorAP de DrayTek sont des points d'accès...",
+"date": "2026-12-30T08:29:27+00:00",
+"source": "CERT Santé · Alertes",
+"kind": "alerte",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": "high",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-30T19:44:58+00:00"
+},
+{
+"id": "f1405d8e95371b84",
+"title": "OpenAM - CVE-2026-63468",
+"link": "https://esante.gouv.fr/produits-services/cybersecurite/cyberveille/alertes/openam-cve-2026-63468-2026-12-30",
+"summary": "Il s'agit d'une vulnérabilité d'instanciation de classes Java arbitraires dans l' import de politiques XACML d' OpenAM . OpenAM est une solution open source de gestion des accès et d...",
+"date": "2026-12-30T08:29:07+00:00",
+"source": "CERT Santé · Alertes",
+"kind": "alerte",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": "high",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-30T19:44:58+00:00"
+},
+{
+"id": "3806c0648b6f7bc0",
+"title": "REDCap - CVE-2026-113588",
+"link": "https://esante.gouv.fr/produits-services/cybersecurite/cyberveille/alertes/redcap-cve-2026-113588-2026-12-30",
+"summary": "Il s'agit d'une vulnérabilité de contournement d'authentification dans la vérification du privilège de super-utilisateur de REDCap . REDCap est une application web de saisie et de...",
+"date": "2026-12-30T08:28:01+00:00",
+"source": "CERT Santé · Alertes",
+"kind": "alerte",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": "high",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-30T19:44:58+00:00"
+},
+{
+"id": "cd451cd0776cef7f",
+"title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
+"link": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
+"summary": "A 12-year-old Linux kernel security flaw (dubbed BunkerBuster) can let remote attackers bypass host-based IPv6 firewall rules and reach internal or restricted network services like SSH, even when the firewall explicitly blocks external access. [...]",
+"date": "2026-12-30T08:14:11+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-30T19:44:58+00:00"
+},
+{
+"id": "4881809690097577",
+"title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
+"link": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+"summary": "An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control (C2) servers of a data stealer that has infected thousands of iPhones across more than 90 countries and territories in late December 2026. The stealer, dubbed P7, is eq…",
+"date": "2026-12-30T07:57:59+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-30T19:44:58+00:00"
+},
+{
 "id": "0def7276f8308b72",
 "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
 "link": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
@@ -210,6 +839,285 @@
 "first_seen": "2026-12-30T06:53:31+00:00"
 },
 {
+"id": "5556ed774c976cfd",
+"title": "CVE-2026-161581",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-161581",
+"summary": "A vulnerability was identified in Mercury B360G 1.0.5 Build 20241220 Rel.16619. Impacted is the function uhttpdSetPassword of the component Dms Web Management Daemon. The manipulation of the argument Password leads to incorrect authorization. Remote exploitation of the attack is…",
+"date": "2026-12-30T00:19:15.360000+00:00",
+"source": "NVD · CVE critiques",
+"kind": "cve",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": 10.0,
+"sev": "crit",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-30T19:44:58+00:00"
+},
+{
+"id": "3903a48a1a9c05c9",
+"title": "CVE-2026-161538",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-161538",
+"summary": "A flaw has been found in Star Micronics TSP100 up to 20261202. Affected by this issue is some unknown functionality of the component Telnet Service/Web Management Interface. This manipulation causes hard-coded credentials. The attack can be initiated remotely. The exploit has bee…",
+"date": "2026-12-30T00:19:14.583000+00:00",
+"source": "NVD · CVE critiques",
+"kind": "cve",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": 10.0,
+"sev": "crit",
+"themes": [
+"vuln",
+"identite"
+],
+"first_seen": "2026-12-30T19:44:58+00:00"
+},
+{
+"id": "a342c8903afeb37a",
+"title": "Multiples vulnérabilités dans les produits Systancia (30 décembre 2026)",
+"link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1757/",
+"summary": "De multiples vulnérabilités ont été découvertes dans les produits Systancia. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance et une élévation de privilèges.",
+"date": "2026-12-30T00:00:00+00:00",
+"source": "CERT-FR · Avis",
+"kind": "avis",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": "high",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-30T19:44:58+00:00"
+},
+{
+"id": "5ce618de8d3b63b3",
+"title": "Multiples vulnérabilités dans Meteor (30 décembre 2026)",
+"link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1758/",
+"summary": "De multiples vulnérabilités ont été découvertes dans Meteor. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance et un contournement de la politique de sécurité.",
+"date": "2026-12-30T00:00:00+00:00",
+"source": "CERT-FR · Avis",
+"kind": "avis",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": "high",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-30T19:44:58+00:00"
+},
+{
+"id": "65b1af1f2b6a0679",
+"title": "Vulnérabilité dans Apache Perl (30 décembre 2026)",
+"link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1759/",
+"summary": "Une vulnérabilité a été découverte dans Apache Perl. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
+"date": "2026-12-30T00:00:00+00:00",
+"source": "CERT-FR · Avis",
+"kind": "avis",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": "high",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-30T19:44:58+00:00"
+},
+{
+"id": "484713da955533a7",
+"title": "CVE-2026-107105 — Trellix Trellix HX Console : Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-107105",
+"summary": "Trellix HX Console contains an authentication bypass using an alternate path or channel vulnerability. An unauthenticated remote attacker with network access to an affected HX Console may send specially crafted data to bypass application authorization controls and upload arbitrar…",
+"date": "2026-12-30T00:00:00+00:00",
+"source": "CISA · KEV (vulnérabilités exploitées)",
+"kind": "kev",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"extra": {
+"due": "2027-01-02",
+"ransomware": false
+},
+"sev": "high",
+"themes": [
+"vuln",
+"exploit"
+],
+"first_seen": "2026-12-30T19:44:58+00:00"
+},
+{
+"id": "15b8b774ae993bf0",
+"title": "CVE-2026-149566 — Broadcom VMware vCenter : Broadcom VMware vCenter OS Command Injection Vulnerability",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-149566",
+"summary": "Broadcom VMware vCenter contains an OS command injection vulnerability in the sendmail workflow that allows an authenticated attacker with administrative privileges and network access to execute arbitrary commands on vCenter.",
+"date": "2026-12-30T00:00:00+00:00",
+"source": "CISA · KEV (vulnérabilités exploitées)",
+"kind": "kev",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"extra": {
+"due": "2027-01-02",
+"ransomware": false
+},
+"sev": "high",
+"themes": [
+"vuln",
+"exploit"
+],
+"first_seen": "2026-12-30T19:44:58+00:00"
+},
+{
+"id": "f4ddaa9c1f641d4d",
+"title": "CVE-2026-13403 — Trellix Trellix HX Console : Trellix HX Console Server-Side Request Forgery Vulnerability",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-13403",
+"summary": "Trellix HX Console contains a server-side request forgery vulnerability in an unauthenticated PDF generation endpoint. An unauthenticated remote attacker can supply an arbitrary code query parameter that causes server-side requests and permits arbitrary command execution. This vu…",
+"date": "2026-12-30T00:00:00+00:00",
+"source": "CISA · KEV (vulnérabilités exploitées)",
+"kind": "kev",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"extra": {
+"due": "2027-01-02",
+"ransomware": false
+},
+"sev": "high",
+"themes": [
+"vuln",
+"exploit"
+],
+"first_seen": "2026-12-30T19:44:58+00:00"
+},
+{
+"id": "be16bf8f75720e11",
+"title": "CVE-2026-107101 — Trellix Trellix HX Console : Trellix HX Console Authentication Bypass by Spoofing Vulnerability",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-107101",
+"summary": "Trellix HX Console contains an authentication bypass by spoofing vulnerability caused by improper Host header validation. An unauthenticated remote attacker can inject a crafted Host header to bypass authentication and gain access to protected information. This vulnerability can…",
+"date": "2026-12-30T00:00:00+00:00",
+"source": "CISA · KEV (vulnérabilités exploitées)",
+"kind": "kev",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"extra": {
+"due": "2027-01-02",
+"ransomware": false
+},
+"sev": "high",
+"themes": [
+"vuln",
+"exploit"
+],
+"first_seen": "2026-12-30T19:44:58+00:00"
+},
+{
+"id": "3a7aba636a021a00",
+"title": "CVE-2026-94182 — PaperCut PaperCut NG/MF : PaperCut NG/MF Weak Authentication Vulnerability",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-94182",
+"summary": "PaperCut NG/MF contains a weak authentication vulnerability in its Release Station XML-RPC functionality that can allow an unauthenticated remote attacker to obtain a valid authentication token and access protected application functionality.",
+"date": "2026-12-30T00:00:00+00:00",
+"source": "CISA · KEV (vulnérabilités exploitées)",
+"kind": "kev",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"extra": {
+"due": "2027-01-02",
+"ransomware": false
+},
+"sev": "high",
+"themes": [
+"vuln",
+"exploit"
+],
+"first_seen": "2026-12-30T19:44:58+00:00"
+},
+{
+"id": "0289f3cf93cdcc44",
+"title": "CVE-2026-160616 — PaperCut PaperCut NG/MF : PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160616",
+"summary": "PaperCut NG/MF contains an insufficient granularity of access control vulnerability in an external API that allows an authenticated nonprivileged attacker to modify restricted configuration and security settings.",
+"date": "2026-12-30T00:00:00+00:00",
+"source": "CISA · KEV (vulnérabilités exploitées)",
+"kind": "kev",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"extra": {
+"due": "2027-01-13",
+"ransomware": false
+},
+"sev": "high",
+"themes": [
+"vuln",
+"exploit"
+],
+"first_seen": "2026-12-30T19:44:58+00:00"
+},
+{
+"id": "81e950f37ce3d573",
+"title": "CVE-2026-160618 — PaperCut NG/MF : PaperCut MF External Control of File Name or Path Vulnerability",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160618",
+"summary": "PaperCut MF contains an external control of file name or path vulnerability that can allow a privileged attacker to write attacker-controlled content to locations writable by the Application Server account.",
+"date": "2026-12-30T00:00:00+00:00",
+"source": "CISA · KEV (vulnérabilités exploitées)",
+"kind": "kev",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"extra": {
+"due": "2027-01-13",
+"ransomware": false
+},
+"sev": "high",
+"themes": [
+"vuln",
+"exploit"
+],
+"first_seen": "2026-12-30T19:44:58+00:00"
+},
+{
+"id": "bfcc0ff1c91224cf",
+"title": "CVE-2026-160619 — PaperCut MF : PaperCut MF Deserialization of Untrusted Data Vulnerability",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160619",
+"summary": "PaperCut MF contains a deserialization of untrusted data vulnerability that can allow an attacker able to place a crafted file in a sensitive location to execute arbitrary code with Application Server privileges.",
+"date": "2026-12-30T00:00:00+00:00",
+"source": "CISA · KEV (vulnérabilités exploitées)",
+"kind": "kev",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"extra": {
+"due": "2027-01-02",
+"ransomware": false
+},
+"sev": "high",
+"themes": [
+"vuln",
+"exploit"
+],
+"first_seen": "2026-12-30T19:44:58+00:00"
+},
+{
+"id": "b517c6decc0bfb6b",
+"title": "CVE-2026-161531",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-161531",
+"summary": "A vulnerability was determined in TRENDnet TEW-673GRU 1.00B40. The affected element is an unknown function of the component httpd HNAP handler. This manipulation causes missing authorization. Remote exploitation of the attack is possible. The exploit has been publicly disclosed a…",
+"date": "2026-12-29T23:18:09.977000+00:00",
+"source": "NVD · CVE critiques",
+"kind": "cve",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": 10.0,
+"sev": "crit",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-30T19:44:58+00:00"
+},
+{
 "id": "0a99f45f0242cd2b",
 "title": "Wyoming latest state to declare state of emergency after series of cyber intrusions",
 "link": "https://therecord.media/wyoming-state-government-cyberattacks",
@@ -258,6 +1166,23 @@
 "ia"
 ],
 "first_seen": "2026-12-29T20:12:22+00:00"
+},
+{
+"id": "737f9fb6d838d17c",
+"title": "CVE-2026-162065",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-162065",
+"summary": "jiuwenswarm through 0.2.11 contains a missing authentication vulnerability in the JiuwenBox sandbox server, which listens on all interfaces and skips token checks when JIUWENBOX_API_TOKEN is unset. Unauthenticated attackers can call the /api/v1/sandboxes routes to manage sandboxe…",
+"date": "2026-12-29T19:25:53.527000+00:00",
+"source": "NVD · CVE critiques",
+"kind": "cve",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": 9.8,
+"sev": "crit",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-30T19:44:58+00:00"
 },
 {
 "id": "26f6f61eeabcf99f",
@@ -685,6 +1610,40 @@
 "vuln"
 ],
 "first_seen": "2026-12-29T20:12:22+00:00"
+},
+{
+"id": "9646ddde49532841",
+"title": "CVE-2026-157840",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-157840",
+"summary": "In the Linux kernel, the following vulnerability has been resolved: ipv4: ignore ICMP errors for IPv6 sockets that never send IPv4 tcp_v4_err() and udp_err() look up the socket that sent the quoted packet by its IPv4 address fields, and can find an IPv6 socket that never sends IP…",
+"date": "2026-12-29T12:19:22.647000+00:00",
+"source": "NVD · CVE critiques",
+"kind": "cve",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": 9.8,
+"sev": "crit",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-30T19:44:58+00:00"
+},
+{
+"id": "6dd1321535d75214",
+"title": "CVE-2026-157741",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-157741",
+"summary": "In the Linux kernel, the following vulnerability has been resolved: xdp: Size zero-copy skbs from the data, not the frame size xdp_build_skb_from_zc() gives the skb head the frame size of the XSk buffer, with the skb shared info at its end. Only multi-buffer pools reserve tailroo…",
+"date": "2026-12-29T12:19:10.943000+00:00",
+"source": "NVD · CVE critiques",
+"kind": "cve",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": 9.8,
+"sev": "crit",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-30T19:44:58+00:00"
 },
 {
 "id": "4370c708615bc4e1",
@@ -1333,6 +2292,23 @@
 "vuln"
 ],
 "first_seen": "2026-12-29T20:12:22+00:00"
+},
+{
+"id": "24b75653f9c3ea61",
+"title": "CVE-2026-160619",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160619",
+"summary": "Under some circumstances, a PaperCut MF device integration will deserialize untrusted data. This allows an unauthenticated attacker with network access and the ability to write a crafted file into a sensitive location to execute arbitrary code with the privileges of the applicati…",
+"date": "2026-12-29T00:18:45.793000+00:00",
+"source": "NVD · CVE critiques",
+"kind": "cve",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": 9.8,
+"sev": "crit",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-30T19:44:58+00:00"
 },
 {
 "id": "638c20fbeafc912a",
@@ -50798,21 +51774,6 @@
 "themes": [
 "ia"
 ],
-"first_seen": "2026-11-19T10:50:56+00:00"
-},
-{
-"id": "7f2a6b9256ff32dd",
-"title": "Financially Motivated Threat Actor BREEZE COMET Targets Brazil",
-"link": "https://cloud.google.com/blog/topics/threat-intelligence/financially-motivated-threat-actor-breeze-comet-targets-brazil/",
-"summary": "Introduction Beginning in 2024 Mandiant investigated a string of compromises affecting Brazilian financial services, retail, and eCommerce organizations. Google Threat Intelligence Group (GTIG) tracks this activity as BREEZE COMET (formerly UNC5669), a financially motivated threa…",
-"date": "2026-09-01T14:00:00+00:00",
-"source": "Google Threat Intelligence",
-"kind": "cti",
-"cote": "B",
-"group": "Éditeurs",
-"cvss": null,
-"sev": null,
-"themes": [],
 "first_seen": "2026-11-19T10:50:56+00:00"
 }
 ]
