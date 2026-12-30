@@ -1,5 +1,248 @@
 [
 {
+"id": "0def7276f8308b72",
+"title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+"link": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+"summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. Detai…",
+"date": "2026-12-30T05:18:45+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": "crit",
+"themes": [
+"exploit",
+"vuln"
+],
+"first_seen": "2026-12-30T06:53:31+00:00"
+},
+{
+"id": "d3e603dae282dfcf",
+"title": "ENS-LLM-IDS: Ensembles of Large Language Models for Network Intrusion Detection",
+"link": "https://arxiv.org/abs/2612.45647",
+"summary": "arXiv:2612.45647v1 Announce Type: new Abstract: Network attacks continue to grow in number and complexity, which calls for accurate and adaptable intrusion detection. Large language models (LLMs) can classify network flows from a short prompt and need little or no training data.…",
+"date": "2026-12-30T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-30T06:53:31+00:00"
+},
+{
+"id": "ba757122cd6d27d7",
+"title": "Domain-Specific Attacks are Necessary for Measuring Agent Robustness",
+"link": "https://arxiv.org/abs/2612.45896",
+"summary": "arXiv:2612.45896v1 Announce Type: new Abstract: Agent capabilities are benchmarked across diverse tasks and harnesses for a holistic evaluation, yet agent robustness is still largely evaluated using general-purpose harmful-query benchmarks. Further, adversarial attacks are develo…",
+"date": "2026-12-30T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-30T06:53:31+00:00"
+},
+{
+"id": "3d424c5a3f361bb0",
+"title": "CanaryIPI: Turning Model Susceptibility into a Defense against Visual Indirect Prompt Injection",
+"link": "https://arxiv.org/abs/2612.46006",
+"summary": "arXiv:2612.46006v1 Announce Type: new Abstract: Applications built on Vision-Language Models (VLMs) often rely on untrusted external images to support user tasks, making them vulnerable to visual indirect prompt injection (IPI), in which malicious instructions embedded in images…",
+"date": "2026-12-30T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-30T06:53:31+00:00"
+},
+{
+"id": "4047684d47f7c123",
+"title": "Delete-to-Deceive: Weaponizing Prompt Injection Sanitizers in LLM Agents",
+"link": "https://arxiv.org/abs/2612.46389",
+"summary": "arXiv:2612.46389v1 Announce Type: new Abstract: Detect-then-remove defenses protect language model agents from indirect prompt injection by stripping suspicious spans from untrusted tool outputs. These spans can also contain facts essential to the task. We show how this overlap t…",
+"date": "2026-12-30T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-30T06:53:31+00:00"
+},
+{
+"id": "79c0737b7ca96837",
+"title": "MCP-TRIDENT: Finding MCP Server Vulnerabilities through Repository-Adaptive Query Synthesis",
+"link": "https://arxiv.org/abs/2612.46434",
+"summary": "arXiv:2612.46434v1 Announce Type: new Abstract: Model Context Protocol (MCP) connects AI agents to external systems, but vulnerabilities in otherwise trusted server code can expose sensitive operations to untrusted inputs. Detecting such flaws is challenging because inputs arrive…",
+"date": "2026-12-30T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia",
+"vuln"
+],
+"first_seen": "2026-12-30T06:53:31+00:00"
+},
+{
+"id": "b385fe7268932d2a",
+"title": "LoRA Fine-Tuning of Small Language Models for CWE-Aware Software Vulnerability Detection: A Comparative Study of Four Instruction-Tuned Models",
+"link": "https://arxiv.org/abs/2612.47034",
+"summary": "arXiv:2612.47034v1 Announce Type: new Abstract: Software vulnerability detection at function level remains a high-value but unreliable target for deep learning, and large language models that improve accuracy are often too costly or too slow for CI/CD pipelines, on-premise audits…",
+"date": "2026-12-30T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia",
+"vuln",
+"supply"
+],
+"first_seen": "2026-12-30T06:53:31+00:00"
+},
+{
+"id": "93b77b16a76730cf",
+"title": "Beyond Attack Success Rates: Understanding and Evaluating Cross-Agent Attacks with MASRange",
+"link": "https://arxiv.org/abs/2612.45723",
+"summary": "arXiv:2612.45723v1 Announce Type: cross Abstract: Unlike single-agent systems, multi-agent systems (MAS) built on large language models coordinate tasks across agents with different roles and permissions. This collaboration allows attacks to reach agents with broader permissions…",
+"date": "2026-12-30T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-30T06:53:31+00:00"
+},
+{
+"id": "6fcf96ad65aa9d92",
+"title": "Trojan Workers in Decentralized LLM Inference",
+"link": "https://arxiv.org/abs/2612.47153",
+"summary": "arXiv:2612.47153v1 Announce Type: cross Abstract: Decentralized AI worms such as Akvan shard an open-weight large language model (LLM) across compromised edge and IoT devices to generate exploits without a central server or kill switch. Because the weights are public, a defender…",
+"date": "2026-12-30T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-30T06:53:31+00:00"
+},
+{
+"id": "ed161c0e5df9dbda",
+"title": "CEE: An Inference-Time Jailbreak Defense for Embodied Intelligence via Subspace Concept Rotation",
+"link": "https://arxiv.org/abs/2504.13201",
+"summary": "arXiv:2504.13201v4 Announce Type: replace Abstract: Large language models (LLMs) are widely used for task understanding and action planning in embodied intelligence (EI) systems, but their adoption substantially increases vulnerability to jailbreak attacks. While recent work expl…",
+"date": "2026-12-30T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia",
+"vuln"
+],
+"first_seen": "2026-12-30T06:53:31+00:00"
+},
+{
+"id": "e9f7c51e5a59b8a0",
+"title": "No Attack Required: Semantic Fuzzing for Specification Violations in Agent Skills",
+"link": "https://arxiv.org/abs/2605.13044",
+"summary": "arXiv:2605.13044v2 Announce Type: replace Abstract: LLM-powered agents can silently delete documents, leak credentials, or transfer funds on a routine user request, not because the agent was attacked, but because the skill it invoked broke its own declared safety rules. We call t…",
+"date": "2026-12-30T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia",
+"identite"
+],
+"first_seen": "2026-12-30T06:53:31+00:00"
+},
+{
+"id": "00f96adf4335455d",
+"title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+"link": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+"summary": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week. The way in was a public demo of Apache Syncope, the foundation's own identity management s…",
+"date": "2026-12-30T02:38:42+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"identite"
+],
+"first_seen": "2026-12-30T06:53:31+00:00"
+},
+{
+"id": "0a99f45f0242cd2b",
+"title": "Wyoming latest state to declare state of emergency after series of cyber intrusions",
+"link": "https://therecord.media/wyoming-state-government-cyberattacks",
+"summary": "The director of Wyoming's Department of Enterprise Technology Service said the state had “experienced a series of separate, similarly styled cyberattacks targeting state websites and infrastructure.”",
+"date": "2026-12-29T21:19:00+00:00",
+"source": "The Record",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-30T06:53:31+00:00"
+},
+{
+"id": "d93ab8ba10c8b081",
+"title": "PaperCut patches seven flaws exploited in zero-day attacks",
+"link": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+"summary": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]",
+"date": "2026-12-29T20:36:45+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": "crit",
+"themes": [
+"exploit",
+"vuln"
+],
+"first_seen": "2026-12-30T06:53:31+00:00"
+},
+{
 "id": "748fd4c2486bd800",
 "title": "Sony notifies players their data may be used for AI training, months after changing privacy policy",
 "link": "https://therecord.media/playstation-privacy-policy-ai",
@@ -614,6 +857,21 @@
 "vuln"
 ],
 "first_seen": "2026-12-29T20:12:22+00:00"
+},
+{
+"id": "071b4e80aa7c7067",
+"title": "9 logiciels Windows 100 % gratuits à installer sur le PC de la famille (ou le vôtre) pour attaquer 2027 sans abonnement",
+"link": "https://www.zdnet.fr/pratique/9-logiciels-windows-100-gratuits-a-installer-sur-le-pc-de-la-famille-ou-le-votre-pour-attaquer-2027-sans-abonnement-509663.htm#xtor=RSS-1",
+"summary": "Entre le nouvel ordinateur portable déballé sous le sapin et la remise en forme de votre propre machine avant la reprise de janvier, la fin d'année est le moment idéal pour faire le plein de bons outils. Et avec l'inflation qui pèse déjà sur le budget cadeaux et matériel, inutile…",
+"date": "2026-12-29T11:12:16+00:00",
+"source": "ZDNet.fr",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-30T06:53:31+00:00"
 },
 {
 "id": "e710ebdcd30abee5",
@@ -50555,23 +50813,6 @@
 "cvss": null,
 "sev": null,
 "themes": [],
-"first_seen": "2026-11-19T10:50:56+00:00"
-},
-{
-"id": "3272cc3b8e662005",
-"title": "v2026.08",
-"link": "https://github.com/mitre-atlas/atlas-data/releases/tag/v2026.08",
-"summary": "Content v2026.08 This version of ATLAS data contains 1 matrix, 16 tactics, 114 techniques, 83 sub-techniques, 39 mitigations, and 72 case studies. ATLAS is a globally accessible, living knowledge base of adversary tactics and techniques involving AI, including attacks against AI-…",
-"date": "2026-09-01T01:04:18+00:00",
-"source": "MITRE ATLAS · Versions",
-"kind": "version",
-"cote": "A",
-"group": "Sécurité de l'IA",
-"cvss": null,
-"sev": null,
-"themes": [
-"ia"
-],
 "first_seen": "2026-11-19T10:50:56+00:00"
 }
 ]
