@@ -1,5 +1,307 @@
 [
 {
+"id": "0f70551c08865867",
+"title": "CAM-Shield: a Selective Weight Protection Scheme for Large Language Models Against Stealthy Bit-Flip Attacks Using a Content Addressable Memory (CAM)",
+"link": "https://arxiv.org/abs/2612.47206",
+"summary": "arXiv:2612.47206v1 Announce Type: new Abstract: Bit-Flip Attacks (BFAs) exploit hardware vulnerabilities such as RowHammer to change a small number of model weights in memory, and recent attacks to Large Language Models (LLMs) need only a few to a few tens of flips to degrade the…",
+"date": "2026-12-31T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia",
+"vuln"
+],
+"first_seen": "2026-12-31T06:55:19+00:00"
+},
+{
+"id": "1077e3b590d6d58c",
+"title": "Learning What to Trust: From Heterogeneous Operational Feedback to Calibrated Reasoning-Enabled Security Triage",
+"link": "https://arxiv.org/abs/2612.47400",
+"summary": "arXiv:2612.47400v1 Announce Type: new Abstract: In recent years, security operations centers (SOC) have been constrained less by detection coverage than by analyst time: alert volume routinely exceeds review capacity. By contrast, the supervision that these analysts generate is a…",
+"date": "2026-12-31T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-31T06:55:19+00:00"
+},
+{
+"id": "531426f95730ef6a",
+"title": "SLMesh Guard: A Small-Model Security Gateway for AI Agents, With a Study of Prompt-Injection Detection on Tool Calls",
+"link": "https://arxiv.org/abs/2612.47444",
+"summary": "arXiv:2612.47444v1 Announce Type: new Abstract: AI agents read untrusted content and call tools, so hidden text can turn an agent against its user. We present SLMesh Guard, an open gateway that a developer adopts by changing one base URL. It masks data, checks four stages of an a…",
+"date": "2026-12-31T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-31T06:55:19+00:00"
+},
+{
+"id": "17b5ad1d4c811d89",
+"title": "DefCode: Defensive Decoy Code Injections Against Autonomous Binary Exploitation Systems",
+"link": "https://arxiv.org/abs/2612.47482",
+"summary": "arXiv:2612.47482v1 Announce Type: new Abstract: Multi-agent AI systems (MAS) are rapidly becoming capable of end-to-end vulnerability discovery and exploit synthesis at scale. This has created an asymmetry in binary exploitation that puts defenders at a significant disadvantage.…",
+"date": "2026-12-31T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia",
+"vuln"
+],
+"first_seen": "2026-12-31T06:55:19+00:00"
+},
+{
+"id": "80346f35cc9a72bc",
+"title": "ChoiceBreak: Jailbreaking Decision Models into Writing Harmful Content",
+"link": "https://arxiv.org/abs/2612.47668",
+"summary": "arXiv:2612.47668v1 Announce Type: new Abstract: Decision models are a new type of large language models that choose among given options instead of generating free-form text. Several vendors now offer decision models, because they are faster and cheaper than chat models. However,…",
+"date": "2026-12-31T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-31T06:55:19+00:00"
+},
+{
+"id": "4e9db2628e35dad4",
+"title": "P$^{4}$Bench: Proof-Carrying, Publicly Verifiable, and Privacy-Preserving LLM Evaluation via Zero-Knowledge Proofs",
+"link": "https://arxiv.org/abs/2612.47714",
+"summary": "arXiv:2612.47714v1 Announce Type: new Abstract: Public mathematical benchmarks often release reusable solutions that risk data contamination, whereas private benchmarks require trusting a central judge with both answers and scores, creating a dilemma between public auditability a…",
+"date": "2026-12-31T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-31T06:55:19+00:00"
+},
+{
+"id": "857bc151c7dded2b",
+"title": "One Inference, Two Uses: When LLM-Based Bias Repair in Federated Learning Leaks Client Label Distributions",
+"link": "https://arxiv.org/abs/2612.47906",
+"summary": "arXiv:2612.47906v1 Announce Type: new Abstract: Federated learning (FL) keeps raw data on user devices, but non-IID data bias the global classifier toward common classes. Because large language models (LLMs) can read neural network weights as text, a server operator could repair…",
+"date": "2026-12-31T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-31T06:55:19+00:00"
+},
+{
+"id": "a1f9a1a9b4ff8351",
+"title": "Comparing Industries in Automated Web Security Assessments: Measurement, Standardization, and Blinded Archive Audit",
+"link": "https://arxiv.org/abs/2612.47919",
+"summary": "arXiv:2612.47919v1 Announce Type: new Abstract: Peak Security completed 5,660 AI-assisted web security assessments across two operational waves in November 2026 (4,488 two-hour lead assessments and 1,172 3.5-hour enterprise assessments). We investigate how industry comparisons ac…",
+"date": "2026-12-31T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-31T06:55:19+00:00"
+},
+{
+"id": "093e6ffc9e08a0a3",
+"title": "CryptoArena: Benchmarking Autonomous Cryptographic Engineering and Analysis for LLM Coding Agents",
+"link": "https://arxiv.org/abs/2612.47960",
+"summary": "arXiv:2612.47960v1 Announce Type: new Abstract: LLM coding agents have made rapid progress on general software engineering, yet their ability to autonomously write reliable cryptographic code remains under-evaluated. Unlike ordinary software, a single subtle oversight in a crypto…",
+"date": "2026-12-31T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-31T06:55:19+00:00"
+},
+{
+"id": "82411264bbe13d37",
+"title": "When Does a Tool-Using Agent Probe Again? A Falsifiable Black-Box Test of Circuit-Breaker Behavior in a Single-Configuration Pilot",
+"link": "https://arxiv.org/abs/2612.48064",
+"summary": "arXiv:2612.48064v1 Announce Type: new Abstract: When a primary tool fails, engineers often wrap it in a Circuit Breaker: routing traffic to a fallback during cooldown, issuing one half-open probe once recovery is plausible, and restoring or re-opening the service from the probe o…",
+"date": "2026-12-31T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-31T06:55:19+00:00"
+},
+{
+"id": "d5dcffe004b1997e",
+"title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+"link": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+"summary": "The U.S. National Institute of Standards and Technology has deprecated P-256 and Ed25519, two widely used signature and key-exchange algorithms, and will disallow their use for new digital signatures and new key establishment after December 31, 2027. The cutoff comes eight years…",
+"date": "2026-12-31T02:17:50+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-31T06:55:19+00:00"
+},
+{
+"id": "f4e48ab6d466988a",
+"title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+"link": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+"summary": "Attackers took over the work accounts of two Zoho employees through social engineering and used one of the accounts to \"copy information from the system where we keep our customer records,\" the business software maker said this week. No login credentials, including passwords and…",
+"date": "2026-12-31T01:18:44+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"identite"
+],
+"first_seen": "2026-12-31T06:55:19+00:00"
+},
+{
+"id": "928245ecb2eb8dae",
+"title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+"link": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+"summary": "An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public. The activity involved Numa, an AI agent harness that's assessed to be used by a Russian-speaking operator to br…",
+"date": "2026-12-31T01:14:13+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-31T06:55:19+00:00"
+},
+{
+"id": "22494c23da082e3b",
+"title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+"link": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+"summary": "The US government is warning that mathematical discoveries made by AI labs put some widely used encryption algorithms at risk, including elliptic curve cryptography that helps secure web traffic, software, and remote logins. [...]",
+"date": "2026-12-30T22:47:28+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-31T06:55:19+00:00"
+},
+{
+"id": "baa8130d8f5e7424",
+"title": "Intelligence and security agencies specify four cryptologic algorithms that need attention now",
+"link": "https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades",
+"summary": "The NSA and several other agencies took an extra step in trying to warn about specific vulnerable cryptologic algorithms, saying organizations should replace four for higher-security, post-quantum encryption.",
+"date": "2026-12-30T22:00:00+00:00",
+"source": "The Record",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-31T06:55:19+00:00"
+},
+{
+"id": "5a0d4f04878480ca",
+"title": "Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks",
+"link": "https://www.microsoft.com/en-us/security/blog/2026/12/30/turning-threat-intelligence-into-action-strengthening-defenses-against-emerging-ai-powered-attacks/",
+"summary": "Building on our December 11 customer guidance and the new agentic defenses we introduced on December 21, this post shows how Microsoft Perception and Microsoft Defender apply to the threats Microsoft Threat Intelligence reported last week. The post Turning threat intelligence int…",
+"date": "2026-12-30T21:00:00+00:00",
+"source": "Microsoft Security Blog",
+"kind": "cti",
+"cote": "B",
+"group": "Éditeurs",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2026-12-31T06:55:19+00:00"
+},
+{
+"id": "9328bc3880f9dc3f",
+"title": "Snap to pay $350 million and make sweeping changes in deal over child safety harms",
+"link": "https://therecord.media/snapchat-state-attorney-generals-lawsuit-proposed-settlement",
+"summary": "A proposed settlement with dozens of state attorneys general includes significant changes to how Snapchat will treat minors.",
+"date": "2026-12-30T20:52:00+00:00",
+"source": "The Record",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-31T06:55:19+00:00"
+},
+{
+"id": "a0d692c8718f3b2b",
+"title": "Rhode Island cancels New Year court dates after cyberattack",
+"link": "https://therecord.media/rhode-island-cancels-court-dates-after-incident",
+"summary": "The Rhode Island Judiciary said the incident began on Sunday, December 27 and forced the court’s Chief Justice to issue an executive order suspending court dates until January 6.",
+"date": "2026-12-30T19:55:00+00:00",
+"source": "The Record",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2026-12-31T06:55:19+00:00"
+},
+{
 "id": "11bc0e57f9964bf1",
 "title": "Singapore grapples with wave of cyberattacks as HIV treatment provider discloses ransom demand",
 "link": "https://therecord.media/singapore-cyberattacks-hiv-ai",
@@ -329,6 +631,24 @@
 "sev": null,
 "themes": [],
 "first_seen": "2026-12-30T19:44:58+00:00"
+},
+{
+"id": "bb6d18169a654a91",
+"title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+"link": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+"summary": "CISA has added eight new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-13403 Trellix HX Console Server-Side Request Forgery Vulnerability CVE-2026-94182 PaperCut NG/MF Weak Authentication Vulnerability CV…",
+"date": "2026-12-30T12:00:00+00:00",
+"source": "CISA · Advisories",
+"kind": "avis",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": null,
+"themes": [
+"exploit",
+"vuln"
+],
+"first_seen": "2026-12-31T06:55:19+00:00"
 },
 {
 "id": "c6db8670e82820d8",
@@ -2416,6 +2736,40 @@
 "exploit"
 ],
 "first_seen": "2026-12-29T20:12:22+00:00"
+},
+{
+"id": "578c1a0fcb319481",
+"title": "CVE-2026-161290",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-161290",
+"summary": "Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. From 1.4.3 until 1.4.5, pki.verifyCertificateChain() compares dNSName, rfc822Name, URI host, and commonName values with name constraints without normalizing a trailing dot. A cons…",
+"date": "2026-12-28T23:18:34.240000+00:00",
+"source": "NVD · CVE critiques",
+"kind": "cve",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": 9.1,
+"sev": "crit",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-31T06:55:19+00:00"
+},
+{
+"id": "b334e48401358aa5",
+"title": "CVE-2026-161288",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-161288",
+"summary": "Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. From 1.4.3 until 1.4.5, pki.verifyCertificateChain() compares wildcard dNSName values literally with excluded name-constraint subtrees. A constrained CA holder can issue a certifi…",
+"date": "2026-12-28T23:18:34.020000+00:00",
+"source": "NVD · CVE critiques",
+"kind": "cve",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": 9.1,
+"sev": "crit",
+"themes": [
+"vuln"
+],
+"first_seen": "2026-12-31T06:55:19+00:00"
 },
 {
 "id": "d98d15f21a0a9bb8",
@@ -51735,40 +52089,6 @@
 "kind": "version",
 "cote": "A",
 "group": "Écosystème IA open source",
-"cvss": null,
-"sev": null,
-"themes": [
-"ia"
-],
-"first_seen": "2026-11-19T10:50:56+00:00"
-},
-{
-"id": "4f5d5a7b54a6f99e",
-"title": "Multiples vulnérabilités dans SonicWall Secure Mobile Access (02 septembre 2026)",
-"link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-009/",
-"summary": "Le 01 septembre 2026, SonicWall a publié un avis de sécurité concernant deux vulnérabilités affectant les Secure Mobile Access (SMA) 1000. La vulnérabilité critique CVE-2026-83548 permet une falsification de requêtes côté serveur (SSRF) de la part d'un attaquant non authentifié.…",
-"date": "2026-09-02T00:00:00+00:00",
-"source": "CERT-FR · Alertes",
-"kind": "alerte",
-"cote": "A",
-"group": "Institutionnel",
-"cvss": null,
-"sev": "crit",
-"themes": [
-"vuln"
-],
-"first_seen": "2026-11-19T10:50:56+00:00"
-},
-{
-"id": "ef3efe84f1ccf9f8",
-"title": "OWASP GenAI Security Project Unveils 2026 Top 10 for LLM Applications, New Agent Control Standard and Sponsors as Community Tops 30,000 Members",
-"link": "https://genai.owasp.org/2026/09/01/owasp-genai-security-project-unveils-2026-top-10-for-llm-applications-new-agent-control-standard-and-sponsors-as-community-tops-30000-members/?utm_source=rss&utm_medium=rss&utm_campaign=owasp-genai-security-project-unveils-2026-top-10-for-llm-applications-new-agent-control-standard-and-sponsors-as-community-tops-30000-members",
-"summary": "OWASP GenAI Security Project Releases 2026 Top 10 for LLM Applications, Debuts Agent Control Standard and New Resources for Securing Generative and Agentic AI F5, WitnessAI, Evoke Security and Mondoo Inc. join as new sponsors as community expands AI security solutions guidance an…",
-"date": "2026-09-01T23:36:47+00:00",
-"source": "OWASP GenAI Security",
-"kind": "recherche",
-"cote": "A",
-"group": "Sécurité de l'IA",
 "cvss": null,
 "sev": null,
 "themes": [
