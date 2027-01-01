@@ -1,5 +1,300 @@
 [
 {
+"id": "e11e4fb4ad53867b",
+"title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+"link": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+"summary": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications. \"Attackers exploited a cross-tenant authorization vulnerability in Foxit…",
+"date": "2027-01-01T07:02:29+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"vuln",
+"identite"
+],
+"first_seen": "2027-01-01T07:18:33+00:00"
+},
+{
+"id": "2d88ff376e3e4e68",
+"title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+"link": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+"summary": "Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data. The company said an unauthorized third-party used a Zapier team member's account to gain access to Looker, its analytics tool, and abused its existing…",
+"date": "2027-01-01T06:54:38+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2027-01-01T07:18:33+00:00"
+},
+{
+"id": "8b38d9f6c3104150",
+"title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+"link": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+"summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that threat actors are actively exploiting a newly patched security flaw in the HaloPSA platform. The agency, on Thursday, added CVE-2026-160777 (CVSS v4 score: 9.3), referred to as Halo2Shell, to its…",
+"date": "2027-01-01T05:47:13+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": 4.0,
+"sev": "med",
+"themes": [
+"vuln"
+],
+"first_seen": "2027-01-01T07:18:33+00:00"
+},
+{
+"id": "035ac311b1f03c48",
+"title": "VulnCage-Web: A Platform for Evaluating Agents on White-Box Web Vulnerability Discovery in a Realistic Setting",
+"link": "https://arxiv.org/abs/2612.49728",
+"summary": "arXiv:2612.49728v1 Announce Type: new Abstract: Benchmarks guide the development of large language model (LLM) agents that find and exploit web vulnerabilities. However, existing benchmarks fall short of being realistic and reliable, so their results may not reflect how well agen…",
+"date": "2027-01-01T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia",
+"vuln"
+],
+"first_seen": "2027-01-01T07:18:33+00:00"
+},
+{
+"id": "a9ce5afe1384f240",
+"title": "Cryptographic Engineering Last Exam (CELE): Benchmarking Cryptographic Reasoning and Agentic Execution in Foundation Models",
+"link": "https://arxiv.org/abs/2612.49781",
+"summary": "arXiv:2612.49781v1 Announce Type: new Abstract: AI-assisted threats to deployed cryptography are adding urgency to post-quantum cryptography (PQC) migration, already required by the prospect of quantum attacks. Alongside cryptographic experts, AI agents could help meet this deman…",
+"date": "2027-01-01T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2027-01-01T07:18:33+00:00"
+},
+{
+"id": "aafec9494387f4c4",
+"title": "Compute-Enhanced AI Worms: Modeling, Bistability, and Active Cyber Defense",
+"link": "https://arxiv.org/abs/2612.49886",
+"summary": "arXiv:2612.49886v1 Announce Type: new Abstract: Large Language Model (LLM)-powered agents can reason, invoke tools, execute code, and adapt to heterogeneous environments. When weaponized as AI worms, they can also exploit the compute resources of compromised hosts, creating a pos…",
+"date": "2027-01-01T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2027-01-01T07:18:33+00:00"
+},
+{
+"id": "fe3f5bcc720fe90b",
+"title": "ChainIT Agentic Complete Commerce: Runtime Provable Identity, Authority, Compliance, and Governed Execution for AI-Initiated Commerce",
+"link": "https://arxiv.org/abs/2612.50030",
+"summary": "arXiv:2612.50030v1 Announce Type: new Abstract: AI agents can now find products, compare terms and initiate payments for the businesses they serve, but a valid signature or API request does not establish that an agent acted within authority a verified person or organization gave…",
+"date": "2027-01-01T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia",
+"regl"
+],
+"first_seen": "2027-01-01T07:18:33+00:00"
+},
+{
+"id": "09fe777cf8761f6d",
+"title": "Breaking LLM Weight Fingerprints via Normalization Layers",
+"link": "https://arxiv.org/abs/2612.50048",
+"summary": "arXiv:2612.50048v1 Announce Type: new Abstract: Large language model (LLM) fingerprinting helps detect unauthorized model reuse by verifying whether a suspect model is derived from a reference model. Weight-based fingerprints are particularly well suited to white-box forensic ana…",
+"date": "2027-01-01T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2027-01-01T07:18:33+00:00"
+},
+{
+"id": "91b90b2d9b82a2b7",
+"title": "TrustContrast: A Minimal-Contrast Benchmark for Over-Refusal and Trust Boundaries in Multi-Agent LLM Systems",
+"link": "https://arxiv.org/abs/2612.50113",
+"summary": "arXiv:2612.50113v1 Announce Type: new Abstract: Multi-agent Large Language Model (LLM) systems coordinate across peers, shared memories, Model Context Protocol (MCP) tools, and Agent-to-Agent (A2A) endpoints. While recent audits highlight severe internal-channel attacks, aggressi…",
+"date": "2027-01-01T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2027-01-01T07:18:33+00:00"
+},
+{
+"id": "a9de078b9b951fd6",
+"title": "Safety $\\times$ Security: AgentS$^2$Range for Evaluating Long-Horizon Cyber Attacks on Agent-based Systems",
+"link": "https://arxiv.org/abs/2612.50228",
+"summary": "arXiv:2612.50228v1 Announce Type: new Abstract: The integration of AI agents into information systems introduces attack surfaces where agent safety failures and software vulnerabilities can interact across system components. Existing benchmarks largely evaluate these risks in iso…",
+"date": "2027-01-01T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia",
+"vuln"
+],
+"first_seen": "2027-01-01T07:18:33+00:00"
+},
+{
+"id": "a915f4803c27fd8e",
+"title": "Exact Router Extraction in Production Mixture-of-Experts LLMs",
+"link": "https://arxiv.org/abs/2612.50417",
+"summary": "arXiv:2612.50417v1 Announce Type: new Abstract: Sparse Mixture-of-Experts (MoE) language models reduce inference cost by routing each token to only a few experts, yet this discrete selection creates sharp switching boundaries inside every layer. Targeting exact parameter extracti…",
+"date": "2027-01-01T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2027-01-01T07:18:33+00:00"
+},
+{
+"id": "c9352804cf9034b2",
+"title": "Volent: A Sealed, Attestable VM Image for LLM Agents with a Single Audited Egress Gate and a Side-Effect Journal",
+"link": "https://arxiv.org/abs/2612.50533",
+"summary": "arXiv:2612.50533v1 Announce Type: new Abstract: LLM agents that read untrusted content can be steered by indirect prompt injection, and an agent with tools usually has a network path to act on it. We describe Volent, a sealed virtual machine image for running many agents under on…",
+"date": "2027-01-01T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2027-01-01T07:18:33+00:00"
+},
+{
+"id": "abe5ea134a648a71",
+"title": "What Was Known That Day: Point-in-Time Evaluation of Vulnerability Matching and Prioritisation",
+"link": "https://arxiv.org/abs/2612.50666",
+"summary": "arXiv:2612.50666v1 Announce Type: new Abstract: Vulnerability management tools and their evaluations read today's CVE data, whereas defenders act on what was public on the decision day. We reconstruct daily public states for 397,612 CVEs from April 2021 to October 2026 across aff…",
+"date": "2027-01-01T05:00:00+00:00",
+"source": "arXiv · cs.CR (IA)",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia",
+"vuln"
+],
+"first_seen": "2027-01-01T07:18:33+00:00"
+},
+{
+"id": "b091905be98c49c2",
+"title": "Becoming an AI Hacker and Breaking the Frontier",
+"link": "https://embracethered.com/blog/posts/2026/becoming-an-ai-hacker-and-breaking-the-frontier/",
+"summary": "In November, I gave a keynote at Prompt2Pwn about how I got into hacking, how I use AI for security research, and what I learned from breaking agents powered by frontier models. NahamCon Live at Prompt2Pwn was the conference track at Prompt2Pwn in Oakland on November 20 and 21, 2…",
+"date": "2027-01-01T02:22:22+00:00",
+"source": "Embrace The Red",
+"kind": "recherche",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2027-01-01T07:18:33+00:00"
+},
+{
+"id": "888326b900ea602f",
+"title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+"link": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+"summary": "Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build their own. Even an upgrade meant to make digital wallets safer has ended up costing…",
+"date": "2027-01-01T02:03:26+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia",
+"ransomware",
+"fuite"
+],
+"first_seen": "2027-01-01T07:18:33+00:00"
+},
+{
+"id": "11193879d5025729",
+"title": "Virginia declares state of emergency over escalating AI cyberattacks",
+"link": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+"summary": "Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberattacks targeting state agencies, fueled by artificial intelligence. [...]",
+"date": "2026-12-31T20:56:54+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2027-01-01T07:18:33+00:00"
+},
+{
+"id": "d8e15388f7396912",
+"title": "Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash",
+"link": "https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/",
+"summary": "AI is lowering attack costs. Learn how MAI Cyber 2 Flash in MDASH helps defenders identify vulnerabilities, expand pen testing, and optimize model costs. The post Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash appeared first on Microsoft Security Blog .",
+"date": "2026-12-31T20:00:00+00:00",
+"source": "Microsoft Security Blog",
+"kind": "cti",
+"cote": "B",
+"group": "Éditeurs",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia",
+"vuln"
+],
+"first_seen": "2027-01-01T07:18:33+00:00"
+},
+{
 "id": "8270ffa0d3eaf86a",
 "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
 "link": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
@@ -336,6 +631,91 @@
 "ia"
 ],
 "first_seen": "2026-12-31T20:00:09+00:00"
+},
+{
+"id": "34a17a2406ceb6f5",
+"title": "Citrix XenMobile Server - CVE-2026-90436",
+"link": "https://esante.gouv.fr/produits-services/cybersecurite/cyberveille/alertes/citrix-xenmobile-server-cve-2026-90436-2026-12-31",
+"summary": "Il s'agit d'une vulnérabilité d'instanciation de classes Java arbitraires dans la bibliothèque Apache Axis 1.x utilisée par Citrix XenMobile Server . Citrix XenMobile Server est une...",
+"date": "2026-12-31T09:44:35+00:00",
+"source": "CERT Santé · Alertes",
+"kind": "alerte",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": "high",
+"themes": [
+"vuln"
+],
+"first_seen": "2027-01-01T07:18:33+00:00"
+},
+{
+"id": "7fbd9eb678965d56",
+"title": "VMware vCenter - CVE-2026-149566",
+"link": "https://esante.gouv.fr/produits-services/cybersecurite/cyberveille/alertes/vmware-vcenter-cve-2026-149566-2026-12-31",
+"summary": "Il s'agit d'une vulnérabilité d'injection de commandes système dans la fonction d'envoi de courriels (sendmail) de VMware vCenter . VMware vCenter est la plateforme d'administration...",
+"date": "2026-12-31T09:44:11+00:00",
+"source": "CERT Santé · Alertes",
+"kind": "alerte",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": "high",
+"themes": [
+"vuln"
+],
+"first_seen": "2027-01-01T07:18:33+00:00"
+},
+{
+"id": "798168e7743ab507",
+"title": "Apache ActiveMQ - CVE-2026-149118",
+"link": "https://esante.gouv.fr/produits-services/cybersecurite/cyberveille/alertes/apache-activemq-cve-2026-149118-2026-12-31",
+"summary": "Il s'agit d'une vulnérabilité de chargement de composants non contrôlé dans le connecteur WebSocket d' Apache ActiveMQ Classic . Apache ActiveMQ Classic est un logiciel libre qui...",
+"date": "2026-12-31T09:43:51+00:00",
+"source": "CERT Santé · Alertes",
+"kind": "alerte",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": "high",
+"themes": [
+"vuln"
+],
+"first_seen": "2027-01-01T07:18:33+00:00"
+},
+{
+"id": "96f2053e08db601b",
+"title": "Trellix HX Console - CVE-2026-13403",
+"link": "https://esante.gouv.fr/produits-services/cybersecurite/cyberveille/alertes/trellix-hx-console-cve-2026-13403-2026-12-31",
+"summary": "Il s'agit d'une vulnérabilité de falsification de requêtes côté serveur (SSRF) dans la génération de PDF de Trellix HX Console . Trellix HX Console est le serveur d'administration de...",
+"date": "2026-12-31T09:43:30+00:00",
+"source": "CERT Santé · Alertes",
+"kind": "alerte",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": "high",
+"themes": [
+"vuln"
+],
+"first_seen": "2027-01-01T07:18:33+00:00"
+},
+{
+"id": "516a4e7751df6c37",
+"title": "Dell System Update - CVE-2026-128955",
+"link": "https://esante.gouv.fr/produits-services/cybersecurite/cyberveille/alertes/dell-system-update-cve-2026-128955-2026-12-31",
+"summary": "Il s'agit d'une vulnérabilité de dépassement de tampon sur la pile dans Dell System Update . Dell System Update (DSU) est un outil de mise à jour des pilotes et des micrologiciels...",
+"date": "2026-12-31T09:43:10+00:00",
+"source": "CERT Santé · Alertes",
+"kind": "alerte",
+"cote": "A",
+"group": "Institutionnel",
+"cvss": null,
+"sev": "high",
+"themes": [
+"vuln"
+],
+"first_seen": "2027-01-01T07:18:33+00:00"
 },
 {
 "id": "1dd5689d1402878d",
