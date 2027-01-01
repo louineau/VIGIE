@@ -1,5 +1,74 @@
 [
 {
+"id": "639d5646de2aa9cf",
+"title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+"link": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+"summary": "A new iOS 27 exploit kit named \"d0wnp0ur\" is being deployed on hacked websites, allowing attackers to target vulnerable iPhones in attempts to steal session cookies and hijack online accounts. [...]",
+"date": "2027-01-01T13:31:39+00:00",
+"source": "BleepingComputer",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [],
+"first_seen": "2027-01-01T20:08:06+00:00"
+},
+{
+"id": "7eb745acd84690a1",
+"title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+"link": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+"summary": "Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, autonomous penetration testing has become a critical part of enterprise security strategies. After all, annual and quarterly penetrati…",
+"date": "2027-01-01T11:30:00+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia",
+"vuln"
+],
+"first_seen": "2027-01-01T20:08:06+00:00"
+},
+{
+"id": "90eb99858eda7d6b",
+"title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+"link": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+"summary": "ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own \"Hugging Face moment\" after artificial intelligence (AI) agents associated with its Neo autonomous AI security platform targeted its own infrastructure to push malicious…",
+"date": "2027-01-01T11:20:28+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia",
+"vuln",
+"identite"
+],
+"first_seen": "2027-01-01T20:08:06+00:00"
+},
+{
+"id": "0897eed15c39174d",
+"title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+"link": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+"summary": "Anthropic has confirmed that it \"unintentionally\" transmitted chat, project, and artifact titles to fraud prevention platform Sift for over two years, days after it removed a fingerprinting module from its Claude Desktop app. \"We recently discovered that we unintentionally sent c…",
+"date": "2027-01-01T10:32:44+00:00",
+"source": "The Hacker News",
+"kind": "media",
+"cote": "C",
+"group": "Médias",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2027-01-01T20:08:06+00:00"
+},
+{
 "id": "e11e4fb4ad53867b",
 "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
 "link": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
@@ -258,6 +327,433 @@
 "fuite"
 ],
 "first_seen": "2027-01-01T07:18:33+00:00"
+},
+{
+"id": "6422c35a9a8abb73",
+"title": "Temporary disruption to some DWP online services",
+"link": "https://www.gov.uk/government/news/temporary-disruption-to-some-dwp-online-services",
+"summary": "What’s the latest on the DWP cyber-attack? The Government’s Tell Us Once Service in now back online meaning we have restored the vast majority of our public-facing services following the cyber-attack on Thursday 26 November 2026. Tell Us ... (https://incidentdatabase.ai/cite/1931…",
+"date": "2027-01-01T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2027-01-01T20:08:06+00:00"
+},
+{
+"id": "3fd0de2db37dd864",
+"title": "Cyber-incident: Department for Work and Pensions",
+"link": "https://hansard.parliament.uk/Commons/2026-11-30/debates/4D6FC562-14F0-41C9-AB72-C30012F1A274/CyberincidentDepartmentForWorkAndPensions",
+"summary": "5.13pm The Secretary of State for Work and Pensions (Pat McFadden) With permission, Madam Deputy Speaker, I would like to make a statement on the cyber-attack on the Department for Work and Pensions. The payment systems operated by the D ... (https://incidentdatabase.ai/cite/1931…",
+"date": "2027-01-01T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2027-01-01T20:08:06+00:00"
+},
+{
+"id": "8445f48d90651184",
+"title": "AI hacking tool blamed for cyberattack on the DWP",
+"link": "https://www.thetimes.com/uk/technology-uk/article/ai-hacking-tool-artex-cyberattack-dwp-2vz553nrr",
+"summary": "An AI-powered tool that the security services had warned about days earlier is believed to have been used in a cyberattack on the Department for Work and Pensions (DWP). Insiders say Artex, an open-source tool designed to help organisation ... (https://incidentdatabase.ai/cite/19…",
+"date": "2027-01-01T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2027-01-01T20:08:06+00:00"
+},
+{
+"id": "9cf1aef4090a570b",
+"title": "Investigation underway into DWP cyber incident as services taken offline",
+"link": "https://www.computerweekly.com/news/366655538/Investigation-underway-into-DWP-cyber-security-incident-as-services-taken-offline",
+"summary": "The UK’s largest government department, the Department for Work and Pensions (DWP), has taken services offline following a cyber incident. DWP, which administers disability and health benefits, state pensions and child maintenance payments ... (https://incidentdatabase.ai/cite/19…",
+"date": "2027-01-01T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia",
+"sante"
+],
+"first_seen": "2027-01-01T20:08:06+00:00"
+},
+{
+"id": "01f6dcc67ff65c81",
+"title": "Oral evidence: Evidence from the Prime Minister, HC 695",
+"link": "https://committees.parliament.uk/oralevidence/18397/html",
+"summary": "Examination of witness Witness: Rt Hon. Andy Burnham MP, Prime Minister. Chair: Welcome to the Liaison Committee on Monday 30 November 2026. We are delighted to welcome the right hon. Andy Burnham, Prime Minister of the United Kingdom and ... (https://incidentdatabase.ai/cite/193…",
+"date": "2027-01-01T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2027-01-01T20:08:06+00:00"
+},
+{
+"id": "7fcf44d6c42db2f2",
+"title": "Universal credit online platform available again after DWP hack",
+"link": "https://www.theguardian.com/technology/2026/dec/02/universal-credit-online-platform-dwp-hack-ai-cyber-attack",
+"summary": "A key part of the UK’s benefits system is up and running again, six days after an AI-enabled hack that disrupted online access for millions of the most vulnerable people. The platform for universal credit was brought back online on Wednesd ... (https://incidentdatabase.ai/cite/19…",
+"date": "2027-01-01T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2027-01-01T20:08:06+00:00"
+},
+{
+"id": "206f521a02c2a1c6",
+"title": "Update on restoration of DWP services",
+"link": "https://committees.parliament.uk/publications/56186/standard/pdf/",
+"summary": "Following the cyber-attack on the Department for Work and Pensions, I wanted to update you on the ongoing work to restore the services that were taken offline. This measure was part of a well-rehearsed plan in response to such incidents to ... (https://incidentdatabase.ai/cite/19…",
+"date": "2027-01-01T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2027-01-01T20:08:06+00:00"
+},
+{
+"id": "a13cd3f14c8d9c27",
+"title": "DWP cyber-attack: update for Arun residents",
+"link": "https://www.arun.gov.uk/news-archive/dwp-cyberattack-update-for-arun-residents-10954/",
+"summary": "A recent cyber-attack on the Department for Work and Pensions (DWP) briefly delayed the information Arun District Council uses to process and update Housing Benefit and Council Tax Reduction claims. The DWP resolved the data-sharing issue, ... (https://incidentdatabase.ai/cite/19…",
+"date": "2027-01-01T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2027-01-01T20:08:06+00:00"
+},
+{
+"id": "e9466f58a586a8f6",
+"title": "Department for Work and Pensions: Cybersecurity",
+"link": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51594",
+"summary": "Question To ask the Secretary of State for Work and Pensions, which group is responsible for identifying the source of the cyberattack which affected his Department this month. Answer Under the Government Cyber Incident Response Plan, NC ... (https://incidentdatabase.ai/cite/1931…",
+"date": "2027-01-01T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2027-01-01T20:08:06+00:00"
+},
+{
+"id": "25691c09d916f27e",
+"title": "DWP CYBER INCIDENT",
+"link": "https://www.parliament.scot/-/media/files/committees/session-7/social-justice-housing-and-local-government-committee/correspondence/2026/dwp-cyber-incident-social-security-scotland.pdf",
+"summary": "I am writing to provide a further update following my letters of 1 and 8 December regarding the Department for Work and Pensions (DWP) cyber incident. I am pleased to confirm that Social Security Scotland has now restored its payment and a ... (https://incidentdatabase.ai/cite/19…",
+"date": "2027-01-01T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2027-01-01T20:08:06+00:00"
+},
+{
+"id": "59fcde6624794f5d",
+"title": "UK pensions department says cyberattack hit services, payments unaffected",
+"link": "https://www.reuters.com/business/finance/uk-pensions-department-says-it-was-targeted-cyberattack-2026-11-28/",
+"summary": "LONDON, Nov 28 (Reuters) - The British government department that administers pensions and welfare payments said ​on Saturday that a cyberattack had prompted it ‌to take services offline, in the latest hacking incident targeting British com ... (https://incidentdatabase.ai/cite/1…",
+"date": "2027-01-01T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2027-01-01T20:08:06+00:00"
+},
+{
+"id": "642b18cea6640d3b",
+"title": "UK PM Burnham says pensions department cyberattack enabled by AI tools",
+"link": "https://www.reuters.com/world/uk/uk-pensions-department-deploys-extra-staff-cope-with-cyberattack-fallout-2026-11-30/",
+"summary": "LONDON, Nov 30 (Reuters) - British Prime Minister Andy Burnham said there were indications that last week's cyberattack on a ​government department had been enabled using artificial intelligence tools, ‌and he had ordered a rapid review of ... (https://incidentdatabase.ai/cite/19…",
+"date": "2027-01-01T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2027-01-01T20:08:06+00:00"
+},
+{
+"id": "6c01e79e77c6d305",
+"title": "Teen charged after Winnipeg teacher bombarded with disturbing images",
+"link": "https://www.winnipegfreepress.com/breakingnews/2026/06/28/teen-charged-for-bombarding-city-teacher-with-disturbing-images",
+"summary": "A Grade 12 student has been charged after a police investigation into harassment against a teacher who was bombarded with sexually explicit messages — including intimate images of her generated by artificial intelligence. The Winnipeg Poli ... (https://incidentdatabase.ai/cite/19…",
+"date": "2027-01-01T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2027-01-01T20:08:06+00:00"
+},
+{
+"id": "759c9b3c36d41569",
+"title": "Teacher feels 'violated' after she says student sent AI-made nude images of her for months",
+"link": "https://www.cbc.ca/news/canada/manitoba/river-east-transcona-school-division-harassment-9.7256944",
+"summary": "A woman who received dozens of sexually explicit messages over Instagram, including AI-generated nude photos of her and threats of rape, says she was harassed by one of her students for more than two months while working in Winnipeg's River ... (https://incidentdatabase.ai/cite/1…",
+"date": "2027-01-01T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2027-01-01T20:08:06+00:00"
+},
+{
+"id": "63639f2f85769ece",
+"title": "Former student pleads guilty in AI nudes case",
+"link": "https://www.winnipegfreepress.com/breakingnews/2026/12/10/student-artificial-intelligence-nudes-deepfakes-retsd-teacher",
+"summary": "A recent graduate within the River East Transcona School Division has pleaded guilty in a criminal harassment case involving AI-generated deepfakes of one of his teachers. With the youth set for a Jan. 29 court appearance, the school divis ... (https://incidentdatabase.ai/cite/19…",
+"date": "2027-01-01T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2027-01-01T20:08:06+00:00"
+},
+{
+"id": "963626a90081e50b",
+"title": "Frau verliert eine Million Euro wegen KI-Video von Lanz",
+"link": "https://www.bild.de/regional/sachsen/deepfake-gefaelschtes-video-mit-markus-lanz-bringt-frau-um-million-6a4b968fbfe786e9bb64cd43",
+"summary": "Lichtenberg (Sachsen) – Die Finanzexpertin erschien glaubwürdig. Der Rahmen, in dem sie über die lukrative Geldanlage sprach, war vermeintlich vertrauenswürdig: die ZDF-Talkrunde von Markus Lanz. Doch all das war betrügerischer Fake. Ein Vi ... (https://incidentdatabase.ai/cite/1…",
+"date": "2027-01-01T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2027-01-01T20:08:06+00:00"
+},
+{
+"id": "4499a760510c6a7c",
+"title": "Eine Million Euro verloren: Frau fällt auf KI-Betrug herein",
+"link": "https://www.mdr.de/nachrichten/sachsen/chemnitz/brand-erbisdorf-marienberg/markus-lanz-video--polizeisprecher-ermittlungen-,eine-million-euro-ki-betrug-lichtenberg-100.html",
+"summary": "Eine Frau aus Lichtenberg in Mittelsachsen ist auf ein gefälschtes KI-Video hereingefallen. Dabei verlor sie mehr als eine Million Euro. Wie die Polizei mitteilte, wirkte das Video wie ein Ausschnitt aus der ZDF-Talkshow \"Markus Lanz\". Dar ... (https://incidentdatabase.ai/cite/19…",
+"date": "2027-01-01T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2027-01-01T20:08:06+00:00"
+},
+{
+"id": "1e5b834248ef1773",
+"title": "KI macht Anlagebetrug glaubwürdiger: Polizei warnt vor Deepfakes",
+"link": "https://www.mdr.de/nachrichten/sachsen/deepfakes-anlagebetrug-polizei-,ki-cyberkriminalitaet-100.html",
+"summary": "KI-Videos machen Anlagebetrug immer glaubwürdiger. Nach dem Video beginnt der eigentliche Betrug. Wer Geld überwiesen hat, sollte sofort Bank und Polizei informieren. 250 Euro, dann knapp 10.000, später in einer einzigen Überweisung mehr ... (https://incidentdatabase.ai/cite/1933…",
+"date": "2027-01-01T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2027-01-01T20:08:06+00:00"
+},
+{
+"id": "eab49c46aacfd436",
+"title": "Wichtige Information zur Sicherheit deiner Kundendaten",
+"link": "https://www.transa.ch/de/lp/information-sicherheit-kundendaten/",
+"summary": "Was ist passiert? Wir haben festgestellt, dass es einen mutmasslich KI-gestützten Angriff auf unser System gab. Der unbefugte Zugriff wurde unterbunden und die betroffene Sicherheitslücke geschlossen. Gemeinsam mit externen Sicherheitsex ... (https://incidentdatabase.ai/cite/1934…",
+"date": "2027-01-01T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2027-01-01T20:08:06+00:00"
+},
+{
+"id": "957079de27c4995e",
+"title": "Nächster Angriff: Hacker greifen auch bei Transa auf Kundendaten zu",
+"link": "https://www.watson.ch/schweiz/digital/357588854-auch-transa-gehackt-moeglicherweise-sind-kundendaten-abgeflossen",
+"summary": "Das hat das Unternehmen am Freitagabend mitgeteilt. Es handle sich mutmasslich um einen KI-gestützten Angriff. Möglicherweise sind Namen, Rechnungs- und Lieferadressen, E-Mail-Adressen, Telefonnummern, Geburtsdaten, Kundennummern, Membersta ... (https://incidentdatabase.ai/cite/1…",
+"date": "2027-01-01T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2027-01-01T20:08:06+00:00"
+},
+{
+"id": "c3ea504103ccd11a",
+"title": "Transa gehackt: Codes von Geschenkkarten und Kundendaten möglicherweise gestohlen",
+"link": "https://www.cyberversicherung.ch/news/transa-cyberangriff-geschenkkarten-kundendaten-2026/",
+"summary": "Zahlt die Versicherung? eingeschränkt Für gestohlene Kundendaten allein zahlt keine Versicherung Geld. Bei einer leergeräumten Geschenkkarte ist zuerst der Händler Ihr Ansprechpartner. Rechnen Sie nicht mit Ihrer Versicherung: Mehrere Pol ... (https://incidentdatabase.ai/cite/193…",
+"date": "2027-01-01T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2027-01-01T20:08:06+00:00"
+},
+{
+"id": "b37115e4d38346a5",
+"title": "Update on a recent security incident",
+"link": "https://assets.ctfassets.net/irplh84t0tdt/5IqvmwH3znoiuCm2Vc7ynj/5ff6ce674dfc5f5de3d575637c4a8c01/Security_Incident_-_Group_Page__3_.pdf",
+"summary": "The HelloFresh Group has identified that unauthorized actors used AI powered methods to gain access to some information about our customers across our brands. We can confirm that full payment information or customers’ passwords were not exp ... (https://incidentdatabase.ai/cite/1…",
+"date": "2027-01-01T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2027-01-01T20:08:06+00:00"
+},
+{
+"id": "077794ee0090672b",
+"title": "HelloFresh Joins Growing List of Brands Hit by Hackers",
+"link": "https://gcmag.com.au/hellofresh-joins-growing-list-of-brands-hit-by-hackers/",
+"summary": "HelloFresh has become the latest big brand to tell customers their personal information may have been caught up in a data breach. The meal kit company emailed Australian customers today, Saturday 26 December, five days after it discovered ... (https://incidentdatabase.ai/cite/193…",
+"date": "2027-01-01T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia",
+"fuite"
+],
+"first_seen": "2027-01-01T20:08:06+00:00"
+},
+{
+"id": "32b029e7e46df795",
+"title": "HelloFresh says some customer information accessed in AI cyberattack",
+"link": "https://globalnews.ca/news/12205710/hellofresh-ai-security-incident-customer-info/",
+"summary": "Customers of HelloFresh may have had some of their information breached in a recent cybersecurity incident, the company says. Full payment details and passwords were not exposed, according to the HelloFresh Group. An email sent to HelloFr ... (https://incidentdatabase.ai/cite/193…",
+"date": "2027-01-01T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2027-01-01T20:08:06+00:00"
+},
+{
+"id": "e2cccf73fd37fe63",
+"title": "Cyberattaque chez HelloFresh : les pirates ont utilisé l’intelligence artificielle pour accéder aux données des clients",
+"link": "https://frenchbreaches.com/alertes/hellofresh-cyberattaque-ia-fuite-donnees-clients-france-my1jd2exba2nu312",
+"summary": "HelloFresh piraté à l'aide de l'intelligence artificielle : les données de ses clients français exposées Le géant mondial de la livraison de box repas HelloFresh confirme avoir été victime d'une cyberattaque utilisant des outils d'intellig ... (https://incidentdatabase.ai/cite/19…",
+"date": "2027-01-01T00:00:00+00:00",
+"source": "AI Incident Database",
+"kind": "actu",
+"cote": "B",
+"group": "Sécurité de l'IA",
+"cvss": null,
+"sev": null,
+"themes": [
+"ia"
+],
+"first_seen": "2027-01-01T20:08:06+00:00"
 },
 {
 "id": "11193879d5025729",
